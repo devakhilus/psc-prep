@@ -1,6 +1,6 @@
 # PSC Prep — Kerala PSC Exam Practice
 
-A Malayalam-first practice site for Kerala PSC aspirants. It has 73 questions in 4 sets: 37 age problems from a previous year paper (Lakshya Kerala), plus practice sets for Kerala GK, the Indian Constitution and Indian Geography. Every question has Malayalam and English text, options, an answer and a step-by-step explanation.
+A Malayalam-first practice site for Kerala PSC aspirants. It has 97 questions in 6 sets: 37 age problems from a previous year paper (Lakshya Kerala), plus practice sets for Kerala GK, the Indian Constitution, Indian Geography, Reasoning and Current Affairs. Every question has Malayalam and English text, options, an answer and a step-by-step explanation.
 
 Live site: https://psc-prep-39np2g.freebuff.site
 
@@ -8,7 +8,7 @@ Live site: https://psc-prep-39np2g.freebuff.site
 
 - `site/` — the working website (plain HTML, CSS and JavaScript; no build step).
   - `index.html`, `styles.css`, `app.js`
-  - `data/questions.json` — the question bank (73 questions in 4 sets)
+  - `data/questions.json` — the question bank (97 questions in 6 sets)
   - `worker.js` — small fetch handler used for static hosting
 - `files/age-questions-part2.csv` — the 37 age questions in the 25-column CSV import format
 - `files/psc-platform-database-and-question-format.md` — database design and CSV format guide for the full Laravel + Livewire build
@@ -23,7 +23,7 @@ Live site: https://psc-prep-39np2g.freebuff.site
 - Test history saved in the browser
 - Malayalam / English switch
 - Questions page with search and CSV import (checks each row before saving). It is locked for students with an owner code; the code is stored only as a hash in `site/app.js`.
-- Four question sets: Age Problems (Part II), Kerala GK — Set 1, Indian Constitution — Set 1, Indian Geography — Set 1
+- Six question sets: Age Problems (Part II), Kerala GK — Set 1, Indian Constitution — Set 1, Indian Geography — Set 1, Reasoning — Set 1, Current Affairs — Set 1
 
 ## Run locally
 
@@ -41,7 +41,7 @@ Open `site/index.html` through a local web server, not as a file, so `data/quest
 - This demo has no login or shared server. Test history and imported questions stay in each student's browser.
 - The Questions page is owner-only. Open it from the Questions link after unlocking with the owner code. The lock keeps students out in normal use, but it is not a real server login: the site files are still public in this repository.
 - Questions 13 to 37 of the age paper were restated from a scanned paper to match the printed answer key. Compare them with the original paper before using them as exam material.
-- The Kerala GK, Indian Constitution and Indian Geography sets are practice questions on commonly asked topics, written for this site. Check them with standard sources before using them as exam material.
+- The Kerala GK, Indian Constitution, Indian Geography and Reasoning sets are practice questions on commonly asked topics, written for this site. The Current Affairs set uses news of 2026, checked in December 2026 against news reports and official sources. Check these sets with standard sources before using them as exam material.
 - The full Laravel 11 + Livewire 3 + MySQL version should be built in Code mode using the brief and database guide in `files/`.
 
 ## Tests done on the live site

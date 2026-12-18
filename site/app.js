@@ -20,7 +20,7 @@
       statQuestions: "Questions", statTopics: "Topic", statLangs: "Languages", statSource: "Source paper", statPapers: "Question sets",
       availableTitle: "Available question sets", availableText: "Kerala PSC — LDC", topicAge: "Maths · Problems on Age",
       questionsWord: "questions", start: "Start",
-      paperNote: 'The age questions come from "Problems on Age Part II" — Lakshya Kerala; questions 13 to 37 were restated from a scanned paper to match the answer key. The Kerala GK, Constitution and Geography sets are practice questions on commonly asked topics. Check them with the original sources before using them as exam material.',
+      paperNote: 'The age questions come from "Problems on Age Part II" — Lakshya Kerala; questions 13 to 37 were restated from a scanned paper to match the answer key. The Kerala GK, Constitution, Geography, Reasoning and Current Affairs sets are practice questions on commonly asked topics. Current Affairs questions use news of 2026, checked in December 2026. Check them with the original sources before using them as exam material.',
       practiceSetupTitle: "Practice test", practiceSetupText: "No timer and no negative marking. You see the answer and the steps right after each question.",
       mockSetupTitle: "Mock test", mockSetupText: "Timed test. A wrong answer gets a negative mark. You see the answers only after you submit.",
       topic: "Question set", count: "Number of questions", all: "All", allTopics: "All question sets", minutes: "Time (minutes)",
@@ -37,7 +37,7 @@
       clearHistory: "Clear history", date: "Date", mode: "Mode", marks: "Score", view: "View",
       lockTitle: "Owner only", lockText: "This page is for the site owner. Enter the owner code to open the question bank.",
       ownerCode: "Owner code", unlock: "Open page", wrongCode: "Wrong code. Try again.", lockBtn: "Lock page",
-      adminTitle: "Question bank", adminText: "Questions are loaded from data/questions.json (the age paper and 3 practice sets). Import a CSV file in the question bank format to add more.",
+      adminTitle: "Question bank", adminText: "Questions are loaded from data/questions.json (the age paper and 5 practice sets). Import a CSV file in the question bank format to add more.",
       importTitle: "Import questions (CSV)", importText: "Choose a CSV file in the 25-column format. Every row is checked first and the result is shown before saving.",
       chooseFile: "Choose CSV file", checkFile: "Check file", noFile: "Please choose a CSV file first.",
       validRows: "Valid rows", invalidRows: "Rows with errors", preview: "Preview", line: "Row", status: "Status", problem: "Problem",
@@ -64,7 +64,7 @@
       statQuestions: "ചോദ്യങ്ങൾ", statTopics: "വിഷയം", statLangs: "ഭാഷകൾ", statSource: "ഉറവിട പേപ്പർ", statPapers: "ചോദ്യസെറ്റുകൾ",
       availableTitle: "ലഭ്യമായ ചോദ്യശേഖരം", availableText: "കേരള PSC — LDC", topicAge: "ഗണിതം · പ്രായം",
       questionsWord: "ചോദ്യങ്ങൾ", start: "തുടങ്ങൂ",
-      paperNote: '"Problems on Age Part II" — ലക്ഷ്യ കേരള പേപ്പറിൽ നിന്നുള്ള പ്രായ ചോദ്യങ്ങൾ; 13 മുതൽ 37 വരെയുള്ളവ ഉത്തരസൂചികയ്ക്ക് ഒത്ത ലളിതരൂപത്തിൽ എഴുതിയതാണ്. കേരള പഠനം, ഭരണഘടന, ഭൂമിശാസ്ത്രം സെറ്റുകൾ പൊതുവായി ചോദിക്കുന്ന വിഷയങ്ങളെ അടിസ്ഥാനമാക്കിയുള്ള പരിശീലന ചോദ്യങ്ങളാണ്. ഒറിജിനൽ ഉറവിടങ്ങളിൽ ഒത്തുനോക്കിയ ശേഷം ഉപയോഗിക്കുക.',
+      paperNote: '"Problems on Age Part II" — ലക്ഷ്യ കേരള പേപ്പറിൽ നിന്നുള്ള പ്രായ ചോദ്യങ്ങൾ; 13 മുതൽ 37 വരെയുള്ളവ ഉത്തരസൂചികയ്ക്ക് ഒത്ത ലളിതരൂപത്തിൽ എഴുതിയതാണ്. കേരള പഠനം, ഭരണഘടന, ഭൂമിശാസ്ത്രം, യുക്തിചിന്ത, സമകാലിക വിഷയങ്ങൾ സെറ്റുകൾ പൊതുവായി ചോദിക്കുന്ന വിഷയങ്ങളെ അടിസ്ഥാനമാക്കിയുള്ള പരിശീലന ചോദ്യങ്ങളാണ്. സമകാലിക വിഷയ ചോദ്യങ്ങൾ 2026 ഡിസംബറിൽ ഒത്തുനോക്കിയ 2026-ലെ വാർത്തകളെ അടിസ്ഥാനമാക്കിയുള്ളവയാണ്. ഒറിജിനൽ ഉറവിടങ്ങളിൽ ഒത്തുനോക്കിയ ശേഷം ഉപയോഗിക്കുക.',
       practiceSetupTitle: "പരിശീലന ടെസ്റ്റ്", practiceSetupText: "സമയപരിധിയും നെഗറ്റീവ് മാർക്കിംഗും ഇല്ല. ഓരോ ചോദ്യത്തിനും ശേഷം ഉത്തരവും ഘട്ടങ്ങളും കാണാം.",
       mockSetupTitle: "മോക്ക് ടെസ്റ്റ്", mockSetupText: "സമയപരിധി ഉണ്ട്. തെറ്റായ ഉത്തരത്തിന് മാർക്ക് കുറയും. സമർപ്പിച്ച ശേഷം മാത്രം ഉത്തരങ്ങൾ കാണാം.",
       topic: "ചോദ്യസെറ്റ്", count: "ചോദ്യങ്ങളുടെ എണ്ണം", all: "എല്ലാം", allTopics: "എല്ലാ ചോദ്യസെറ്റുകളും", minutes: "സമയം (മിനിറ്റ്)",
@@ -81,7 +81,7 @@
       clearHistory: "ചരിത്രം മായ്ക്കൂ", date: "തീയതി", mode: "മോഡ്", marks: "സ്കോർ", view: "കാണൂ",
       lockTitle: "ഉടമയ്ക്ക് മാത്രം", lockText: "ഈ പേജ് സൈറ്റ് ഉടമയ്ക്കുള്ളതാണ്. ചോദ്യശേഖരം തുറക്കാൻ ഉടമയുടെ കോഡ് നൽകൂ.",
       ownerCode: "ഉടമയുടെ കോഡ്", unlock: "പേജ് തുറക്കൂ", wrongCode: "തെറ്റായ കോഡ്. വീണ്ടും ശ്രമിക്കൂ.", lockBtn: "പേജ് ലോക്ക് ചെയ്യൂ",
-      adminTitle: "ചോദ്യശേഖരം", adminText: "പ്രായ ചോദ്യപേപ്പറും 3 പരിശീലന സെറ്റുകളും ഇവിടെ ലോഡ് ചെയ്തിരിക്കുന്നു. കൂടുതൽ ചോദ്യങ്ങൾ ചേർക്കാൻ ചോദ്യശേഖര ഫോർമാറ്റിലുള്ള CSV ഫയൽ ഇംപോർട്ട് ചെയ്യൂ.",
+      adminTitle: "ചോദ്യശേഖരം", adminText: "പ്രായ ചോദ്യപേപ്പറും 5 പരിശീലന സെറ്റുകളും ഇവിടെ ലോഡ് ചെയ്തിരിക്കുന്നു. കൂടുതൽ ചോദ്യങ്ങൾ ചേർക്കാൻ ചോദ്യശേഖര ഫോർമാറ്റിലുള്ള CSV ഫയൽ ഇംപോർട്ട് ചെയ്യൂ.",
       importTitle: "ചോദ്യങ്ങൾ ഇംപോർട്ട് ചെയ്യുക (CSV)", importText: "25 കോളങ്ങളുള്ള ഫോർമാറ്റിലുള്ള CSV ഫയൽ തിരഞ്ഞെടുക്കൂ. സേവ് ചെയ്യുന്നതിന് മുൻപ് ഓരോ വരിയും പരിശോധിച്ച് ഫലം കാണിക്കും.",
       chooseFile: "CSV ഫയൽ തിരഞ്ഞെടുക്കൂ", checkFile: "ഫയൽ പരിശോധിക്കൂ", noFile: "ആദ്യം ഒരു CSV ഫയൽ തിരഞ്ഞെടുക്കൂ.",
       validRows: "ശരിയായ വരികൾ", invalidRows: "തെറ്റുള്ള വരികൾ", preview: "പ്രിവ്യൂ", line: "വരി", status: "നില", problem: "പ്രശ്നം",
@@ -154,7 +154,7 @@
     return state.lang === "en" ? (q.subject_en || prettySlug(q.subject)) : (q.subject_ml || q.subject_en || prettySlug(q.subject));
   }
   function topicIcon(slug) {
-    return ({ "problems-on-age": "∑", "kerala-gk": "കേ", "indian-polity": "⚖", "indian-geography": "ഭൂ" })[slug] || "Q";
+    return ({ "problems-on-age": "∑", "kerala-gk": "കേ", "indian-polity": "⚖", "indian-geography": "ഭൂ", "reasoning": "യു", "current-affairs": "സമ" })[slug] || "Q";
   }
   function topicsList() {
     const map = {};
@@ -1096,7 +1096,7 @@
 
   /* ---------- boot ---------- */
   updateStatic();
-  fetch("data/questions.json?v=2")
+  fetch("data/questions.json?v=3")
     .then(function (r) { return r.json(); })
     .then(function (data) { BASE = Array.isArray(data) ? data : []; route(); })
     .catch(function () { BASE = []; route(); });

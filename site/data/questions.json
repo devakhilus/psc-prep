@@ -3648,5 +3648,1205 @@
   "source": "Practice set (Indian Geography)",
   "source_year": "",
   "source_question_no": 12
+ },
+ {
+  "id": 74,
+  "type": "single_choice",
+  "subject": "reasoning",
+  "subject_ml": "യുക്തിചിന്ത",
+  "subject_en": "Reasoning",
+  "topic": "reasoning",
+  "paper_ml": "യുക്തിചിന്ത — സെറ്റ് 1",
+  "paper_en": "Reasoning — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "2, 6, 12, 20, 30, ? — ഈ ശ്രേണിയിലെ അടുത്ത സംഖ്യ ഏത്?",
+  "question_en": "What is the next number in the series 2, 6, 12, 20, 30, ?",
+  "explanation_ml": "തുടർച്ചയായ സംഖ്യകൾ തമ്മിലുള്ള വ്യത്യാസങ്ങൾ 4, 6, 8, 10 എന്നിവയാണ്. അടുത്ത വ്യത്യാസം 12 ആയതിനാൽ 30 + 12 = 42.",
+  "explanation_en": "The differences between consecutive numbers are 4, 6, 8 and 10. The next difference is 12, so 30 + 12 = 42.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "40",
+    "en": "40",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "42",
+    "en": "42",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "44",
+    "en": "44",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "48",
+    "en": "48",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Reasoning)",
+  "source_year": "",
+  "source_question_no": 1
+ },
+ {
+  "id": 75,
+  "type": "single_choice",
+  "subject": "reasoning",
+  "subject_ml": "യുക്തിചിന്ത",
+  "subject_en": "Reasoning",
+  "topic": "reasoning",
+  "paper_ml": "യുക്തിചിന്ത — സെറ്റ് 1",
+  "paper_en": "Reasoning — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "121, 144, 169, 200 — ഇവയിൽ ഒറ്റയാൻ ഏത്?",
+  "question_en": "Which one is different from the others: 121, 144, 169, 200?",
+  "explanation_ml": "121 = 11², 144 = 12², 169 = 13² എന്നിവ പൂർണ്ണ വർഗ്ഗങ്ങളാണ്. 200 പൂർണ്ണ വർഗ്ഗമല്ല. അതിനാൽ 200 ആണ് ഒറ്റയാൻ.",
+  "explanation_en": "121 = 11², 144 = 12² and 169 = 13² are perfect squares. 200 is not a perfect square, so it is the odd one out.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "121",
+    "en": "121",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "144",
+    "en": "144",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "169",
+    "en": "169",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "200",
+    "en": "200",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Reasoning)",
+  "source_year": "",
+  "source_question_no": 2
+ },
+ {
+  "id": 76,
+  "type": "single_choice",
+  "subject": "reasoning",
+  "subject_ml": "യുക്തിചിന്ത",
+  "subject_en": "Reasoning",
+  "topic": "reasoning",
+  "paper_ml": "യുക്തിചിന്ത — സെറ്റ് 1",
+  "paper_en": "Reasoning — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "ഒരു കോഡിൽ PSC എന്ന് എഴുതുന്നത് QTD എന്നാണ്. അതേ കോഡിൽ EXAM എന്ന് എഴുതുന്നത് എങ്ങനെ?",
+  "question_en": "In a code, PSC is written as QTD. How is EXAM written in the same code?",
+  "explanation_ml": "ഓരോ അക്ഷരവും അടുത്ത അക്ഷരമായി മാറുന്നു: P → Q, S → T, C → D. അതുപോലെ E → F, X → Y, A → B, M → N. അതിനാൽ EXAM → FYBN.",
+  "explanation_en": "Each letter moves to the next letter: P → Q, S → T, C → D. In the same way E → F, X → Y, A → B, M → N. So EXAM → FYBN.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "FYBN",
+    "en": "FYBN",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "EXBN",
+    "en": "EXBN",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "GZCO",
+    "en": "GZCO",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "FXBN",
+    "en": "FXBN",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Reasoning)",
+  "source_year": "",
+  "source_question_no": 3
+ },
+ {
+  "id": 77,
+  "type": "single_choice",
+  "subject": "reasoning",
+  "subject_ml": "യുക്തിചിന്ത",
+  "subject_en": "Reasoning",
+  "topic": "reasoning",
+  "paper_ml": "യുക്തിചിന്ത — സെറ്റ് 1",
+  "paper_en": "Reasoning — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു ഫോട്ടോ കാണിച്ച് ഒരാൾ പറഞ്ഞു: \"ഇവൾ എന്റെ പിതാമഹന്റെ ഏകമകന്റെ മകളാണ്.\" അപ്പോൾ ഫോട്ടോയിലുള്ള സ്ത്രീ അയാളുടെ ആര്?",
+  "question_en": "Pointing to a photo, a man says, \"She is the daughter of my grandfather's only son.\" Who is the woman in the photo?",
+  "explanation_ml": "പിതാമഹന്റെ ഏകമകൻ അയാളുടെ പിതാവാണ്. പിതാവിന്റെ മകൾ അയാളുടെ സഹോദരിയാണ്. അതിനാൽ ഫോട്ടോയിലുള്ളത് അയാളുടെ സഹോദരി.",
+  "explanation_en": "The grandfather's only son is the man's father. The father's daughter is the man's sister. So the woman in the photo is his sister.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "അമ്മ",
+    "en": "Mother",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "സഹോദരി",
+    "en": "Sister",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "മകൾ",
+    "en": "Daughter",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "അമ്മായി",
+    "en": "Aunt",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Reasoning)",
+  "source_year": "",
+  "source_question_no": 4
+ },
+ {
+  "id": 78,
+  "type": "single_choice",
+  "subject": "reasoning",
+  "subject_ml": "യുക്തിചിന്ത",
+  "subject_en": "Reasoning",
+  "topic": "reasoning",
+  "paper_ml": "യുക്തിചിന്ത — സെറ്റ് 1",
+  "paper_en": "Reasoning — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരാൾ വടക്കോട്ട് 5 കി.മീ. നടക്കുന്നു. വലത്തോട്ട് തിരിഞ്ഞ് 3 കി.മീ. നടക്കുന്നു. വീണ്ടും വലത്തോട്ട് തിരിഞ്ഞ് 5 കി.മീ. നടക്കുന്നു. ആരംഭസ്ഥാനത്ത് നിന്ന് അയാൾ എത്ര ദൂരെയാണ്?",
+  "question_en": "A man walks 5 km north. He turns right and walks 3 km. He turns right again and walks 5 km. How far is he from the starting point?",
+  "explanation_ml": "ആദ്യം വടക്കോട്ട് 5 കി.മീ., പിന്നെ കിഴക്കോട്ട് 3 കി.മീ., പിന്നെ തെക്കോട്ട് 5 കി.മീ. വടക്കോട്ടും തെക്കോട്ടുമുള്ള ദൂരം ഒഴിവാകുന്നു. അതിനാൽ അയാൾ ആരംഭസ്ഥാനത്തിന് 3 കി.മീ. കിഴക്കാണ്.",
+  "explanation_en": "First he goes 5 km north, then 3 km east, then 5 km south. The north and south distances cancel out. So he is 3 km east of the starting point.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "3 കി.മീ. കിഴക്ക്",
+    "en": "3 km east",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "3 കി.മീ. പടിഞ്ഞാറ്",
+    "en": "3 km west",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "5 കി.മീ. തെക്ക്",
+    "en": "5 km south",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "8 കി.മീ. കിഴക്ക്",
+    "en": "8 km east",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Reasoning)",
+  "source_year": "",
+  "source_question_no": 5
+ },
+ {
+  "id": 79,
+  "type": "single_choice",
+  "subject": "reasoning",
+  "subject_ml": "യുക്തിചിന്ത",
+  "subject_en": "Reasoning",
+  "topic": "reasoning",
+  "paper_ml": "യുക്തിചിന്ത — സെറ്റ് 1",
+  "paper_en": "Reasoning — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "ഘടികാരം : സമയം :: താപമാപിനി : ?",
+  "question_en": "Clock : Time :: Thermometer : ?",
+  "explanation_ml": "ഘടികാരം സമയം അളക്കുന്നു. അതുപോലെ താപമാപിനി താപനില അളക്കുന്നു.",
+  "explanation_en": "A clock measures time. In the same way, a thermometer measures temperature.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "താപനില",
+    "en": "Temperature",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "മഴ",
+    "en": "Rain",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "കാറ്റ്",
+    "en": "Wind",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "നീളം",
+    "en": "Length",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Reasoning)",
+  "source_year": "",
+  "source_question_no": 6
+ },
+ {
+  "id": 80,
+  "type": "single_choice",
+  "subject": "reasoning",
+  "subject_ml": "യുക്തിചിന്ത",
+  "subject_en": "Reasoning",
+  "topic": "reasoning",
+  "paper_ml": "യുക്തിചിന്ത — സെറ്റ് 1",
+  "paper_en": "Reasoning — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "40 കുട്ടികളുള്ള ഒരു നിരയിൽ അനുവിന് ഇടത്തു നിന്ന് 12-ാം സ്ഥാനമാണ്. വലത്തു നിന്ന് അവളുടെ സ്ഥാനം എത്ര?",
+  "question_en": "In a row of 40 students, Anu is 12th from the left. What is her position from the right?",
+  "explanation_ml": "വലത്തു നിന്നുള്ള സ്ഥാനം = ആകെ കുട്ടികൾ + 1 − ഇടത്തു നിന്നുള്ള സ്ഥാനം = 40 + 1 − 12 = 29.",
+  "explanation_en": "Position from the right = total students + 1 − position from the left = 40 + 1 − 12 = 29.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "27-ാം",
+    "en": "27th",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "28-ാം",
+    "en": "28th",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "29-ാം",
+    "en": "29th",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "30-ാം",
+    "en": "30th",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Reasoning)",
+  "source_year": "",
+  "source_question_no": 7
+ },
+ {
+  "id": 81,
+  "type": "single_choice",
+  "subject": "reasoning",
+  "subject_ml": "യുക്തിചിന്ത",
+  "subject_en": "Reasoning",
+  "topic": "reasoning",
+  "paper_ml": "യുക്തിചിന്ത — സെറ്റ് 1",
+  "paper_en": "Reasoning — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "AZ, BY, CX, ? — അടുത്തത് ഏത്?",
+  "question_en": "What comes next: AZ, BY, CX, ?",
+  "explanation_ml": "ആദ്യ അക്ഷരം മുന്നോട്ട് പോകുന്നു (A, B, C, D). രണ്ടാമത്തെ അക്ഷരം പിന്നോട്ട് പോകുന്നു (Z, Y, X, W). അതിനാൽ അടുത്തത് DW.",
+  "explanation_en": "The first letter moves forward (A, B, C, D). The second letter moves backward (Z, Y, X, W). So the next term is DW.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "DX",
+    "en": "DX",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "DW",
+    "en": "DW",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "DV",
+    "en": "DV",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "CW",
+    "en": "CW",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Reasoning)",
+  "source_year": "",
+  "source_question_no": 8
+ },
+ {
+  "id": 82,
+  "type": "single_choice",
+  "subject": "reasoning",
+  "subject_ml": "യുക്തിചിന്ത",
+  "subject_en": "Reasoning",
+  "topic": "reasoning",
+  "paper_ml": "യുക്തിചിന്ത — സെറ്റ് 1",
+  "paper_en": "Reasoning — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "3, 9, 27, 81, ? — അടുത്ത സംഖ്യ ഏത്?",
+  "question_en": "What is the next number: 3, 9, 27, 81, ?",
+  "explanation_ml": "ഓരോ സംഖ്യയും 3 കൊണ്ട് ഗുണിക്കുന്നു: 3 × 3 = 9, 9 × 3 = 27, 27 × 3 = 81. അതിനാൽ 81 × 3 = 243.",
+  "explanation_en": "Each number is multiplied by 3: 3 × 3 = 9, 9 × 3 = 27, 27 × 3 = 81. So 81 × 3 = 243.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "162",
+    "en": "162",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "243",
+    "en": "243",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "273",
+    "en": "273",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "729",
+    "en": "729",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Reasoning)",
+  "source_year": "",
+  "source_question_no": 9
+ },
+ {
+  "id": 83,
+  "type": "single_choice",
+  "subject": "reasoning",
+  "subject_ml": "യുക്തിചിന്ത",
+  "subject_en": "Reasoning",
+  "topic": "reasoning",
+  "paper_ml": "യുക്തിചിന്ത — സെറ്റ് 1",
+  "paper_en": "Reasoning — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "എല്ലാ കവികളും എഴുത്തുകാരാണ്. എല്ലാ എഴുത്തുകാരും വായനക്കാരാണ്. ഇതിൽ നിന്ന് ഉറപ്പായി പറയാവുന്നത് ഏത്?",
+  "question_en": "All poets are writers. All writers are readers. Which conclusion definitely follows?",
+  "explanation_ml": "രണ്ട് പ്രസ്താവനകളും ചേരുമ്പോൾ എല്ലാ കവികളും വായനക്കാരാണ് എന്ന് ഉറപ്പിക്കാം. മറ്റ് നിഗമനങ്ങൾ ഉറപ്പില്ല.",
+  "explanation_en": "Joining the two statements, we can be sure that all poets are readers. The other conclusions are not certain.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "എല്ലാ കവികളും വായനക്കാരാണ്",
+    "en": "All poets are readers",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "ചില വായനക്കാർ കവികളല്ല",
+    "en": "Some readers are not poets",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "എല്ലാ വായനക്കാരും കവികളാണ്",
+    "en": "All readers are poets",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "കവികളാരും വായനക്കാരല്ല",
+    "en": "No poet is a reader",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Reasoning)",
+  "source_year": "",
+  "source_question_no": 10
+ },
+ {
+  "id": 84,
+  "type": "single_choice",
+  "subject": "reasoning",
+  "subject_ml": "യുക്തിചിന്ത",
+  "subject_en": "Reasoning",
+  "topic": "reasoning",
+  "paper_ml": "യുക്തിചിന്ത — സെറ്റ് 1",
+  "paper_en": "Reasoning — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "ഇന്ന് ബുധനാഴ്ചയാണ്. 15 ദിവസം കഴിഞ്ഞാൽ ഏത് ദിവസമാകും?",
+  "question_en": "Today is Wednesday. What day of the week will it be after 15 days?",
+  "explanation_ml": "ആഴ്ചയിൽ 7 ദിവസമുണ്ട്. 15 = 2 × 7 + 1. അതിനാൽ 2 ആഴ്ച കഴിഞ്ഞ് ഒരു ദിവസം കൂടി മുന്നോട്ട് പോകുന്നു: വ്യാഴാഴ്ച.",
+  "explanation_en": "A week has 7 days. 15 = 2 × 7 + 1. So after two full weeks it moves one more day forward: Thursday.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ബുധനാഴ്ച",
+    "en": "Wednesday",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "വ്യാഴാഴ്ച",
+    "en": "Thursday",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "വെള്ളിയാഴ്ച",
+    "en": "Friday",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ചൊവ്വാഴ്ച",
+    "en": "Tuesday",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Reasoning)",
+  "source_year": "",
+  "source_question_no": 11
+ },
+ {
+  "id": 85,
+  "type": "single_choice",
+  "subject": "reasoning",
+  "subject_ml": "യുക്തിചിന്ത",
+  "subject_en": "Reasoning",
+  "topic": "reasoning",
+  "paper_ml": "യുക്തിചിന്ത — സെറ്റ് 1",
+  "paper_en": "Reasoning — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "50 കുട്ടികളുള്ള ഒരു ക്ലാസിൽ രവി മുകളിൽ നിന്ന് 18-ാം സ്ഥാനത്താണ്. താഴെ നിന്ന് അവന്റെ സ്ഥാനം എത്ര?",
+  "question_en": "In a class of 50 students, Ravi is 18th from the top. What is his rank from the bottom?",
+  "explanation_ml": "താഴെ നിന്നുള്ള സ്ഥാനം = ആകെ കുട്ടികൾ + 1 − മുകളിൽ നിന്നുള്ള സ്ഥാനം = 50 + 1 − 18 = 33.",
+  "explanation_en": "Rank from the bottom = total students + 1 − rank from the top = 50 + 1 − 18 = 33.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "31-ാം",
+    "en": "31st",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "32-ാം",
+    "en": "32nd",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "33-ാം",
+    "en": "33rd",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "34-ാം",
+    "en": "34th",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Reasoning)",
+  "source_year": "",
+  "source_question_no": 12
+ },
+ {
+  "id": 86,
+  "type": "single_choice",
+  "subject": "current-affairs",
+  "subject_ml": "സമകാലിക വിഷയങ്ങൾ",
+  "subject_en": "Current Affairs",
+  "topic": "current-affairs",
+  "paper_ml": "സമകാലിക വിഷയങ്ങൾ — സെറ്റ് 1",
+  "paper_en": "Current Affairs — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "2026 മേയ് 18-ന് കേരളത്തിന്റെ മുഖ്യമന്ത്രിയായി സത്യപ്രതിജ്ഞ ചെയ്തത് ആര്?",
+  "question_en": "Who was sworn in as the Chief Minister of Kerala on 18 May 2026?",
+  "explanation_ml": "വി. ഡി. സതീശൻ 2026 മേയ് 18-ന് കേരള മുഖ്യമന്ത്രിയായി ചുമതലയേറ്റു. പിണറായി വിജയൻ പ്രതിപക്ഷ നേതാവായി.",
+  "explanation_en": "V. D. Satheesan took charge as the Chief Minister of Kerala on 18 May 2026. Pinarayi Vijayan became the Leader of the Opposition.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "പിണറായി വിജയൻ",
+    "en": "Pinarayi Vijayan",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "വി. ഡി. സതീശൻ",
+    "en": "V. D. Satheesan",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "രമേശ് ചെന്നിത്തല",
+    "en": "Ramesh Chennithala",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "കെ. മുരളീധരൻ",
+    "en": "K. Muraleedharan",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Current affairs (2026)",
+  "source_year": "2026",
+  "source_question_no": 1
+ },
+ {
+  "id": 87,
+  "type": "single_choice",
+  "subject": "current-affairs",
+  "subject_ml": "സമകാലിക വിഷയങ്ങൾ",
+  "subject_en": "Current Affairs",
+  "topic": "current-affairs",
+  "paper_ml": "സമകാലിക വിഷയങ്ങൾ — സെറ്റ് 1",
+  "paper_en": "Current Affairs — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "കേരളത്തിന്റെ 29-ാമത് ഗവർണറായി 2026 ഒക്ടോബർ 23-ന് സത്യപ്രതിജ്ഞ ചെയ്തത് ആര്?",
+  "question_en": "Who was sworn in as the 29th Governor of Kerala on 23 October 2026?",
+  "explanation_ml": "ഓം പ്രകാശ് മാഥൂർ 2026 ഒക്ടോബർ 23-ന് കേരളത്തിന്റെ 29-ാമത് ഗവർണറായി സത്യപ്രതിജ്ഞ ചെയ്തു. മുൻ ഗവർണർ രാജേന്ദ്ര വിശ്വനാഥ് അർലേക്കറിന് പകരമാണ് അദ്ദേഹം എത്തിയത്. ഹൈക്കോടതി ചീഫ് ജസ്റ്റിസ് സൗമൻ സെൻ സത്യവാചകം ചൊല്ലിക്കൊടുത്തു.",
+  "explanation_en": "Om Prakash Mathur was sworn in as the 29th Governor of Kerala on 23 October 2026. He succeeded Rajendra Vishwanath Arlekar. Kerala High Court Chief Justice Soumen Sen administered the oath.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "രാജേന്ദ്ര വിശ്വനാഥ് അർലേക്കർ",
+    "en": "Rajendra Vishwanath Arlekar",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഓം പ്രകാശ് മാഥൂർ",
+    "en": "Om Prakash Mathur",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ആരിഫ് മുഹമ്മദ് ഖാൻ",
+    "en": "Arif Mohammed Khan",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ആചാര്യ ദേവ് വ്രത്",
+    "en": "Acharya Devvrat",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Current affairs (2026)",
+  "source_year": "2026",
+  "source_question_no": 2
+ },
+ {
+  "id": 88,
+  "type": "single_choice",
+  "subject": "current-affairs",
+  "subject_ml": "സമകാലിക വിഷയങ്ങൾ",
+  "subject_en": "Current Affairs",
+  "topic": "current-affairs",
+  "paper_ml": "സമകാലിക വിഷയങ്ങൾ — സെറ്റ് 1",
+  "paper_en": "Current Affairs — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "കേരളം സംസ്ഥാന സൂക്ഷ്മജീവിയായി (State Microbe) പ്രഖ്യാപിച്ചത് ഏത് ബാക്ടീരിയയെ?",
+  "question_en": "Which bacterium did Kerala declare as its State Microbe?",
+  "explanation_ml": "2026 ജനുവരി 23-ന് കേരളം ബാസിലസ് സബ്ടിലിസിനെ സംസ്ഥാന സൂക്ഷ്മജീവിയായി പ്രഖ്യാപിച്ചു. സ്വന്തം സംസ്ഥാന സൂക്ഷ്മജീവിയെ പ്രഖ്യാപിക്കുന്ന ഇന്ത്യയിലെ ആദ്യ സംസ്ഥാനമാണ് കേരളം.",
+  "explanation_en": "On 23 January 2026, Kerala declared Bacillus subtilis as its State Microbe. Kerala is the first Indian state to declare a State Microbe.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഈ. കോളി (E. coli)",
+    "en": "E. coli",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ബാസിലസ് സബ്ടിലിസ് (Bacillus subtilis)",
+    "en": "Bacillus subtilis",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ലാക്ടോബാസിലസ് (Lactobacillus)",
+    "en": "Lactobacillus",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "സ്ട്രെപ്റ്റോകോക്കസ് (Streptococcus)",
+    "en": "Streptococcus",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Current affairs (2026)",
+  "source_year": "2026",
+  "source_question_no": 3
+ },
+ {
+  "id": 89,
+  "type": "single_choice",
+  "subject": "current-affairs",
+  "subject_ml": "സമകാലിക വിഷയങ്ങൾ",
+  "subject_en": "Current Affairs",
+  "topic": "current-affairs",
+  "paper_ml": "സമകാലിക വിഷയങ്ങൾ — സെറ്റ് 1",
+  "paper_en": "Current Affairs — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "2026-ലെ 34-ാമത് എഴുത്തച്ഛൻ പുരസ്കാരം ആർക്ക് ലഭിച്ചു?",
+  "question_en": "Who won the 34th Ezhuthachan Puraskaram, Kerala's highest literary award, in 2026?",
+  "explanation_ml": "2026 നവംബറിൽ മേതിൽ രാധാകൃഷ്ണന് 34-ാമത് എഴുത്തച്ഛൻ പുരസ്കാരം പ്രഖ്യാപിച്ചു. മലയാള സാഹിത്യത്തിലെ സംഭാവനകൾക്ക് കേരള സർക്കാർ നൽകുന്ന പരമോന്നത സാഹിത്യ പുരസ്കാരമാണിത്.",
+  "explanation_en": "In November 2026, Methil Radhakrishnan was named the winner of the 34th Ezhuthachan Puraskaram. It is the highest literary award given by the Kerala government.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "കെ. ജി. ശങ്കരപ്പിള്ള",
+    "en": "K. G. Sankara Pillai",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "മേതിൽ രാധാകൃഷ്ണൻ",
+    "en": "Methil Radhakrishnan",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "കെ. സച്ചിദാനന്ദൻ",
+    "en": "K. Satchidanandan",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "സാറാ ജോസഫ്",
+    "en": "Sarah Joseph",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Current affairs (2026)",
+  "source_year": "2026",
+  "source_question_no": 4
+ },
+ {
+  "id": 90,
+  "type": "single_choice",
+  "subject": "current-affairs",
+  "subject_ml": "സമകാലിക വിഷയങ്ങൾ",
+  "subject_en": "Current Affairs",
+  "topic": "current-affairs",
+  "paper_ml": "സമകാലിക വിഷയങ്ങൾ — സെറ്റ് 1",
+  "paper_en": "Current Affairs — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "50-ാമത് വയലാർ അവാർഡ് ഏത് നോവലിനാണ് ലഭിച്ചത്?",
+  "question_en": "Which novel won the 50th Vayalar Award?",
+  "explanation_ml": "2026 ഒക്ടോബറിൽ ആർ. രാജശ്രീയുടെ 'ആത്രേയകം' എന്ന നോവലിന് 50-ാമത് വയലാർ അവാർഡ് ലഭിച്ചു. വയലാർ രാമവർമ്മയുടെ ഓർമ്മയ്ക്കായി നൽകുന്ന സാഹിത്യ പുരസ്കാരമാണിത്.",
+  "explanation_en": "In October 2026, R. Rajasree's novel 'Athreyakam' won the 50th Vayalar Award, a literary award given in memory of Vayalar Ramavarma.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ആത്രേയകം",
+    "en": "Athreyakam",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "കമലാലക്ഷ്മണം",
+    "en": "Kamalalakshmanam",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "യാത്ര",
+    "en": "Yatra",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ധർമ്മപുരാണം",
+    "en": "Dharmapuranam",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Current affairs (2026)",
+  "source_year": "2026",
+  "source_question_no": 5
+ },
+ {
+  "id": 91,
+  "type": "single_choice",
+  "subject": "current-affairs",
+  "subject_ml": "സമകാലിക വിഷയങ്ങൾ",
+  "subject_en": "Current Affairs",
+  "topic": "current-affairs",
+  "paper_ml": "സമകാലിക വിഷയങ്ങൾ — സെറ്റ് 1",
+  "paper_en": "Current Affairs — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "2026 FIFA ലോകകപ്പ് ഫുട്ബോളിൽ ജേതാക്കളായത് ഏത് രാജ്യം?",
+  "question_en": "Which country won the 2026 FIFA World Cup?",
+  "explanation_ml": "2026 ജൂലൈ 19-ന് നടന്ന ഫൈനലിൽ സ്പെയിൻ അർജന്റീനയെ 1-0ന് തോൽപ്പിച്ചു. അധികസമയത്തിൽ ഫെറാൻ ടോറസ് വിജയഗോൾ നേടി. യുഎസ്എ, കാനഡ, മെക്സിക്കോ ആയിരുന്നു ആതിഥേയർ.",
+  "explanation_en": "Spain beat Argentina 1-0 in the final on 19 July 2026. Ferran Torres scored the winning goal in extra time. The USA, Canada and Mexico hosted the tournament.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "അർജന്റീന",
+    "en": "Argentina",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "സ്പെയിൻ",
+    "en": "Spain",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ഫ്രാൻസ്",
+    "en": "France",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ബ്രസീൽ",
+    "en": "Brazil",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Current affairs (2026)",
+  "source_year": "2026",
+  "source_question_no": 6
+ },
+ {
+  "id": 92,
+  "type": "single_choice",
+  "subject": "current-affairs",
+  "subject_ml": "സമകാലിക വിഷയങ്ങൾ",
+  "subject_en": "Current Affairs",
+  "topic": "current-affairs",
+  "paper_ml": "സമകാലിക വിഷയങ്ങൾ — സെറ്റ് 1",
+  "paper_en": "Current Affairs — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "2026-ലെ ഏഷ്യൻ ഗെയിംസിൽ ഇന്ത്യ എത്ര മെഡലുകൾ നേടി?",
+  "question_en": "How many medals did India win at the 2026 Asian Games?",
+  "explanation_ml": "ഇന്ത്യ 21 സ്വർണം, 27 വെള്ളി, 37 വെങ്കലം എന്നിവയുൾപ്പെടെ 85 മെഡലുകൾ നേടി നാലാം സ്ഥാനത്തെത്തി. ചൈന ഒന്നാമതും ജപ്പാൻ രണ്ടാമതും ദക്ഷിണ കൊറിയ മൂന്നാമതുമായി.",
+  "explanation_en": "India won 85 medals — 21 gold, 27 silver and 37 bronze — and finished fourth. China topped the table, followed by Japan and South Korea.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "85",
+    "en": "85",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "95",
+    "en": "95",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "106",
+    "en": "106",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "70",
+    "en": "70",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Current affairs (2026)",
+  "source_year": "2026",
+  "source_question_no": 7
+ },
+ {
+  "id": 93,
+  "type": "single_choice",
+  "subject": "current-affairs",
+  "subject_ml": "സമകാലിക വിഷയങ്ങൾ",
+  "subject_en": "Current Affairs",
+  "topic": "current-affairs",
+  "paper_ml": "സമകാലിക വിഷയങ്ങൾ — സെറ്റ് 1",
+  "paper_en": "Current Affairs — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "2026-ലെ 20-ാമത് ഏഷ്യൻ ഗെയിംസ് നടന്നത് എവിടെ?",
+  "question_en": "Where were the 20th Asian Games held in 2026?",
+  "explanation_ml": "2026 സെപ്റ്റംബർ 19 മുതൽ ഒക്ടോബർ 4 വരെ ജപ്പാനിലെ ഐച്ചി-നഗോയയിൽ ഗെയിംസ് നടന്നു. അടുത്ത ഏഷ്യൻ ഗെയിംസ് 2030-ൽ ഖത്തറിലെ ദോഹയിലാണ്.",
+  "explanation_en": "The Games were held in Aichi-Nagoya, Japan, from 19 September to 4 October 2026. The next Asian Games will be in Doha, Qatar, in 2030.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഹാംഗ്സോ, ചൈന",
+    "en": "Hangzhou, China",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഐച്ചി-നഗോയ, ജപ്പാൻ",
+    "en": "Aichi-Nagoya, Japan",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ദോഹ, ഖത്തർ",
+    "en": "Doha, Qatar",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ജക്കാർത്ത, ഇന്തോനേഷ്യ",
+    "en": "Jakarta, Indonesia",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Current affairs (2026)",
+  "source_year": "2026",
+  "source_question_no": 8
+ },
+ {
+  "id": 94,
+  "type": "single_choice",
+  "subject": "current-affairs",
+  "subject_ml": "സമകാലിക വിഷയങ്ങൾ",
+  "subject_en": "Current Affairs",
+  "topic": "current-affairs",
+  "paper_ml": "സമകാലിക വിഷയങ്ങൾ — സെറ്റ് 1",
+  "paper_en": "Current Affairs — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "2026-ലെ സമാധാനത്തിനുള്ള നൊബേൽ സമ്മാനം ആർക്ക് ലഭിച്ചു?",
+  "question_en": "Who won the 2026 Nobel Peace Prize?",
+  "explanation_ml": "ദക്ഷിണാഫ്രിക്കൻ നിയമജ്ഞയായ നവി പിള്ളൈക്ക് സമാധാനത്തിനും അന്താരാഷ്ട്ര നിയമത്തിനും വേണ്ടിയുള്ള പ്രവർത്തനങ്ങൾക്ക് 2026-ലെ സമാധാന നൊബേൽ ലഭിച്ചു.",
+  "explanation_en": "South African jurist Navi Pillay won the 2026 Nobel Peace Prize for her efforts to promote peace and international law.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "മരിയ കൊറീന മച്ചാഡോ",
+    "en": "Maria Corina Machado",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "നവി പിള്ളൈ",
+    "en": "Navi Pillay",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ഡൊണാൾഡ് ട്രംപ്",
+    "en": "Donald Trump",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഗ്രെറ്റ തുൻബെർഗ്",
+    "en": "Greta Thunberg",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Current affairs (2026)",
+  "source_year": "2026",
+  "source_question_no": 9
+ },
+ {
+  "id": 95,
+  "type": "single_choice",
+  "subject": "current-affairs",
+  "subject_ml": "സമകാലിക വിഷയങ്ങൾ",
+  "subject_en": "Current Affairs",
+  "topic": "current-affairs",
+  "paper_ml": "സമകാലിക വിഷയങ്ങൾ — സെറ്റ് 1",
+  "paper_en": "Current Affairs — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "2026-ലെ സാഹിത്യത്തിനുള്ള നൊബേൽ സമ്മാനം ആർക്ക് ലഭിച്ചു?",
+  "question_en": "Who won the 2026 Nobel Prize in Literature?",
+  "explanation_ml": "കനേഡിയൻ കവയിത്രിയും എഴുത്തുകാരിയുമായ ആൻ കാർസണിന് 2026-ലെ സാഹിത്യ നൊബേൽ ലഭിച്ചു.",
+  "explanation_en": "Canadian poet and writer Anne Carson won the 2026 Nobel Prize in Literature.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ആൻ കാർസൺ",
+    "en": "Anne Carson",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "ഹാൻ കാങ്",
+    "en": "Han Kang",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ഓൾഗ ടോക്കാർചുക്",
+    "en": "Olga Tokarczuk",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ജോൺ ഫോസ്",
+    "en": "Jon Fosse",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Current affairs (2026)",
+  "source_year": "2026",
+  "source_question_no": 10
+ },
+ {
+  "id": 96,
+  "type": "single_choice",
+  "subject": "current-affairs",
+  "subject_ml": "സമകാലിക വിഷയങ്ങൾ",
+  "subject_en": "Current Affairs",
+  "topic": "current-affairs",
+  "paper_ml": "സമകാലിക വിഷയങ്ങൾ — സെറ്റ് 1",
+  "paper_en": "Current Affairs — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "2026-ലെ വൈദ്യശാസ്ത്ര നൊബേൽ ഏത് ഗവേഷണത്തിനാണ് ലഭിച്ചത്?",
+  "question_en": "The 2026 Nobel Prize in Physiology or Medicine was awarded for research in which field?",
+  "explanation_ml": "കാൾ ഡൈസറോത്ത്, പീറ്റർ ഹെഗെമാൻ, ഗിയോർഗ് നാഗെൽ എന്നിവർക്ക് പ്രകാശത്താൽ നിയന്ത്രിക്കുന്ന അയോൺ ചാനലുകളെയും ഒപ്റ്റോജനറ്റിക്സിനെയും കുറിച്ചുള്ള കണ്ടുപിടുത്തങ്ങൾക്ക് ലഭിച്ചു.",
+  "explanation_en": "Karl Deisseroth, Peter Hegemann and Georg Nagel won for their discoveries on light-gated ion channels and optogenetics.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഒപ്റ്റോജനറ്റിക്സ്",
+    "en": "Optogenetics",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "mRNA വാക്സിൻ",
+    "en": "mRNA vaccines",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "PCR",
+    "en": "PCR",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ക്ലോണിംഗ്",
+    "en": "Cloning",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Current affairs (2026)",
+  "source_year": "2026",
+  "source_question_no": 11
+ },
+ {
+  "id": 97,
+  "type": "single_choice",
+  "subject": "current-affairs",
+  "subject_ml": "സമകാലിക വിഷയങ്ങൾ",
+  "subject_en": "Current Affairs",
+  "topic": "current-affairs",
+  "paper_ml": "സമകാലിക വിഷയങ്ങൾ — സെറ്റ് 1",
+  "paper_en": "Current Affairs — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "2026-ലെ ഭൗതികശാസ്ത്രത്തിനുള്ള നൊബേൽ ആർക്ക് ലഭിച്ചു?",
+  "question_en": "Who won the 2026 Nobel Prize in Physics?",
+  "explanation_ml": "ബെൽജിയൻ-അമേരിക്കൻ ഭൗതികശാസ്ത്രജ്ഞൻ ഫ്രാൻസിസ് ഹാൾസണിന് ഐസ്ക്യൂബ് ന്യൂട്രിനോ ഒബ്സർവേറ്ററിയിലെ പ്രവർത്തനത്തിനും ഉയർന്ന ഊർജ്ജ ന്യൂട്രിനോകളുടെ കണ്ടുപിടുത്തത്തിനും ലഭിച്ചു.",
+  "explanation_en": "Belgian-American physicist Francis Halzen won for his work at the IceCube Neutrino Observatory and the discovery of high-energy neutrinos.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഫ്രാൻസിസ് ഹാൾസൻ",
+    "en": "Francis Halzen",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "റോജർ പെൻറോസ്",
+    "en": "Roger Penrose",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ജോൺ ക്ലോസർ",
+    "en": "John Clauser",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ആന്ദ്രേ ഗെയിം",
+    "en": "Andre Geim",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Current affairs (2026)",
+  "source_year": "2026",
+  "source_question_no": 12
  }
 ]
