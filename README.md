@@ -22,7 +22,7 @@ Live site: https://psc-prep-39np2g.freebuff.site
 - Result page with score, percentage, time and full answer review
 - Test history saved in the browser
 - Malayalam / English switch
-- Questions page with search and CSV import (checks each row before saving)
+- Questions page with search and CSV import (checks each row before saving). It is locked for students with an owner code; the code is stored only as a hash in `site/app.js`.
 
 ## Run locally
 
@@ -38,6 +38,7 @@ Open `site/index.html` through a local web server, not as a file, so `data/quest
 ## Notes
 
 - This demo has no login or shared server. Test history and imported questions stay in each student's browser.
+- The Questions page is owner-only. Open it from the Questions link after unlocking with the owner code. The lock keeps students out in normal use, but it is not a real server login: the site files are still public in this repository.
 - Questions 13 to 37 were restated from a scanned paper to match the printed answer key. Compare them with the original paper before using them as exam material.
 - The full Laravel 11 + Livewire 3 + MySQL version should be built in Code mode using the brief and database guide in `files/`.
 

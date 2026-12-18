@@ -5,6 +5,7 @@
   const HEADER_COLS = ["question_type","subject_slug","topic_slug","exam_categories","difficulty","question_ml","question_en","explanation_ml","explanation_en","option_a_ml","option_a_en","option_b_ml","option_b_en","option_c_ml","option_c_en","option_d_ml","option_d_en","option_e_ml","option_e_en","correct_answers","numeric_answer","numeric_tolerance","source","source_year","source_question_no"];
   const CHOICE_TYPES = ["single_choice", "multiple_choice", "true_false"];
   const TYPE_SET = ["single_choice", "multiple_choice", "true_false", "numeric"];
+  const OWNER_HASH = "624b5ac9bffc487027a4898699358288a8428947203cdd6cb69f0b02d83718a2";
 
   const T = {
     en: {
@@ -32,6 +33,8 @@
       review: "Answer review", tryAgain: "Try again", goHome: "Go home", viewHistory: "History",
       historyTitle: "Your test history", historyEmpty: "No tests yet. Start a practice test or a mock test.",
       clearHistory: "Clear history", date: "Date", mode: "Mode", marks: "Score", view: "View",
+      lockTitle: "Owner only", lockText: "This page is for the site owner. Enter the owner code to open the question bank.",
+      ownerCode: "Owner code", unlock: "Open page", wrongCode: "Wrong code. Try again.", lockBtn: "Lock page",
       adminTitle: "Question bank", adminText: "Questions are loaded from age-questions-part2.csv. Import a CSV file in the question bank format to add more.",
       importTitle: "Import questions (CSV)", importText: "Choose a CSV file in the 25-column format. Every row is checked first and the result is shown before saving.",
       chooseFile: "Choose CSV file", checkFile: "Check file", noFile: "Please choose a CSV file first.",
@@ -74,6 +77,8 @@
       review: "ഉത്തര പരിശോധന", tryAgain: "വീണ്ടും ശ്രമിക്കൂ", goHome: "ഹോമിലേക്ക്", viewHistory: "ചരിത്രം",
       historyTitle: "നിങ്ങളുടെ ടെസ്റ്റ് ചരിത്രം", historyEmpty: "ഇതുവരെ ടെസ്റ്റുകൾ എഴുതിയിട്ടില്ല. പരിശീലനമോ മോക്ക് ടെസ്റ്റോ തുടങ്ങൂ.",
       clearHistory: "ചരിത്രം മായ്ക്കൂ", date: "തീയതി", mode: "മോഡ്", marks: "സ്കോർ", view: "കാണൂ",
+      lockTitle: "ഉടമയ്ക്ക് മാത്രം", lockText: "ഈ പേജ് സൈറ്റ് ഉടമയ്ക്കുള്ളതാണ്. ചോദ്യശേഖരം തുറക്കാൻ ഉടമയുടെ കോഡ് നൽകൂ.",
+      ownerCode: "ഉടമയുടെ കോഡ്", unlock: "പേജ് തുറക്കൂ", wrongCode: "തെറ്റായ കോഡ്. വീണ്ടും ശ്രമിക്കൂ.", lockBtn: "പേജ് ലോക്ക് ചെയ്യൂ",
       adminTitle: "ചോദ്യശേഖരം", adminText: "age-questions-part2.csv മുതൽ ചോദ്യങ്ങൾ ഇവിടെ ലോഡ് ചെയ്തിരിക്കുന്നു. കൂടുതൽ ചോദ്യങ്ങൾ ചേർക്കാൻ ചോദ്യശേഖര ഫോർമാറ്റിലുള്ള CSV ഫയൽ ഇംപോർട്ട് ചെയ്യൂ.",
       importTitle: "ചോദ്യങ്ങൾ ഇംപോർട്ട് ചെയ്യുക (CSV)", importText: "25 കോളങ്ങളുള്ള ഫോർമാറ്റിലുള്ള CSV ഫയൽ തിരഞ്ഞെടുക്കൂ. സേവ് ചെയ്യുന്നതിന് മുൻപ് ഓരോ വരിയും പരിശോധിച്ച് ഫലം കാണിക്കും.",
       chooseFile: "CSV ഫയൽ തിരഞ്ഞെടുക്കൂ", checkFile: "ഫയൽ പരിശോധിക്കൂ", noFile: "ആദ്യം ഒരു CSV ഫയൽ തിരഞ്ഞെടുക്കൂ.",
@@ -99,7 +104,8 @@
     lang: localStorage.getItem("psc_lang") || "ml",
     adminPreview: null,
     adminMsg: "",
-    adminSearch: ""
+    adminSearch: "",
+    ownerError: ""
   };
 
   /* ---------- helpers ---------- */
@@ -124,6 +130,13 @@
   }
   function getAttempts() { const v = loadJSON("psc_attempts_v1", []); return Array.isArray(v) ? v : []; }
   function saveAttempts(a) { localStorage.setItem("psc_attempts_v1", JSON.stringify(a)); }
+  function isOwner() { return localStorage.getItem("psc_owner_v1") === "1"; }
+  async function sha256Hex(str) {
+    try {
+      const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
+      return Array.from(new Uint8Array(buf)).map(function (b) { return b.toString(16).padStart(2, "0"); }).join("");
+    } catch (e) { return ""; }
+  }
 
   function qText(q) { return state.lang === "en" ? (q.question_en || q.question_ml) : q.question_ml; }
   function optText(o) { return state.lang === "en" ? (o.en || o.ml) : o.ml; }
@@ -180,6 +193,9 @@
     document.querySelectorAll("[data-i18n]").forEach(function (el) { el.textContent = t(el.dataset.i18n); });
     document.querySelectorAll("nav a[data-nav]").forEach(function (a) { a.textContent = t(a.dataset.nav); });
     document.getElementById("langBtn").textContent = t("switchLang");
+    document.querySelectorAll('nav a[data-nav="admin"]').forEach(function (a) {
+      a.style.display = isOwner() ? "" : "none";
+    });
   }
 
   function setLang(lang) {
@@ -203,7 +219,7 @@
     else if (page === "test") renderTest();
     else if (page === "result") renderResult(parts[1]);
     else if (page === "history") renderHistory();
-    else if (page === "admin") renderAdmin();
+    else if (page === "admin") { if (isOwner()) renderAdmin(); else renderLocked(); }
     else renderHome();
     window.scrollTo(0, 0);
   }
@@ -830,13 +846,50 @@
   }
 
   /* ---------- admin ---------- */
+  function renderLocked() {
+    app.innerHTML = ''
+      + '<div class="page-head"><h1>' + esc(t("lockTitle")) + '</h1></div>'
+      + '<div class="card" style="max-width:520px;margin:0 auto;text-align:center">'
+      + '  <div class="set-icon" style="margin:0 auto 12px;width:54px;height:54px;font-size:24px">🔒</div>'
+      + '  <p class="muted" style="margin-bottom:16px">' + esc(t("lockText")) + '</p>'
+      + (state.ownerError ? '<div class="alert bad">' + esc(state.ownerError) + '</div>' : '')
+      + '  <div class="field" style="text-align:left;max-width:300px;margin:0 auto"><label for="ownerInput">' + esc(t("ownerCode")) + '</label>'
+      + '  <input type="password" class="input" id="ownerInput" autocomplete="off"></div>'
+      + '  <div class="btn-row" style="justify-content:center;margin-top:16px">'
+      + '    <button type="button" class="btn btn-primary" data-action="owner-unlock">' + esc(t("unlock")) + '</button>'
+      + '    <a class="btn btn-ghost" href="#/">' + esc(t("goHome")) + '</a>'
+      + '  </div>'
+      + '</div>';
+    const inp = document.getElementById("ownerInput");
+    if (inp) inp.focus();
+  }
+
+  async function tryUnlock() {
+    const el = document.getElementById("ownerInput");
+    const code = el ? el.value.trim() : "";
+    const ok = (await sha256Hex(code)) === OWNER_HASH;
+    if (ok) {
+      localStorage.setItem("psc_owner_v1", "1");
+      state.ownerError = "";
+      updateStatic();
+      renderAdmin();
+    } else {
+      state.ownerError = t("wrongCode");
+      renderLocked();
+    }
+  }
+
   function renderAdmin() {
+    if (!isOwner()) { renderLocked(); return; }
     const b = bank();
     const customIds = new Set(custom().map(function (q) { return q.id; }));
 
     let html = ''
-      + '<div class="page-head"><h1>' + esc(t("adminTitle")) + '</h1>'
-      + '<p class="muted" style="margin:0">' + esc(t("adminText")) + '</p></div>'
+      + '<div class="page-head" style="display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start;justify-content:space-between">'
+      + '  <div><h1>' + esc(t("adminTitle")) + '</h1>'
+      + '  <p class="muted" style="margin:0">' + esc(t("adminText")) + '</p></div>'
+      + '  <button type="button" class="btn btn-sm" data-action="lock-admin">🔒 ' + esc(t("lockBtn")) + '</button>'
+      + '</div>'
       + '<div class="card">'
       + '  <h3 style="font-size:16px;margin-bottom:4px">' + esc(t("importTitle")) + '</h3>'
       + '  <p class="muted small">' + esc(t("importText")) + '</p>'
@@ -926,10 +979,12 @@
   }
 
   /* ---------- events ---------- */
-  app.addEventListener("click", function (e) {
+  app.addEventListener("click", async function (e) {
     const el = e.target.closest("[data-action]");
     if (!el || el.disabled) return;
     const action = el.dataset.action;
+    if (action === "owner-unlock") { await tryUnlock(); return; }
+    if (action === "lock-admin") { localStorage.removeItem("psc_owner_v1"); state.ownerError = ""; updateStatic(); renderLocked(); return; }
     if (action === "start-test") { startTest(el.dataset.mode); return; }
     if (action === "pick") { pickOption(el.dataset.label); return; }
     if (action === "check-numeric") { checkNumeric(); return; }
@@ -963,6 +1018,13 @@
 
   app.addEventListener("change", function (e) {
     if (e.target && e.target.id === "csvFile") handleFile(e.target);
+  });
+
+  app.addEventListener("keydown", function (e) {
+    if (e.key === "Enter" && e.target && e.target.id === "ownerInput") {
+      e.preventDefault();
+      tryUnlock();
+    }
   });
 
   document.getElementById("langBtn").addEventListener("click", function () {
