@@ -19,7 +19,7 @@
       startPractice: "Start practice", takeMock: "Take a mock test",
       statQuestions: "Questions", statTopics: "Topic", statLangs: "Languages", statSource: "Source paper", statPapers: "Question sets",
       availableTitle: "Available question sets", availableText: "Kerala PSC — LDC", topicAge: "Maths · Problems on Age",
-      questionsWord: "questions", start: "Start",
+      questionsWord: "questions", setsWord: "sets", start: "Start",
       paperNote: 'The age questions come from "Problems on Age Part II" — Lakshya Kerala; questions 13 to 37 were restated from a scanned paper to match the answer key. The Kerala GK, Constitution, Geography, Reasoning, Current Affairs, Science, Indian GK, Computer Awareness and Maths sets are practice questions on commonly asked topics. Current Affairs questions use news of 2026, checked in December 2026. Check them with the original sources before using them as exam material.',
       practiceSetupTitle: "Practice test", practiceSetupText: "No timer and no negative marking. You see the answer and the steps right after each question.",
       mockSetupTitle: "Mock test", mockSetupText: "Timed test. A wrong answer gets a negative mark. You see the answers only after you submit.",
@@ -37,7 +37,7 @@
       clearHistory: "Clear history", date: "Date", mode: "Mode", marks: "Score", view: "View",
       lockTitle: "Owner only", lockText: "This page is for the site owner. Enter the owner code to open the question bank.",
       ownerCode: "Owner code", unlock: "Open page", wrongCode: "Wrong code. Try again.", lockBtn: "Lock page",
-      adminTitle: "Question bank", adminText: "Questions are loaded from data/questions.json (the age paper and 9 practice sets). Import a CSV file in the question bank format to add more.",
+      adminTitle: "Question bank", adminText: "Questions are loaded from data/questions.json (the age paper and 39 practice sets). Import a CSV file in the question bank format to add more.",
       importTitle: "Import questions (CSV)", importText: "Choose a CSV file in the 25-column format. Every row is checked first and the result is shown before saving.",
       chooseFile: "Choose CSV file", checkFile: "Check file", noFile: "Please choose a CSV file first.",
       validRows: "Valid rows", invalidRows: "Rows with errors", preview: "Preview", line: "Row", status: "Status", problem: "Problem",
@@ -63,7 +63,7 @@
       startPractice: "പരിശീലനം തുടങ്ങൂ", takeMock: "മോക്ക് ടെസ്റ്റ് എഴുതൂ",
       statQuestions: "ചോദ്യങ്ങൾ", statTopics: "വിഷയം", statLangs: "ഭാഷകൾ", statSource: "ഉറവിട പേപ്പർ", statPapers: "ചോദ്യസെറ്റുകൾ",
       availableTitle: "ലഭ്യമായ ചോദ്യശേഖരം", availableText: "കേരള PSC — LDC", topicAge: "ഗണിതം · പ്രായം",
-      questionsWord: "ചോദ്യങ്ങൾ", start: "തുടങ്ങൂ",
+      questionsWord: "ചോദ്യങ്ങൾ", setsWord: "സെറ്റുകൾ", start: "തുടങ്ങൂ",
       paperNote: '"Problems on Age Part II" — ലക്ഷ്യ കേരള പേപ്പറിൽ നിന്നുള്ള പ്രായ ചോദ്യങ്ങൾ; 13 മുതൽ 37 വരെയുള്ളവ ഉത്തരസൂചികയ്ക്ക് ഒത്ത ലളിതരൂപത്തിൽ എഴുതിയതാണ്. കേരള പഠനം, ഭരണഘടന, ഭൂമിശാസ്ത്രം, യുക്തിചിന്ത, സമകാലിക വിഷയങ്ങൾ, ശാസ്ത്രം, ഇന്ത്യൻ പൊതുവിജ്ഞാനം, കമ്പ്യൂട്ടർ പരിജ്ഞാനം, ഗണിതം സെറ്റുകൾ പൊതുവായി ചോദിക്കുന്ന വിഷയങ്ങളെ അടിസ്ഥാനമാക്കിയുള്ള പരിശീലന ചോദ്യങ്ങളാണ്. സമകാലിക വിഷയ ചോദ്യങ്ങൾ 2026 ഡിസംബറിൽ ഒത്തുനോക്കിയ 2026-ലെ വാർത്തകളെ അടിസ്ഥാനമാക്കിയുള്ളവയാണ്. ഒറിജിനൽ ഉറവിടങ്ങളിൽ ഒത്തുനോക്കിയ ശേഷം ഉപയോഗിക്കുക.',
       practiceSetupTitle: "പരിശീലന ടെസ്റ്റ്", practiceSetupText: "സമയപരിധിയും നെഗറ്റീവ് മാർക്കിംഗും ഇല്ല. ഓരോ ചോദ്യത്തിനും ശേഷം ഉത്തരവും ഘട്ടങ്ങളും കാണാം.",
       mockSetupTitle: "മോക്ക് ടെസ്റ്റ്", mockSetupText: "സമയപരിധി ഉണ്ട്. തെറ്റായ ഉത്തരത്തിന് മാർക്ക് കുറയും. സമർപ്പിച്ച ശേഷം മാത്രം ഉത്തരങ്ങൾ കാണാം.",
@@ -81,7 +81,7 @@
       clearHistory: "ചരിത്രം മായ്ക്കൂ", date: "തീയതി", mode: "മോഡ്", marks: "സ്കോർ", view: "കാണൂ",
       lockTitle: "ഉടമയ്ക്ക് മാത്രം", lockText: "ഈ പേജ് സൈറ്റ് ഉടമയ്ക്കുള്ളതാണ്. ചോദ്യശേഖരം തുറക്കാൻ ഉടമയുടെ കോഡ് നൽകൂ.",
       ownerCode: "ഉടമയുടെ കോഡ്", unlock: "പേജ് തുറക്കൂ", wrongCode: "തെറ്റായ കോഡ്. വീണ്ടും ശ്രമിക്കൂ.", lockBtn: "പേജ് ലോക്ക് ചെയ്യൂ",
-      adminTitle: "ചോദ്യശേഖരം", adminText: "പ്രായ ചോദ്യപേപ്പറും 9 പരിശീലന സെറ്റുകളും ഇവിടെ ലോഡ് ചെയ്തിരിക്കുന്നു. കൂടുതൽ ചോദ്യങ്ങൾ ചേർക്കാൻ ചോദ്യശേഖര ഫോർമാറ്റിലുള്ള CSV ഫയൽ ഇംപോർട്ട് ചെയ്യൂ.",
+      adminTitle: "ചോദ്യശേഖരം", adminText: "പ്രായ ചോദ്യപേപ്പറും 39 പരിശീലന സെറ്റുകളും ഇവിടെ ലോഡ് ചെയ്തിരിക്കുന്നു. കൂടുതൽ ചോദ്യങ്ങൾ ചേർക്കാൻ ചോദ്യശേഖര ഫോർമാറ്റിലുള്ള CSV ഫയൽ ഇംപോർട്ട് ചെയ്യൂ.",
       importTitle: "ചോദ്യങ്ങൾ ഇംപോർട്ട് ചെയ്യുക (CSV)", importText: "25 കോളങ്ങളുള്ള ഫോർമാറ്റിലുള്ള CSV ഫയൽ തിരഞ്ഞെടുക്കൂ. സേവ് ചെയ്യുന്നതിന് മുൻപ് ഓരോ വരിയും പരിശോധിച്ച് ഫലം കാണിക്കും.",
       chooseFile: "CSV ഫയൽ തിരഞ്ഞെടുക്കൂ", checkFile: "ഫയൽ പരിശോധിക്കൂ", noFile: "ആദ്യം ഒരു CSV ഫയൽ തിരഞ്ഞെടുക്കൂ.",
       validRows: "ശരിയായ വരികൾ", invalidRows: "തെറ്റുള്ള വരികൾ", preview: "പ്രിവ്യൂ", line: "വരി", status: "നില", problem: "പ്രശ്നം",
@@ -162,10 +162,16 @@
     bank().forEach(function (q) {
       const slug = q.topic || "general";
       if (!map[slug]) {
-        map[slug] = { slug: slug, label: paperLabel(q), subject: subjectLabel(q), exam: q.exam || "ldc", count: 0 };
+        map[slug] = { slug: slug, label: paperLabel(q), subject: subjectLabel(q), exam: q.exam || "ldc", count: 0, sets: {}, setCount: 0 };
         list.push(map[slug]);
       }
+      const pk = state.lang === "en" ? (q.paper_en || q.paper_ml) : (q.paper_ml || q.paper_en);
+      if (pk && !map[slug].sets[pk]) { map[slug].sets[pk] = 1; map[slug].setCount++; }
       map[slug].count++;
+    });
+    list.forEach(function (tp) {
+      if (tp.setCount > 1) tp.label = tp.subject;
+      delete tp.sets;
     });
     return list;
   }
@@ -267,7 +273,7 @@
         + '  <div class="set-icon">' + esc(topicIcon(tp.slug)) + '</div>'
         + '  <div class="set-info">'
         + '    <h3>' + esc(tp.label) + '</h3>'
-        + '    <p class="muted small">' + esc(tp.subject) + ' · ' + tp.count + ' ' + esc(t("questionsWord")) + '</p>'
+        + '    <p class="muted small">' + (tp.setCount > 1 ? tp.setCount + ' ' + esc(t("setsWord")) + ' · ' : esc(tp.subject) + ' · ') + tp.count + ' ' + esc(t("questionsWord")) + '</p>'
         + '    <div class="chips"><span class="chip">' + esc(String(tp.exam).toUpperCase()) + '</span></div>'
         + '  </div>'
         + '  <div class="btn-row">'
@@ -1096,7 +1102,7 @@
 
   /* ---------- boot ---------- */
   updateStatic();
-  fetch("data/questions.json?v=5")
+  fetch("data/questions.json?v=6")
     .then(function (r) { return r.json(); })
     .then(function (data) { BASE = Array.isArray(data) ? data : []; route(); })
     .catch(function () { BASE = []; route(); });
