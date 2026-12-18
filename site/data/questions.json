@@ -6048,5 +6048,1205 @@
   "source": "Practice set (Indian GK)",
   "source_year": "",
   "source_question_no": 12
+ },
+ {
+  "id": 122,
+  "type": "single_choice",
+  "subject": "computer-awareness",
+  "subject_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം",
+  "subject_en": "Computer Awareness",
+  "topic": "computer-awareness",
+  "paper_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Computer Awareness — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "CPU എന്നതിന്റെ പൂർണരൂപം എന്ത്?",
+  "question_en": "What is the full form of CPU?",
+  "explanation_ml": "CPU എന്നാൽ Central Processing Unit (സെൻട്രൽ പ്രോസസ്സിംഗ് യൂണിറ്റ്). കമ്പ്യൂട്ടറിന്റെ ചിന്തിക്കുന്ന ഭാഗം എന്നും ഇതിനെ വിളിക്കുന്നു.",
+  "explanation_en": "CPU stands for Central Processing Unit. It is also called the brain of the computer.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "സെൻട്രൽ പ്രോസസ്സിംഗ് യൂണിറ്റ്",
+    "en": "Central Processing Unit",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "കമ്പ്യൂട്ടർ പേഴ്സണൽ യൂണിറ്റ്",
+    "en": "Computer Personal Unit",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "സെൻട്രൽ പ്രോഗ്രാം യൂണിറ്റ്",
+    "en": "Central Program Unit",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "കൺട്രോൾ പ്രോഗ്രാം യൂണിറ്റ്",
+    "en": "Control Program Unit",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Computer Awareness)",
+  "source_year": "",
+  "source_question_no": 1
+ },
+ {
+  "id": 123,
+  "type": "single_choice",
+  "subject": "computer-awareness",
+  "subject_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം",
+  "subject_en": "Computer Awareness",
+  "topic": "computer-awareness",
+  "paper_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Computer Awareness — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "താഴെയുള്ളവയിൽ ഇൻപുട്ട് ഉപകരണം ഏത്?",
+  "question_en": "Which of the following is an input device?",
+  "explanation_ml": "കീബോർഡ് ഡാറ്റ കമ്പ്യൂട്ടറിലേക്ക് നൽകുന്ന ഇൻപുട്ട് ഉപകരണമാണ്. മോണിറ്റർ, പ്രിന്റർ, സ്പീക്കർ എന്നിവ ഔട്ട്പുട്ട് ഉപകരണങ്ങളാണ്.",
+  "explanation_en": "A keyboard is an input device that enters data into the computer. A monitor, printer and speaker are output devices.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "മോണിറ്റർ",
+    "en": "Monitor",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "കീബോർഡ്",
+    "en": "Keyboard",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "പ്രിന്റർ",
+    "en": "Printer",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "സ്പീക്കർ",
+    "en": "Speaker",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Computer Awareness)",
+  "source_year": "",
+  "source_question_no": 2
+ },
+ {
+  "id": 124,
+  "type": "single_choice",
+  "subject": "computer-awareness",
+  "subject_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം",
+  "subject_en": "Computer Awareness",
+  "topic": "computer-awareness",
+  "paper_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Computer Awareness — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ബൂട്ടിംഗ് നിർദ്ദേശങ്ങൾ സൂക്ഷിക്കുന്ന, സാധാരണയായി വായിക്കാൻ മാത്രം കഴിയുന്ന മെമ്മറി ഏത്?",
+  "question_en": "Which memory stores the start-up instructions and normally can only be read?",
+  "explanation_ml": "ROM (Read Only Memory) കമ്പ്യൂട്ടർ ഓൺ ചെയ്യുമ്പോഴുള്ള നിർദ്ദേശങ്ങൾ സൂക്ഷിക്കുന്നു. അതിൽ സാധാരണയായി എഴുതാൻ കഴിയില്ല.",
+  "explanation_en": "ROM (Read Only Memory) keeps the start-up instructions. It normally cannot be written to.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "RAM",
+    "en": "RAM",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ROM",
+    "en": "ROM",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "കാഷെ",
+    "en": "Cache",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഹാർഡ് ഡിസ്ക്",
+    "en": "Hard disk",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Computer Awareness)",
+  "source_year": "",
+  "source_question_no": 3
+ },
+ {
+  "id": 125,
+  "type": "single_choice",
+  "subject": "computer-awareness",
+  "subject_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം",
+  "subject_en": "Computer Awareness",
+  "topic": "computer-awareness",
+  "paper_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Computer Awareness — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "കമ്പ്യൂട്ടറിന്റെ പിതാവ് എന്ന് അറിയപ്പെടുന്നത് ആര്?",
+  "question_en": "Who is known as the father of the computer?",
+  "explanation_ml": "ചാൾസ് ബാബേജിനെ കമ്പ്യൂട്ടറിന്റെ പിതാവ് എന്ന് വിളിക്കുന്നു. അദ്ദേഹം Analytical Engine എന്ന യന്ത്രം രൂപകൽപ്പന ചെയ്തു.",
+  "explanation_en": "Charles Babbage is called the father of the computer. He designed the Analytical Engine.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ചാൾസ് ബാബേജ്",
+    "en": "Charles Babbage",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "ജോൺ വോൺ ന്യൂമാൻ",
+    "en": "John von Neumann",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "അലൻ ട്യൂറിംഗ്",
+    "en": "Alan Turing",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ബിൽ ഗേറ്റ്സ്",
+    "en": "Bill Gates",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Computer Awareness)",
+  "source_year": "",
+  "source_question_no": 4
+ },
+ {
+  "id": 126,
+  "type": "single_choice",
+  "subject": "computer-awareness",
+  "subject_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം",
+  "subject_en": "Computer Awareness",
+  "topic": "computer-awareness",
+  "paper_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Computer Awareness — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "1 കിലോബൈറ്റ് (KB) എത്ര ബൈറ്റുകൾക്ക് തുല്യമാണ്?",
+  "question_en": "1 kilobyte (KB) is equal to how many bytes?",
+  "explanation_ml": "കമ്പ്യൂട്ടർ മെമ്മറിയിൽ 1 KB = 1024 ബൈറ്റുകൾ.",
+  "explanation_en": "In computer memory, 1 KB = 1024 bytes.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "100",
+    "en": "100",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "1000",
+    "en": "1000",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "1024",
+    "en": "1024",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "2048",
+    "en": "2048",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Computer Awareness)",
+  "source_year": "",
+  "source_question_no": 5
+ },
+ {
+  "id": 127,
+  "type": "single_choice",
+  "subject": "computer-awareness",
+  "subject_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം",
+  "subject_en": "Computer Awareness",
+  "topic": "computer-awareness",
+  "paper_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Computer Awareness — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "അവസാനം ചെയ്ത പ്രവർത്തനം പിൻവലിക്കാൻ (undo) ഉപയോഗിക്കുന്ന കീ ഏത്?",
+  "question_en": "Which key combination is used to undo the last action?",
+  "explanation_ml": "Ctrl+Z അവസാന പ്രവർത്തനം പിൻവലിക്കുന്നു. Ctrl+X മുറിച്ചെടുക്കാനും Ctrl+C പകർത്താനും ഉപയോഗിക്കുന്നു.",
+  "explanation_en": "Ctrl+Z undoes the last action. Ctrl+X cuts and Ctrl+C copies.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "Ctrl + Z",
+    "en": "Ctrl + Z",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "Ctrl + X",
+    "en": "Ctrl + X",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "Ctrl + C",
+    "en": "Ctrl + C",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "Ctrl + P",
+    "en": "Ctrl + P",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Computer Awareness)",
+  "source_year": "",
+  "source_question_no": 6
+ },
+ {
+  "id": 128,
+  "type": "single_choice",
+  "subject": "computer-awareness",
+  "subject_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം",
+  "subject_en": "Computer Awareness",
+  "topic": "computer-awareness",
+  "paper_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Computer Awareness — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "GUI എന്നതിന്റെ പൂർണരൂപം എന്ത്?",
+  "question_en": "What does GUI stand for?",
+  "explanation_ml": "GUI എന്നാൽ Graphical User Interface. ഐക്കണുകളും വിൻഡോകളും ഉപയോഗിച്ച് പ്രവർത്തിക്കുന്ന സംവിധാനമാണിത്.",
+  "explanation_en": "GUI stands for Graphical User Interface. It lets users work with icons and windows.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഗ്രാഫിക്കൽ യൂസർ ഇന്റർഫേസ്",
+    "en": "Graphical User Interface",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "ജനറൽ യൂസർ ഇന്റർഫേസ്",
+    "en": "General User Interface",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ഗ്രാഫിക്കൽ യൂട്ടിലിറ്റി ഇന്റർഫേസ്",
+    "en": "Graphical Utility Interface",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഗ്ലോബൽ യൂസർ ഇന്റർഫേസ്",
+    "en": "Global User Interface",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Computer Awareness)",
+  "source_year": "",
+  "source_question_no": 7
+ },
+ {
+  "id": 129,
+  "type": "single_choice",
+  "subject": "computer-awareness",
+  "subject_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം",
+  "subject_en": "Computer Awareness",
+  "topic": "computer-awareness",
+  "paper_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Computer Awareness — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "ഇവയിൽ ഓപ്പറേറ്റിംഗ് സിസ്റ്റത്തിന് ഉദാഹരണം ഏത്?",
+  "question_en": "Which of these is an example of an operating system?",
+  "explanation_ml": "Windows ഒരു ഓപ്പറേറ്റിംഗ് സിസ്റ്റമാണ്. MS Word, Chrome, Photoshop എന്നിവ ആപ്ലിക്കേഷൻ സോഫ്റ്റ്വെയറാണ്.",
+  "explanation_en": "Windows is an operating system. MS Word, Chrome and Photoshop are application software.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "വിൻഡോസ്",
+    "en": "Windows",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "എംഎസ് വേഡ്",
+    "en": "MS Word",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ഗൂഗിൾ ക്രോം",
+    "en": "Google Chrome",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഫോട്ടോഷോപ്പ്",
+    "en": "Photoshop",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Computer Awareness)",
+  "source_year": "",
+  "source_question_no": 8
+ },
+ {
+  "id": 130,
+  "type": "single_choice",
+  "subject": "computer-awareness",
+  "subject_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം",
+  "subject_en": "Computer Awareness",
+  "topic": "computer-awareness",
+  "paper_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Computer Awareness — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "സോഫ്റ്റ് കോപ്പി ഔട്ട്പുട്ട് കാണിക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണം ഏത്?",
+  "question_en": "Which device shows soft copy output?",
+  "explanation_ml": "മോണിറ്റർ സ്ക്രീനിൽ ഫലം കാണിക്കുന്നു; ഇതിനെ സോഫ്റ്റ് കോപ്പി എന്ന് വിളിക്കുന്നു. പ്രിന്റർ പേപ്പറിൽ അച്ചടിക്കുന്ന ഹാർഡ് കോപ്പി നൽകുന്നു.",
+  "explanation_en": "A monitor shows the result on screen; this is called soft copy. A printer gives hard copy on paper.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "മോണിറ്റർ",
+    "en": "Monitor",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "പ്രിന്റർ",
+    "en": "Printer",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "സ്കാനർ",
+    "en": "Scanner",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "പ്ലോട്ടർ",
+    "en": "Plotter",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Computer Awareness)",
+  "source_year": "",
+  "source_question_no": 9
+ },
+ {
+  "id": 131,
+  "type": "single_choice",
+  "subject": "computer-awareness",
+  "subject_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം",
+  "subject_en": "Computer Awareness",
+  "topic": "computer-awareness",
+  "paper_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Computer Awareness — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ബൈനറി സംഖ്യയിൽ ദശാംശ സംഖ്യ 10 എങ്ങനെ എഴുതും?",
+  "question_en": "How is the decimal number 10 written in binary?",
+  "explanation_ml": "10 = 8 + 2. അതിനാൽ ബൈനറിയിൽ 10 എന്നത് 1010 ആണ്.",
+  "explanation_en": "10 = 8 + 2. So in binary, 10 is written as 1010.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "1010",
+    "en": "1010",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "1100",
+    "en": "1100",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "1001",
+    "en": "1001",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "1110",
+    "en": "1110",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Computer Awareness)",
+  "source_year": "",
+  "source_question_no": 10
+ },
+ {
+  "id": 132,
+  "type": "single_choice",
+  "subject": "computer-awareness",
+  "subject_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം",
+  "subject_en": "Computer Awareness",
+  "topic": "computer-awareness",
+  "paper_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Computer Awareness — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "WWW എന്നതിന്റെ പൂർണരൂപം എന്ത്?",
+  "question_en": "What does WWW stand for?",
+  "explanation_ml": "WWW എന്നാൽ World Wide Web. ഇന്റർനെറ്റിൽ പരസ്പരം ബന്ധിപ്പിച്ച പേജുകളുടെ സംവിധാനമാണിത്.",
+  "explanation_en": "WWW stands for World Wide Web. It is the system of linked pages on the internet.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "വേൾഡ് വൈഡ് വെബ്",
+    "en": "World Wide Web",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "വേൾഡ് വെബ് വർക്ക്",
+    "en": "World Web Work",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "വൈഡ് വേൾഡ് വെബ്",
+    "en": "Wide World Web",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "വേൾഡ് വൈഡ് വേർക്ക്",
+    "en": "World Wide Work",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Computer Awareness)",
+  "source_year": "",
+  "source_question_no": 11
+ },
+ {
+  "id": 133,
+  "type": "single_choice",
+  "subject": "computer-awareness",
+  "subject_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം",
+  "subject_en": "Computer Awareness",
+  "topic": "computer-awareness",
+  "paper_ml": "കമ്പ്യൂട്ടർ പരിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Computer Awareness — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "PDF എന്നതിന്റെ പൂർണരൂപം എന്ത്?",
+  "question_en": "What does PDF stand for?",
+  "explanation_ml": "PDF എന്നാൽ Portable Document Format. ഫയലുകൾ വിവിധ ഉപകരണങ്ങളിൽ ഒരേ രീതിയിൽ കാണിക്കാൻ ഇത് ഉപയോഗിക്കുന്നു.",
+  "explanation_en": "PDF stands for Portable Document Format. It shows a file the same way on different devices.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "പോർട്ടബിൾ ഡോക്യുമെന്റ് ഫോർമാറ്റ്",
+    "en": "Portable Document Format",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "പ്രിന്റഡ് ഡോക്യുമെന്റ് ഫോർമാറ്റ്",
+    "en": "Printed Document Format",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "പേഴ്സണൽ ഡോക്യുമെന്റ് ഫോർമാറ്റ്",
+    "en": "Personal Document Format",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "പോർട്ടബിൾ ഡാറ്റ ഫോർമാറ്റ്",
+    "en": "Portable Data Format",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Computer Awareness)",
+  "source_year": "",
+  "source_question_no": 12
+ },
+ {
+  "id": 134,
+  "type": "single_choice",
+  "subject": "maths",
+  "subject_ml": "ഗണിതം",
+  "subject_en": "Maths",
+  "topic": "maths",
+  "paper_ml": "ഗണിതം — സെറ്റ് 1",
+  "paper_en": "Maths — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "12, 18 എന്നിവയുടെ ലഘുതമ സാധാരണ ഗുണിതം (LCM) എത്ര?",
+  "question_en": "What is the LCM of 12 and 18?",
+  "explanation_ml": "12 = 2² × 3, 18 = 2 × 3². അതിനാൽ LCM = 2² × 3² = 4 × 9 = 36.",
+  "explanation_en": "12 = 2² × 3 and 18 = 2 × 3². So LCM = 2² × 3² = 4 × 9 = 36.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "24",
+    "en": "24",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "36",
+    "en": "36",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "54",
+    "en": "54",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "72",
+    "en": "72",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Maths)",
+  "source_year": "",
+  "source_question_no": 1
+ },
+ {
+  "id": 135,
+  "type": "single_choice",
+  "subject": "maths",
+  "subject_ml": "ഗണിതം",
+  "subject_en": "Maths",
+  "topic": "maths",
+  "paper_ml": "ഗണിതം — സെറ്റ് 1",
+  "paper_en": "Maths — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "36, 48 എന്നിവയുടെ ഉത്തമ സാധാരണ ഘടകം (HCF) എത്ര?",
+  "question_en": "What is the HCF of 36 and 48?",
+  "explanation_ml": "36 = 2² × 3², 48 = 2⁴ × 3. പൊതുവായ ഘടകങ്ങൾ = 2² × 3 = 12.",
+  "explanation_en": "36 = 2² × 3² and 48 = 2⁴ × 3. The common factors give 2² × 3 = 12.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "6",
+    "en": "6",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "8",
+    "en": "8",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "12",
+    "en": "12",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "16",
+    "en": "16",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Maths)",
+  "source_year": "",
+  "source_question_no": 2
+ },
+ {
+  "id": 136,
+  "type": "single_choice",
+  "subject": "maths",
+  "subject_ml": "ഗണിതം",
+  "subject_en": "Maths",
+  "topic": "maths",
+  "paper_ml": "ഗണിതം — സെറ്റ് 1",
+  "paper_en": "Maths — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "₹5000-ന് പ്രതിവർഷം 8% സാധാരണ പലിശ നിരക്കിൽ 2 വർഷത്തേക്ക് ലഭിക്കുന്ന പലിശ എത്ര?",
+  "question_en": "What is the simple interest on ₹5000 at 8% per annum for 2 years?",
+  "explanation_ml": "സാധാരണ പലിശ = P × R × T / 100 = 5000 × 8 × 2 / 100 = ₹800.",
+  "explanation_en": "Simple interest = P × R × T / 100 = 5000 × 8 × 2 / 100 = ₹800.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "₹400",
+    "en": "₹400",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "₹800",
+    "en": "₹800",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "₹1000",
+    "en": "₹1000",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "₹1600",
+    "en": "₹1600",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Maths)",
+  "source_year": "",
+  "source_question_no": 3
+ },
+ {
+  "id": 137,
+  "type": "single_choice",
+  "subject": "maths",
+  "subject_ml": "ഗണിതം",
+  "subject_en": "Maths",
+  "topic": "maths",
+  "paper_ml": "ഗണിതം — സെറ്റ് 1",
+  "paper_en": "Maths — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "240-ന്റെ 25% എത്ര?",
+  "question_en": "What is 25% of 240?",
+  "explanation_ml": "240 × 25 / 100 = 240 / 4 = 60.",
+  "explanation_en": "240 × 25 / 100 = 240 / 4 = 60.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "48",
+    "en": "48",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "60",
+    "en": "60",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "72",
+    "en": "72",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "80",
+    "en": "80",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Maths)",
+  "source_year": "",
+  "source_question_no": 4
+ },
+ {
+  "id": 138,
+  "type": "single_choice",
+  "subject": "maths",
+  "subject_ml": "ഗണിതം",
+  "subject_en": "Maths",
+  "topic": "maths",
+  "paper_ml": "ഗണിതം — സെറ്റ് 1",
+  "paper_en": "Maths — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "5, 10, 15, 20, 25 എന്നിവയുടെ ശരാശരി എത്ര?",
+  "question_en": "What is the average of 5, 10, 15, 20 and 25?",
+  "explanation_ml": "തുക = 5 + 10 + 15 + 20 + 25 = 75. എണ്ണം = 5. ശരാശരി = 75 / 5 = 15.",
+  "explanation_en": "Sum = 5 + 10 + 15 + 20 + 25 = 75. Count = 5. Average = 75 / 5 = 15.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "12",
+    "en": "12",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "15",
+    "en": "15",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "16",
+    "en": "16",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "18",
+    "en": "18",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Maths)",
+  "source_year": "",
+  "source_question_no": 5
+ },
+ {
+  "id": 139,
+  "type": "single_choice",
+  "subject": "maths",
+  "subject_ml": "ഗണിതം",
+  "subject_en": "Maths",
+  "topic": "maths",
+  "paper_ml": "ഗണിതം — സെറ്റ് 1",
+  "paper_en": "Maths — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "1 മണിക്കൂറിനും 20 മിനിറ്റിനും ഇടയിലുള്ള അനുപാതം എത്ര?",
+  "question_en": "What is the ratio of 1 hour to 20 minutes?",
+  "explanation_ml": "1 മണിക്കൂർ = 60 മിനിറ്റ്. 60 : 20 = 3 : 1.",
+  "explanation_en": "1 hour = 60 minutes. 60 : 20 = 3 : 1.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "3 : 1",
+    "en": "3 : 1",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "1 : 3",
+    "en": "1 : 3",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "4 : 1",
+    "en": "4 : 1",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "2 : 1",
+    "en": "2 : 1",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Maths)",
+  "source_year": "",
+  "source_question_no": 6
+ },
+ {
+  "id": 140,
+  "type": "single_choice",
+  "subject": "maths",
+  "subject_ml": "ഗണിതം",
+  "subject_en": "Maths",
+  "topic": "maths",
+  "paper_ml": "ഗണിതം — സെറ്റ് 1",
+  "paper_en": "Maths — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "മണിക്കൂറിൽ 60 കി.മീ വേഗതയിൽ പോകുന്ന ട്രെയിൻ 2.5 മണിക്കൂറിൽ എത്ര ദൂരം പോകും?",
+  "question_en": "A train runs at 60 km/h. How far does it go in 2.5 hours?",
+  "explanation_ml": "ദൂരം = വേഗത × സമയം = 60 × 2.5 = 150 കി.മീ.",
+  "explanation_en": "Distance = speed × time = 60 × 2.5 = 150 km.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "120 കി.മീ",
+    "en": "120 km",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "140 കി.മീ",
+    "en": "140 km",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "150 കി.മീ",
+    "en": "150 km",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "180 കി.മീ",
+    "en": "180 km",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Maths)",
+  "source_year": "",
+  "source_question_no": 7
+ },
+ {
+  "id": 141,
+  "type": "single_choice",
+  "subject": "maths",
+  "subject_ml": "ഗണിതം",
+  "subject_en": "Maths",
+  "topic": "maths",
+  "paper_ml": "ഗണിതം — സെറ്റ് 1",
+  "paper_en": "Maths — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു ജോലി A 10 ദിവസത്തിലും B 15 ദിവസത്തിലും ചെയ്യും. ഇരുവരും കൂടി എത്ര ദിവസത്തിൽ ചെയ്യും?",
+  "question_en": "A can do a work in 10 days and B in 15 days. How many days will they take together?",
+  "explanation_ml": "ഒരു ദിവസം: A ചെയ്യുന്നത് 1/10, B ചെയ്യുന്നത് 1/15. കൂടിയാൽ 1/10 + 1/15 = 5/30 = 1/6. അതായത് 6 ദിവസം.",
+  "explanation_en": "In one day: A does 1/10 and B does 1/15. Together they do 1/10 + 1/15 = 5/30 = 1/6 of the work, so 6 days.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "5 ദിവസം",
+    "en": "5 days",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "6 ദിവസം",
+    "en": "6 days",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "8 ദിവസം",
+    "en": "8 days",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "12 ദിവസം",
+    "en": "12 days",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Maths)",
+  "source_year": "",
+  "source_question_no": 8
+ },
+ {
+  "id": 142,
+  "type": "single_choice",
+  "subject": "maths",
+  "subject_ml": "ഗണിതം",
+  "subject_en": "Maths",
+  "topic": "maths",
+  "paper_ml": "ഗണിതം — സെറ്റ് 1",
+  "paper_en": "Maths — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "₹400 വിലയുള്ള വസ്തു ₹450-ന് വിറ്റാൽ ലാഭ ശതമാനം എത്ര?",
+  "question_en": "An item bought for ₹400 is sold for ₹450. What is the profit percentage?",
+  "explanation_ml": "ലാഭം = 450 − 400 = ₹50. ലാഭ% = 50 / 400 × 100 = 12.5%.",
+  "explanation_en": "Profit = 450 − 400 = ₹50. Profit % = 50 / 400 × 100 = 12.5%.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "10%",
+    "en": "10%",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "11.5%",
+    "en": "11.5%",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "12.5%",
+    "en": "12.5%",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "15%",
+    "en": "15%",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Maths)",
+  "source_year": "",
+  "source_question_no": 9
+ },
+ {
+  "id": 143,
+  "type": "single_choice",
+  "subject": "maths",
+  "subject_ml": "ഗണിതം",
+  "subject_en": "Maths",
+  "topic": "maths",
+  "paper_ml": "ഗണിതം — സെറ്റ് 1",
+  "paper_en": "Maths — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "729-ന്റെ വർഗമൂലം എത്ര?",
+  "question_en": "What is the square root of 729?",
+  "explanation_ml": "27 × 27 = 729. അതിനാൽ √729 = 27.",
+  "explanation_en": "27 × 27 = 729. So the square root of 729 is 27.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "23",
+    "en": "23",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "27",
+    "en": "27",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "29",
+    "en": "29",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "33",
+    "en": "33",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Maths)",
+  "source_year": "",
+  "source_question_no": 10
+ },
+ {
+  "id": 144,
+  "type": "single_choice",
+  "subject": "maths",
+  "subject_ml": "ഗണിതം",
+  "subject_en": "Maths",
+  "topic": "maths",
+  "paper_ml": "ഗണിതം — സെറ്റ് 1",
+  "paper_en": "Maths — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "3x + 5 = 20 ആയാൽ x ന്റെ വില എത്ര?",
+  "question_en": "If 3x + 5 = 20, what is the value of x?",
+  "explanation_ml": "3x = 20 − 5 = 15. അതിനാൽ x = 15 / 3 = 5.",
+  "explanation_en": "3x = 20 − 5 = 15. So x = 15 / 3 = 5.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "3",
+    "en": "3",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "4",
+    "en": "4",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "5",
+    "en": "5",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "6",
+    "en": "6",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Maths)",
+  "source_year": "",
+  "source_question_no": 11
+ },
+ {
+  "id": 145,
+  "type": "single_choice",
+  "subject": "maths",
+  "subject_ml": "ഗണിതം",
+  "subject_en": "Maths",
+  "topic": "maths",
+  "paper_ml": "ഗണിതം — സെറ്റ് 1",
+  "paper_en": "Maths — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "₹1000-ന് പ്രതിവർഷം 10% കൂട്ടുപലിശയിൽ 2 വർഷത്തേക്ക് ലഭിക്കുന്ന പലിശ എത്ര?",
+  "question_en": "What is the compound interest on ₹1000 at 10% per annum for 2 years?",
+  "explanation_ml": "തുക = 1000 × (1.1)² = 1000 × 1.21 = ₹1210. പലിശ = 1210 − 1000 = ₹210.",
+  "explanation_en": "Amount = 1000 × (1.1)² = 1000 × 1.21 = ₹1210. Interest = 1210 − 1000 = ₹210.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "₹200",
+    "en": "₹200",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "₹210",
+    "en": "₹210",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "₹220",
+    "en": "₹220",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "₹240",
+    "en": "₹240",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Maths)",
+  "source_year": "",
+  "source_question_no": 12
  }
 ]
