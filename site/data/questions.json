@@ -4848,5 +4848,1205 @@
   "source": "Current affairs (2026)",
   "source_year": "2026",
   "source_question_no": 12
+ },
+ {
+  "id": 98,
+  "type": "single_choice",
+  "subject": "science",
+  "subject_ml": "ശാസ്ത്രം",
+  "subject_en": "Science",
+  "topic": "science",
+  "paper_ml": "ശാസ്ത്രം — സെറ്റ് 1",
+  "paper_en": "Science — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "ബലത്തിന്റെ SI യൂണിറ്റ് ഏത്?",
+  "question_en": "What is the SI unit of force?",
+  "explanation_ml": "ബലം = പിണ്ഡം × ത്വരണം. യൂണിറ്റ് kg·m/s² ആണ്, അതിനെ ന്യൂട്ടൺ (N) എന്ന് വിളിക്കുന്നു.",
+  "explanation_en": "Force = mass × acceleration. Its unit kg·m/s² is called the newton (N).",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ജൂൾ",
+    "en": "Joule",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ന്യൂട്ടൺ",
+    "en": "Newton",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "വാട്ട്",
+    "en": "Watt",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "പാസ്കൽ",
+    "en": "Pascal",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Science)",
+  "source_year": "",
+  "source_question_no": 1
+ },
+ {
+  "id": 99,
+  "type": "single_choice",
+  "subject": "science",
+  "subject_ml": "ശാസ്ത്രം",
+  "subject_en": "Science",
+  "topic": "science",
+  "paper_ml": "ശാസ്ത്രം — സെറ്റ് 1",
+  "paper_en": "Science — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "സാധാരണ ഉപ്പിന്റെ രാസസൂത്രം ഏത്?",
+  "question_en": "What is the chemical formula of common salt?",
+  "explanation_ml": "സാധാരണ ഉപ്പ് സോഡിയം ക്ലോറൈഡ് ആണ്. അതിന്റെ രാസസൂത്രം NaCl.",
+  "explanation_en": "Common salt is sodium chloride. Its chemical formula is NaCl.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "KCl",
+    "en": "KCl",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "NaCl",
+    "en": "NaCl",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "NaOH",
+    "en": "NaOH",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "NaHCO₃",
+    "en": "NaHCO₃",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Science)",
+  "source_year": "",
+  "source_question_no": 2
+ },
+ {
+  "id": 100,
+  "type": "single_choice",
+  "subject": "science",
+  "subject_ml": "ശാസ്ത്രം",
+  "subject_en": "Science",
+  "topic": "science",
+  "paper_ml": "ശാസ്ത്രം — സെറ്റ് 1",
+  "paper_en": "Science — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "സൂര്യപ്രകാശത്തിന്റെ സഹായത്തോടെ ത്വക്കിൽ നിർമ്മിക്കപ്പെടുന്ന ജീവകം ഏത്?",
+  "question_en": "Which vitamin is made in the skin with the help of sunlight?",
+  "explanation_ml": "സൂര്യപ്രകാശത്തിലെ അൾട്രാവയലറ്റ് കിരണങ്ങൾ ത്വക്കിൽ ജീവകം D നിർമ്മിക്കാൻ സഹായിക്കുന്നു. എല്ലുകളുടെ ബലത്തിന് ഇത് ആവശ്യമാണ്.",
+  "explanation_en": "Ultraviolet rays in sunlight help the skin make vitamin D. It is needed for strong bones.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ജീവകം A",
+    "en": "Vitamin A",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ജീവകം B12",
+    "en": "Vitamin B12",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ജീവകം C",
+    "en": "Vitamin C",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ജീവകം D",
+    "en": "Vitamin D",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Science)",
+  "source_year": "",
+  "source_question_no": 3
+ },
+ {
+  "id": 101,
+  "type": "single_choice",
+  "subject": "science",
+  "subject_ml": "ശാസ്ത്രം",
+  "subject_en": "Science",
+  "topic": "science",
+  "paper_ml": "ശാസ്ത്രം — സെറ്റ് 1",
+  "paper_en": "Science — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "സസ്യങ്ങൾ പ്രകാശസംശ്ലേഷണത്തിന് പ്രധാനമായും സ്വീകരിക്കുന്ന വാതകം ഏത്?",
+  "question_en": "Which gas do plants mainly take in for photosynthesis?",
+  "explanation_ml": "സസ്യങ്ങൾ കാർബൺ ഡയോക്സൈഡും വെള്ളവും ഉപയോഗിച്ച് സൂര്യപ്രകാശത്തിൽ ആഹാരം ഉണ്ടാക്കുന്നു. അപ്പോൾ ഓക്സിജൻ പുറത്തുവിടുന്നു.",
+  "explanation_en": "Plants use carbon dioxide and water in sunlight to make food. They release oxygen in the process.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഓക്സിജൻ",
+    "en": "Oxygen",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "കാർബൺ ഡയോക്സൈഡ്",
+    "en": "Carbon dioxide",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "നൈട്രജൻ",
+    "en": "Nitrogen",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഹൈഡ്രജൻ",
+    "en": "Hydrogen",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Science)",
+  "source_year": "",
+  "source_question_no": 4
+ },
+ {
+  "id": 102,
+  "type": "single_choice",
+  "subject": "science",
+  "subject_ml": "ശാസ്ത്രം",
+  "subject_en": "Science",
+  "topic": "science",
+  "paper_ml": "ശാസ്ത്രം — സെറ്റ് 1",
+  "paper_en": "Science — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "ഇൻസുലിൻ ഉത്പാദിപ്പിക്കുന്ന അവയവം ഏത്?",
+  "question_en": "Which organ produces insulin?",
+  "explanation_ml": "പാൻക്രിയാസിലെ ഐലറ്റ്സ് ഓഫ് ലാംഗർഹാൻസ് എന്ന ഭാഗമാണ് ഇൻസുലിൻ ഉത്പാദിപ്പിക്കുന്നത്. രക്തത്തിലെ പഞ്ചസാര കുറയ്ക്കാൻ ഇത് സഹായിക്കുന്നു.",
+  "explanation_en": "The islets of Langerhans in the pancreas produce insulin. It helps to lower sugar in the blood.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "കരൾ",
+    "en": "Liver",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "പാൻക്രിയാസ്",
+    "en": "Pancreas",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "വൃക്ക",
+    "en": "Kidney",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "തൈറോയ്ഡ്",
+    "en": "Thyroid",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Science)",
+  "source_year": "",
+  "source_question_no": 5
+ },
+ {
+  "id": 103,
+  "type": "single_choice",
+  "subject": "science",
+  "subject_ml": "ശാസ്ത്രം",
+  "subject_en": "Science",
+  "topic": "science",
+  "paper_ml": "ശാസ്ത്രം — സെറ്റ് 1",
+  "paper_en": "Science — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "കോശത്തിന്റെ 'ഊർജ്ജനിലയം' എന്നറിയപ്പെടുന്ന ഭാഗം ഏത്?",
+  "question_en": "Which part of the cell is called the 'powerhouse' of the cell?",
+  "explanation_ml": "മൈറ്റോകോൺഡ്രിയ ആണ് കോശത്തിന് ആവശ്യമായ ഊർജ്ജം (ATP) ഉണ്ടാക്കുന്നത്. അതിനാൽ ഇതിനെ ഊർജ്ജനിലയം എന്ന് വിളിക്കുന്നു.",
+  "explanation_en": "Mitochondria make the energy (ATP) that the cell needs. That is why it is called the powerhouse of the cell.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ന്യൂക്ലിയസ്",
+    "en": "Nucleus",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "റൈബോസോം",
+    "en": "Ribosome",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "മൈറ്റോകോൺഡ്രിയ",
+    "en": "Mitochondria",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ഗോൾജി ബോഡി",
+    "en": "Golgi body",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Science)",
+  "source_year": "",
+  "source_question_no": 6
+ },
+ {
+  "id": 104,
+  "type": "single_choice",
+  "subject": "science",
+  "subject_ml": "ശാസ്ത്രം",
+  "subject_en": "Science",
+  "topic": "science",
+  "paper_ml": "ശാസ്ത്രം — സെറ്റ് 1",
+  "paper_en": "Science — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ശൂന്യതയിൽ പ്രകാശത്തിന്റെ വേഗത ഏകദേശം എത്ര?",
+  "question_en": "What is the speed of light in vacuum, about?",
+  "explanation_ml": "ശൂന്യതയിൽ പ്രകാശം ഒരു സെക്കൻഡിൽ ഏകദേശം 3 × 10⁸ മീറ്റർ (3,00,000 കി.മീ.) സഞ്ചരിക്കുന്നു.",
+  "explanation_en": "In vacuum, light travels about 3 × 10⁸ metres (3,00,000 km) in one second.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "3 × 10⁶ m/s",
+    "en": "3 × 10⁶ m/s",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "3 × 10⁸ m/s",
+    "en": "3 × 10⁸ m/s",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "3 × 10¹⁰ m/s",
+    "en": "3 × 10¹⁰ m/s",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "3 × 10⁵ m/s",
+    "en": "3 × 10⁵ m/s",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Science)",
+  "source_year": "",
+  "source_question_no": 7
+ },
+ {
+  "id": 105,
+  "type": "single_choice",
+  "subject": "science",
+  "subject_ml": "ശാസ്ത്രം",
+  "subject_en": "Science",
+  "topic": "science",
+  "paper_ml": "ശാസ്ത്രം — സെറ്റ് 1",
+  "paper_en": "Science — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "ഇരുമ്പിന്റെ കുറവ് മൂലം ഉണ്ടാകുന്ന രോഗം ഏത്?",
+  "question_en": "Deficiency of iron causes which disease?",
+  "explanation_ml": "ഹീമോഗ്ലോബിൻ ഉണ്ടാക്കാൻ ഇരുമ്പ് ആവശ്യമാണ്. ഇരുമ്പിന്റെ കുറവ് ഹീമോഗ്ലോബിൻ കുറയ്ക്കുകയും വിളർച്ച (അനീമിയ) ഉണ്ടാക്കുകയും ചെയ്യുന്നു.",
+  "explanation_en": "Iron is needed to make haemoglobin. Lack of iron lowers haemoglobin and causes anaemia.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "സ്കർവി",
+    "en": "Scurvy",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "റിക്കറ്റ്സ്",
+    "en": "Rickets",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "വിളർച്ച (അനീമിയ)",
+    "en": "Anaemia",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ബെറി-ബെറി",
+    "en": "Beri-beri",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Science)",
+  "source_year": "",
+  "source_question_no": 8
+ },
+ {
+  "id": 106,
+  "type": "single_choice",
+  "subject": "science",
+  "subject_ml": "ശാസ്ത്രം",
+  "subject_en": "Science",
+  "topic": "science",
+  "paper_ml": "ശാസ്ത്രം — സെറ്റ് 1",
+  "paper_en": "Science — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "അന്തരീക്ഷമർദ്ദം അളക്കാൻ ഉപയോഗിക്കുന്ന ഉപകരണം ഏത്?",
+  "question_en": "Which instrument is used to measure atmospheric pressure?",
+  "explanation_ml": "ബാരോമീറ്റർ ആണ് അന്തരീക്ഷമർദ്ദം അളക്കുന്നത്. കാലാവസ്ഥാ നിരീക്ഷണത്തിൽ ഇത് ഉപയോഗിക്കുന്നു.",
+  "explanation_en": "A barometer measures atmospheric pressure. It is used in weather forecasting.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "താപമാപിനി",
+    "en": "Thermometer",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ബാരോമീറ്റർ",
+    "en": "Barometer",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ഹൈഗ്രോമീറ്റർ",
+    "en": "Hygrometer",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "അമ്മീറ്റർ",
+    "en": "Ammeter",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Science)",
+  "source_year": "",
+  "source_question_no": 9
+ },
+ {
+  "id": 107,
+  "type": "single_choice",
+  "subject": "science",
+  "subject_ml": "ശാസ്ത്രം",
+  "subject_en": "Science",
+  "topic": "science",
+  "paper_ml": "ശാസ്ത്രം — സെറ്റ് 1",
+  "paper_en": "Science — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "25 °C-ൽ ശുദ്ധജലത്തിന്റെ pH എത്ര?",
+  "question_en": "What is the pH of pure water at 25 °C?",
+  "explanation_ml": "ശുദ്ധജലം നിഷ്പക്ഷമാണ്. അതിന്റെ pH 7 ആണ്.",
+  "explanation_en": "Pure water is neutral. Its pH is 7.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "5",
+    "en": "5",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "6",
+    "en": "6",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "7",
+    "en": "7",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "8",
+    "en": "8",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Science)",
+  "source_year": "",
+  "source_question_no": 10
+ },
+ {
+  "id": 108,
+  "type": "single_choice",
+  "subject": "science",
+  "subject_ml": "ശാസ്ത്രം",
+  "subject_en": "Science",
+  "topic": "science",
+  "paper_ml": "ശാസ്ത്രം — സെറ്റ് 1",
+  "paper_en": "Science — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "ഓക്സിജൻ വഹിക്കുന്ന രക്തകോശങ്ങൾ ഏത്?",
+  "question_en": "Which blood cells carry oxygen?",
+  "explanation_ml": "ചുവന്ന രക്തകോശങ്ങളിലുള്ള ഹീമോഗ്ലോബിൻ ഓക്സിജനുമായി ചേരുന്നു. അതാണ് ഓക്സിജനെ ശരീരത്തിന്റെ എല്ലാ ഭാഗങ്ങളിലും എത്തിക്കുന്നത്.",
+  "explanation_en": "Haemoglobin in red blood cells binds with oxygen. It carries oxygen to all parts of the body.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "വെള്ള രക്തകോശങ്ങൾ",
+    "en": "White blood cells",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ചുവന്ന രക്തകോശങ്ങൾ",
+    "en": "Red blood cells",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "പ്ലേറ്റ്ലെറ്റുകൾ",
+    "en": "Platelets",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "പ്ലാസ്മ",
+    "en": "Plasma",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Science)",
+  "source_year": "",
+  "source_question_no": 11
+ },
+ {
+  "id": 109,
+  "type": "single_choice",
+  "subject": "science",
+  "subject_ml": "ശാസ്ത്രം",
+  "subject_en": "Science",
+  "topic": "science",
+  "paper_ml": "ശാസ്ത്രം — സെറ്റ് 1",
+  "paper_en": "Science — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "പ്രകൃതിയിൽ കാണുന്ന ഏറ്റവും കഠിനമായ പദാർത്ഥം ഏത്?",
+  "question_en": "Which is the hardest natural substance?",
+  "explanation_ml": "വജ്രം കാർബണിന്റെ ഒരു രൂപമാണ്. പ്രകൃതിയിൽ കാണുന്ന പദാർത്ഥങ്ങളിൽ ഏറ്റവും കഠിനമായത് വജ്രമാണ്.",
+  "explanation_en": "Diamond is a form of carbon. It is the hardest natural substance.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഇരുമ്പ്",
+    "en": "Iron",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ക്വാർട്സ്",
+    "en": "Quartz",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "വജ്രം",
+    "en": "Diamond",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ഗ്രാഫൈറ്റ്",
+    "en": "Graphite",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Science)",
+  "source_year": "",
+  "source_question_no": 12
+ },
+ {
+  "id": 110,
+  "type": "single_choice",
+  "subject": "indian-gk",
+  "subject_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം",
+  "subject_en": "Indian GK",
+  "topic": "indian-gk",
+  "paper_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Indian GK — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "ഇന്ത്യയുടെ ദേശീയ മൃഗം ഏത്?",
+  "question_en": "What is the national animal of India?",
+  "explanation_ml": "1972-ൽ ബംഗാൾ കടുവയെ (Panthera tigris) ഇന്ത്യയുടെ ദേശീയ മൃഗമായി പ്രഖ്യാപിച്ചു.",
+  "explanation_en": "The Bengal tiger (Panthera tigris) was declared the national animal of India in 1972.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "സിംഹം",
+    "en": "Lion",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ബംഗാൾ കടുവ",
+    "en": "Bengal tiger",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ആന",
+    "en": "Elephant",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "മയിൽ",
+    "en": "Peacock",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Indian GK)",
+  "source_year": "",
+  "source_question_no": 1
+ },
+ {
+  "id": 111,
+  "type": "single_choice",
+  "subject": "indian-gk",
+  "subject_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം",
+  "subject_en": "Indian GK",
+  "topic": "indian-gk",
+  "paper_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Indian GK — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "ഇന്ത്യയുടെ ദേശീയ ഗാനം രചിച്ചത് ആര്?",
+  "question_en": "Who wrote the national anthem of India?",
+  "explanation_ml": "രവീന്ദ്രനാഥ് ടാഗോർ രചിച്ച 'ജന ഗണ മന' ആണ് ഇന്ത്യയുടെ ദേശീയ ഗാനം. 'വന്ദേ മാതരം' രചിച്ചത് ബങ്കിം ചന്ദ്ര ചാറ്റർജിയാണ്.",
+  "explanation_en": "'Jana Gana Mana', written by Rabindranath Tagore, is the national anthem of India. 'Vande Mataram' was written by Bankim Chandra Chatterjee.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ബങ്കിം ചന്ദ്ര ചാറ്റർജി",
+    "en": "Bankim Chandra Chatterjee",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "രവീന്ദ്രനാഥ് ടാഗോർ",
+    "en": "Rabindranath Tagore",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "സരോജിനി നായിഡു",
+    "en": "Sarojini Naidu",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "മുഹമ്മദ് ഇഖ്ബാൽ",
+    "en": "Muhammad Iqbal",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Indian GK)",
+  "source_year": "",
+  "source_question_no": 2
+ },
+ {
+  "id": 112,
+  "type": "single_choice",
+  "subject": "indian-gk",
+  "subject_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം",
+  "subject_en": "Indian GK",
+  "topic": "indian-gk",
+  "paper_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Indian GK — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യയുടെ ദേശീയ ചിഹ്നത്തിൽ എത്ര സിംഹങ്ങൾ കാണാം?",
+  "question_en": "How many lions are visible in the national emblem of India?",
+  "explanation_ml": "അശോകസ്തംഭത്തിന്റെ അഗ്രത്തിലുള്ള സിംഹങ്ങളിൽ മൂന്നെണ്ണം കാണാം. നാലാമത്തേത് പിന്നിൽ മറഞ്ഞിരിക്കുന്നു. 1950 ജനുവരി 26-ന് ഇത് ദേശീയ ചിഹ്നമായി സ്വീകരിച്ചു.",
+  "explanation_en": "Three lions are visible on the Ashoka Pillar capital. The fourth is hidden at the back. It was adopted as the national emblem on 26 January 1950.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "2",
+    "en": "2",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "3",
+    "en": "3",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "4",
+    "en": "4",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "5",
+    "en": "5",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Indian GK)",
+  "source_year": "",
+  "source_question_no": 3
+ },
+ {
+  "id": 113,
+  "type": "single_choice",
+  "subject": "indian-gk",
+  "subject_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം",
+  "subject_en": "Indian GK",
+  "topic": "indian-gk",
+  "paper_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Indian GK — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യയുടെ ദേശീയ പതാകയിലെ അശോക ചക്രത്തിൽ എത്ര ആരകൾ ഉണ്ട്?",
+  "question_en": "How many spokes does the Ashoka Chakra in the Indian national flag have?",
+  "explanation_ml": "ദേശീയ പതാകയുടെ മധ്യത്തിലുള്ള നീല അശോക ചക്രത്തിന് 24 ആരകളുണ്ട്. ഇത് ധർമ്മചക്രത്തെ സൂചിപ്പിക്കുന്നു.",
+  "explanation_en": "The blue Ashoka Chakra in the centre of the national flag has 24 spokes. It represents the wheel of law (Dharma Chakra).",
+  "options": [
+   {
+    "label": "A",
+    "ml": "12",
+    "en": "12",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "18",
+    "en": "18",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "24",
+    "en": "24",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "32",
+    "en": "32",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Indian GK)",
+  "source_year": "",
+  "source_question_no": 4
+ },
+ {
+  "id": 114,
+  "type": "single_choice",
+  "subject": "indian-gk",
+  "subject_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം",
+  "subject_en": "Indian GK",
+  "topic": "indian-gk",
+  "paper_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Indian GK — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "ഇന്ത്യയുടെ ആദ്യ വനിതാ രാഷ്ട്രപതി ആര്?",
+  "question_en": "Who was the first woman President of India?",
+  "explanation_ml": "പ്രതിഭാ പാട്ടീൽ 2007 മുതൽ 2012 വരെ ഇന്ത്യയുടെ രാഷ്ട്രപതിയായിരുന്നു. ഇന്ത്യയുടെ ആദ്യ വനിതാ രാഷ്ട്രപതി അവരാണ്.",
+  "explanation_en": "Pratibha Patil was the President of India from 2007 to 2012. She was the first woman President of India.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഇന്ദിരാ ഗാന്ധി",
+    "en": "Indira Gandhi",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "പ്രതിഭാ പാട്ടീൽ",
+    "en": "Pratibha Patil",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ദ്രൗപദി മുർമു",
+    "en": "Droupadi Murmu",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "സരോജിനി നായിഡു",
+    "en": "Sarojini Naidu",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Indian GK)",
+  "source_year": "",
+  "source_question_no": 5
+ },
+ {
+  "id": 115,
+  "type": "single_choice",
+  "subject": "indian-gk",
+  "subject_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം",
+  "subject_en": "Indian GK",
+  "topic": "indian-gk",
+  "paper_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Indian GK — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "ഇന്ത്യയുടെ ദേശീയ പുഷ്പം ഏത്?",
+  "question_en": "What is the national flower of India?",
+  "explanation_ml": "താമരയാണ് ഇന്ത്യയുടെ ദേശീയ പുഷ്പം. വെള്ളത്തിൽ വളരുന്ന ഇത് വിശുദ്ധിയുടെ പ്രതീകമായി കണക്കാക്കുന്നു.",
+  "explanation_en": "The lotus is the national flower of India. It grows in water and is seen as a symbol of purity.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "റോസ്",
+    "en": "Rose",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "താമര",
+    "en": "Lotus",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "സൂര്യകാന്തി",
+    "en": "Sunflower",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "മുല്ല",
+    "en": "Jasmine",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Indian GK)",
+  "source_year": "",
+  "source_question_no": 6
+ },
+ {
+  "id": 116,
+  "type": "single_choice",
+  "subject": "indian-gk",
+  "subject_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം",
+  "subject_en": "Indian GK",
+  "topic": "indian-gk",
+  "paper_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Indian GK — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യയുടെ ദേശീയ ഗാനം പൂർണ്ണമായി പാടാൻ എത്ര സമയം എടുക്കും?",
+  "question_en": "How long does it take to sing the full national anthem of India?",
+  "explanation_ml": "ജന ഗണ മനയുടെ പൂർണ്ണരൂപം പാടാൻ ഏകദേശം 52 സെക്കൻഡ് എടുക്കും. ചുരുക്കരൂപം 20 സെക്കൻഡ് മാത്രമാണ്.",
+  "explanation_en": "The full version of Jana Gana Mana takes about 52 seconds to sing. The short version takes about 20 seconds.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "42 സെക്കൻഡ്",
+    "en": "42 seconds",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "52 സെക്കൻഡ്",
+    "en": "52 seconds",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "62 സെക്കൻഡ്",
+    "en": "62 seconds",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "72 സെക്കൻഡ്",
+    "en": "72 seconds",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Indian GK)",
+  "source_year": "",
+  "source_question_no": 7
+ },
+ {
+  "id": 117,
+  "type": "single_choice",
+  "subject": "indian-gk",
+  "subject_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം",
+  "subject_en": "Indian GK",
+  "topic": "indian-gk",
+  "paper_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Indian GK — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "'ഇന്ത്യയുടെ ഇരുമ്പുമനുഷ്യൻ' എന്നറിയപ്പെടുന്നത് ആര്?",
+  "question_en": "Who is known as the 'Iron Man of India'?",
+  "explanation_ml": "സ്വതന്ത്ര ഇന്ത്യയുടെ ആദ്യ ആഭ്യന്തര മന്ത്രിയായ സർദാർ വല്ലഭ്ഭായി പട്ടേലിനെയാണ് ഇന്ത്യയുടെ ഇരുമ്പുമനുഷ്യൻ എന്ന് വിളിക്കുന്നത്. നാട്ടുരാജ്യങ്ങളെ ഇന്ത്യയിൽ ലയിപ്പിക്കുന്നതിൽ അദ്ദേഹം പ്രധാന പങ്ക് വഹിച്ചു.",
+  "explanation_en": "Sardar Vallabhbhai Patel, the first Home Minister of independent India, is called the Iron Man of India. He played a key role in joining the princely states with India.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഭഗത് സിംഗ്",
+    "en": "Bhagat Singh",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "സർദാർ വല്ലഭ്ഭായി പട്ടേൽ",
+    "en": "Sardar Vallabhbhai Patel",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "സുഭാഷ് ചന്ദ്ര ബോസ്",
+    "en": "Subhas Chandra Bose",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ലാൽ ബഹദൂർ ശാസ്ത്രി",
+    "en": "Lal Bahadur Shastri",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Indian GK)",
+  "source_year": "",
+  "source_question_no": 8
+ },
+ {
+  "id": 118,
+  "type": "single_choice",
+  "subject": "indian-gk",
+  "subject_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം",
+  "subject_en": "Indian GK",
+  "topic": "indian-gk",
+  "paper_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Indian GK — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യയുടെ ദേശീയ പതാകയുടെ രൂപകൽപ്പന ചെയ്തത് ആര്?",
+  "question_en": "Who designed the national flag of India?",
+  "explanation_ml": "ആന്ധ്രപ്രദേശിലെ പിംഗളി വെങ്കയ്യ രൂപകൽപ്പന ചെയ്ത പതാകയെ അടിസ്ഥാനമാക്കിയാണ് ദേശീയ പതാക നിർണ്ണയിച്ചത്. 1947 ജൂലൈ 22-ന് ഭരണഘടനാ സഭ ഇത് അംഗീകരിച്ചു.",
+  "explanation_en": "The national flag is based on a design by Pingali Venkayya from Andhra Pradesh. The Constituent Assembly adopted it on 22 July 1947.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "പിംഗളി വെങ്കയ്യ",
+    "en": "Pingali Venkayya",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "ബി. ആർ. അംബേദ്കർ",
+    "en": "B. R. Ambedkar",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "രവീന്ദ്രനാഥ് ടാഗോർ",
+    "en": "Rabindranath Tagore",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ദാദാഭായ് നവറോജി",
+    "en": "Dadabhai Naoroji",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Indian GK)",
+  "source_year": "",
+  "source_question_no": 9
+ },
+ {
+  "id": 119,
+  "type": "single_choice",
+  "subject": "indian-gk",
+  "subject_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം",
+  "subject_en": "Indian GK",
+  "topic": "indian-gk",
+  "paper_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Indian GK — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യയുടെ ആദ്യ കൃത്രിമ ഉപഗ്രഹം ഏത്?",
+  "question_en": "What was India's first satellite?",
+  "explanation_ml": "ആര്യഭട്ട ആണ് ഇന്ത്യയുടെ ആദ്യ കൃത്രിമ ഉപഗ്രഹം. 1975 ഏപ്രിൽ 19-ന് വിക്ഷേപിച്ച ഇതിന് പേര് പ്രശസ്ത ഗണിതശാസ്ത്രജ്ഞൻ ആര്യഭട്ടയിൽ നിന്നാണ്.",
+  "explanation_en": "Aryabhata was India's first satellite. It was launched on 19 April 1975 and is named after the famous mathematician Aryabhata.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "രോഹിണി",
+    "en": "Rohini",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഭാസ്കര",
+    "en": "Bhaskara",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ആര്യഭട്ട",
+    "en": "Aryabhata",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ഇൻസാറ്റ്-1A",
+    "en": "INSAT-1A",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Indian GK)",
+  "source_year": "",
+  "source_question_no": 10
+ },
+ {
+  "id": 120,
+  "type": "single_choice",
+  "subject": "indian-gk",
+  "subject_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം",
+  "subject_en": "Indian GK",
+  "topic": "indian-gk",
+  "paper_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Indian GK — Set 1",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "ഇന്ത്യയുടെ ദേശീയ പക്ഷി ഏത്?",
+  "question_en": "What is the national bird of India?",
+  "explanation_ml": "1963-ൽ മയിലിനെ ഇന്ത്യയുടെ ദേശീയ പക്ഷിയായി പ്രഖ്യാപിച്ചു.",
+  "explanation_en": "The Indian peacock was declared the national bird of India in 1963.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "തത്ത",
+    "en": "Parrot",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "മയിൽ",
+    "en": "Peacock",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ഹംസം",
+    "en": "Swan",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "പ്രാവ്",
+    "en": "Pigeon",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Indian GK)",
+  "source_year": "",
+  "source_question_no": 11
+ },
+ {
+  "id": 121,
+  "type": "single_choice",
+  "subject": "indian-gk",
+  "subject_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം",
+  "subject_en": "Indian GK",
+  "topic": "indian-gk",
+  "paper_ml": "ഇന്ത്യൻ പൊതുവിജ്ഞാനം — സെറ്റ് 1",
+  "paper_en": "Indian GK — Set 1",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യയിലെ ഏറ്റവും വലിയ ശുദ്ധജലത്തടാകം ഏത്?",
+  "question_en": "Which is the largest freshwater lake in India?",
+  "explanation_ml": "ജമ്മു കശ്മീരിലെ വുലാർ തടാകമാണ് ഇന്ത്യയിലെ ഏറ്റവും വലിയ ശുദ്ധജലത്തടാകം. ഏറ്റവും വലിയ ഉപ്പുതടാകം ഒഡീഷയിലെ ചിൽക്കയാണ്.",
+  "explanation_en": "Wular Lake in Jammu and Kashmir is the largest freshwater lake in India. The largest saltwater lake is Chilika in Odisha.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ചിൽക്ക",
+    "en": "Chilika",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "വുലാർ",
+    "en": "Wular",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "പുലിക്കാട്ട്",
+    "en": "Pulicat",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "സാംബർ",
+    "en": "Sambhar",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Practice set (Indian GK)",
+  "source_year": "",
+  "source_question_no": 12
  }
 ]
