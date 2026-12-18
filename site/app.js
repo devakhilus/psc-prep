@@ -6,8 +6,7 @@
   const CHOICE_TYPES = ["single_choice", "multiple_choice", "true_false"];
   const TYPE_SET = ["single_choice", "multiple_choice", "true_false", "numeric"];
   const OWNER_HASHES = [
-    "e763969a0a1d472dfcd1d624f741fbb953f9f73604c48685903edd5cfaf1a7ae",
-    "624b5ac9bffc487027a4898699358288a8428947203cdd6cb69f0b02d83718a2"
+    "7f6ca5bcadf9ae494e71c5ab9ad99c2c2824a7e95a17e29160d2487389f91707"
   ];
 
   const T = {
@@ -18,13 +17,13 @@
       heroKicker: "Kerala PSC", heroTitle: "Practice Kerala PSC exam questions",
       heroText: "Age problems from previous year papers, with clear steps in Malayalam and English.",
       startPractice: "Start practice", takeMock: "Take a mock test",
-      statQuestions: "Questions", statTopics: "Topic", statLangs: "Languages", statSource: "Source paper",
+      statQuestions: "Questions", statTopics: "Topic", statLangs: "Languages", statSource: "Source paper", statPapers: "Question sets",
       availableTitle: "Available question sets", availableText: "Kerala PSC — LDC", topicAge: "Maths · Problems on Age",
       questionsWord: "questions", start: "Start",
-      paperNote: 'Questions come from "Problems on Age Part II" — Lakshya Kerala. Questions 13 to 37 were restated from a scanned paper to match the answer key. Check them with the original paper.',
+      paperNote: 'The age questions come from "Problems on Age Part II" — Lakshya Kerala; questions 13 to 37 were restated from a scanned paper to match the answer key. The Kerala GK, Constitution and Geography sets are practice questions on commonly asked topics. Check them with the original sources before using them as exam material.',
       practiceSetupTitle: "Practice test", practiceSetupText: "No timer and no negative marking. You see the answer and the steps right after each question.",
       mockSetupTitle: "Mock test", mockSetupText: "Timed test. A wrong answer gets a negative mark. You see the answers only after you submit.",
-      topic: "Topic", count: "Number of questions", all: "All", minutes: "Time (minutes)",
+      topic: "Question set", count: "Number of questions", all: "All", allTopics: "All question sets", minutes: "Time (minutes)",
       negativeNote: "Negative mark: 0.25 for each wrong answer", startTest: "Start test", back: "Back",
       question: "Question", of: "of", previous: "Previous", next: "Next", submit: "Submit test", confirmSubmit: "Submit the test now?",
       timer: "Time left", practiceMode: "Practice mode", mockMode: "Mock test",
@@ -38,7 +37,7 @@
       clearHistory: "Clear history", date: "Date", mode: "Mode", marks: "Score", view: "View",
       lockTitle: "Owner only", lockText: "This page is for the site owner. Enter the owner code to open the question bank.",
       ownerCode: "Owner code", unlock: "Open page", wrongCode: "Wrong code. Try again.", lockBtn: "Lock page",
-      adminTitle: "Question bank", adminText: "Questions are loaded from age-questions-part2.csv. Import a CSV file in the question bank format to add more.",
+      adminTitle: "Question bank", adminText: "Questions are loaded from data/questions.json (the age paper and 3 practice sets). Import a CSV file in the question bank format to add more.",
       importTitle: "Import questions (CSV)", importText: "Choose a CSV file in the 25-column format. Every row is checked first and the result is shown before saving.",
       chooseFile: "Choose CSV file", checkFile: "Check file", noFile: "Please choose a CSV file first.",
       validRows: "Valid rows", invalidRows: "Rows with errors", preview: "Preview", line: "Row", status: "Status", problem: "Problem",
@@ -62,13 +61,13 @@
       heroKicker: "കേരള PSC", heroTitle: "കേരള PSC പരീക്ഷാ ചോദ്യങ്ങൾ പരിശീലിക്കൂ",
       heroText: "മുൻവർഷ ചോദ്യപേപ്പറുകളിലെ പ്രായ ചോദ്യങ്ങൾ. മലയാളത്തിലും ഇംഗ്ലീഷിലും ലളിതമായ ഘട്ടങ്ങളോടെ.",
       startPractice: "പരിശീലനം തുടങ്ങൂ", takeMock: "മോക്ക് ടെസ്റ്റ് എഴുതൂ",
-      statQuestions: "ചോദ്യങ്ങൾ", statTopics: "വിഷയം", statLangs: "ഭാഷകൾ", statSource: "ഉറവിട പേപ്പർ",
+      statQuestions: "ചോദ്യങ്ങൾ", statTopics: "വിഷയം", statLangs: "ഭാഷകൾ", statSource: "ഉറവിട പേപ്പർ", statPapers: "ചോദ്യസെറ്റുകൾ",
       availableTitle: "ലഭ്യമായ ചോദ്യശേഖരം", availableText: "കേരള PSC — LDC", topicAge: "ഗണിതം · പ്രായം",
       questionsWord: "ചോദ്യങ്ങൾ", start: "തുടങ്ങൂ",
-      paperNote: '"Problems on Age Part II" — ലക്ഷ്യ കേരള എന്ന പേപ്പറിൽ നിന്നുള്ള ചോദ്യങ്ങൾ. സ്കാൻ ചെയ്ത പേപ്പറിൽ വ്യക്തമല്ലാതിരുന്നതിനാൽ 13 മുതൽ 37 വരെയുള്ള ചോദ്യങ്ങൾ ഉത്തരസൂചികയ്ക്ക് ഒത്ത ലളിതരൂപത്തിൽ എഴുതിയതാണ്. ഒറിജിനൽ പേപ്പറിൽ ഒത്തുനോക്കുക.',
+      paperNote: '"Problems on Age Part II" — ലക്ഷ്യ കേരള പേപ്പറിൽ നിന്നുള്ള പ്രായ ചോദ്യങ്ങൾ; 13 മുതൽ 37 വരെയുള്ളവ ഉത്തരസൂചികയ്ക്ക് ഒത്ത ലളിതരൂപത്തിൽ എഴുതിയതാണ്. കേരള പഠനം, ഭരണഘടന, ഭൂമിശാസ്ത്രം സെറ്റുകൾ പൊതുവായി ചോദിക്കുന്ന വിഷയങ്ങളെ അടിസ്ഥാനമാക്കിയുള്ള പരിശീലന ചോദ്യങ്ങളാണ്. ഒറിജിനൽ ഉറവിടങ്ങളിൽ ഒത്തുനോക്കിയ ശേഷം ഉപയോഗിക്കുക.',
       practiceSetupTitle: "പരിശീലന ടെസ്റ്റ്", practiceSetupText: "സമയപരിധിയും നെഗറ്റീവ് മാർക്കിംഗും ഇല്ല. ഓരോ ചോദ്യത്തിനും ശേഷം ഉത്തരവും ഘട്ടങ്ങളും കാണാം.",
       mockSetupTitle: "മോക്ക് ടെസ്റ്റ്", mockSetupText: "സമയപരിധി ഉണ്ട്. തെറ്റായ ഉത്തരത്തിന് മാർക്ക് കുറയും. സമർപ്പിച്ച ശേഷം മാത്രം ഉത്തരങ്ങൾ കാണാം.",
-      topic: "വിഷയം", count: "ചോദ്യങ്ങളുടെ എണ്ണം", all: "എല്ലാം", minutes: "സമയം (മിനിറ്റ്)",
+      topic: "ചോദ്യസെറ്റ്", count: "ചോദ്യങ്ങളുടെ എണ്ണം", all: "എല്ലാം", allTopics: "എല്ലാ ചോദ്യസെറ്റുകളും", minutes: "സമയം (മിനിറ്റ്)",
       negativeNote: "നെഗറ്റീവ് മാർക്ക്: ഓരോ തെറ്റിനും 0.25", startTest: "ടെസ്റ്റ് തുടങ്ങൂ", back: "തിരികെ",
       question: "ചോദ്യം", of: "/", previous: "മുൻപത്തേത്", next: "അടുത്തത്", submit: "ടെസ്റ്റ് സമർപ്പിക്കൂ", confirmSubmit: "ടെസ്റ്റ് ഇപ്പോൾ സമർപ്പിക്കണോ?",
       timer: "ബാക്കി സമയം", practiceMode: "പരിശീലന മോഡ്", mockMode: "മോക്ക് ടെസ്റ്റ്",
@@ -82,7 +81,7 @@
       clearHistory: "ചരിത്രം മായ്ക്കൂ", date: "തീയതി", mode: "മോഡ്", marks: "സ്കോർ", view: "കാണൂ",
       lockTitle: "ഉടമയ്ക്ക് മാത്രം", lockText: "ഈ പേജ് സൈറ്റ് ഉടമയ്ക്കുള്ളതാണ്. ചോദ്യശേഖരം തുറക്കാൻ ഉടമയുടെ കോഡ് നൽകൂ.",
       ownerCode: "ഉടമയുടെ കോഡ്", unlock: "പേജ് തുറക്കൂ", wrongCode: "തെറ്റായ കോഡ്. വീണ്ടും ശ്രമിക്കൂ.", lockBtn: "പേജ് ലോക്ക് ചെയ്യൂ",
-      adminTitle: "ചോദ്യശേഖരം", adminText: "age-questions-part2.csv മുതൽ ചോദ്യങ്ങൾ ഇവിടെ ലോഡ് ചെയ്തിരിക്കുന്നു. കൂടുതൽ ചോദ്യങ്ങൾ ചേർക്കാൻ ചോദ്യശേഖര ഫോർമാറ്റിലുള്ള CSV ഫയൽ ഇംപോർട്ട് ചെയ്യൂ.",
+      adminTitle: "ചോദ്യശേഖരം", adminText: "പ്രായ ചോദ്യപേപ്പറും 3 പരിശീലന സെറ്റുകളും ഇവിടെ ലോഡ് ചെയ്തിരിക്കുന്നു. കൂടുതൽ ചോദ്യങ്ങൾ ചേർക്കാൻ ചോദ്യശേഖര ഫോർമാറ്റിലുള്ള CSV ഫയൽ ഇംപോർട്ട് ചെയ്യൂ.",
       importTitle: "ചോദ്യങ്ങൾ ഇംപോർട്ട് ചെയ്യുക (CSV)", importText: "25 കോളങ്ങളുള്ള ഫോർമാറ്റിലുള്ള CSV ഫയൽ തിരഞ്ഞെടുക്കൂ. സേവ് ചെയ്യുന്നതിന് മുൻപ് ഓരോ വരിയും പരിശോധിച്ച് ഫലം കാണിക്കും.",
       chooseFile: "CSV ഫയൽ തിരഞ്ഞെടുക്കൂ", checkFile: "ഫയൽ പരിശോധിക്കൂ", noFile: "ആദ്യം ഒരു CSV ഫയൽ തിരഞ്ഞെടുക്കൂ.",
       validRows: "ശരിയായ വരികൾ", invalidRows: "തെറ്റുള്ള വരികൾ", preview: "പ്രിവ്യൂ", line: "വരി", status: "നില", problem: "പ്രശ്നം",
@@ -108,7 +107,8 @@
     adminPreview: null,
     adminMsg: "",
     adminSearch: "",
-    ownerError: ""
+    ownerError: "",
+    query: new URLSearchParams("")
   };
 
   /* ---------- helpers ---------- */
@@ -144,6 +144,31 @@
   function qText(q) { return state.lang === "en" ? (q.question_en || q.question_ml) : q.question_ml; }
   function optText(o) { return state.lang === "en" ? (o.en || o.ml) : o.ml; }
   function explText(q) { return state.lang === "en" ? (q.explanation_en || q.explanation_ml) : q.explanation_ml; }
+  function prettySlug(s) {
+    return String(s || "").split("-").filter(Boolean).map(function (w) { return w.charAt(0).toUpperCase() + w.slice(1); }).join(" ") || "General";
+  }
+  function paperLabel(q) {
+    return state.lang === "en" ? (q.paper_en || q.paper_ml || prettySlug(q.topic)) : (q.paper_ml || q.paper_en || prettySlug(q.topic));
+  }
+  function subjectLabel(q) {
+    return state.lang === "en" ? (q.subject_en || prettySlug(q.subject)) : (q.subject_ml || q.subject_en || prettySlug(q.subject));
+  }
+  function topicIcon(slug) {
+    return ({ "problems-on-age": "∑", "kerala-gk": "കേ", "indian-polity": "⚖", "indian-geography": "ഭൂ" })[slug] || "Q";
+  }
+  function topicsList() {
+    const map = {};
+    const list = [];
+    bank().forEach(function (q) {
+      const slug = q.topic || "general";
+      if (!map[slug]) {
+        map[slug] = { slug: slug, label: paperLabel(q), subject: subjectLabel(q), exam: q.exam || "ldc", count: 0 };
+        list.push(map[slug]);
+      }
+      map[slug].count++;
+    });
+    return list;
+  }
   function typeLabel(type) {
     return { single_choice: t("typeSingle"), multiple_choice: t("typeMulti"), true_false: t("typeTF"), numeric: t("typeNumeric") }[type] || type;
   }
@@ -212,7 +237,11 @@
   function route() {
     if (timerId) { clearInterval(timerId); timerId = null; }
     const hash = location.hash || "#/";
-    const parts = hash.replace(/^#\//, "").split("/");
+    const raw = hash.replace(/^#\/?/, "");
+    const qi = raw.indexOf("?");
+    state.query = new URLSearchParams(qi === -1 ? "" : raw.slice(qi + 1));
+    const pathPart = qi === -1 ? raw : raw.slice(0, qi);
+    const parts = pathPart.split("/");
     const page = parts[0] || "home";
     const navKey = page === "test" ? ((getActive() || {}).mode === "mock" ? "mock" : "practice") : page;
     document.querySelectorAll("nav a[data-nav]").forEach(function (a) {
@@ -232,7 +261,21 @@
   /* ---------- home ---------- */
   function renderHome() {
     const b = bank();
-    const topics = new Set(b.map(function (q) { return q.topic; }));
+    const tps = topicsList();
+    const cards = tps.map(function (tp) {
+      return '<div class="card set-card">'
+        + '  <div class="set-icon">' + esc(topicIcon(tp.slug)) + '</div>'
+        + '  <div class="set-info">'
+        + '    <h3>' + esc(tp.label) + '</h3>'
+        + '    <p class="muted small">' + esc(tp.subject) + ' · ' + tp.count + ' ' + esc(t("questionsWord")) + '</p>'
+        + '    <div class="chips"><span class="chip">' + esc(String(tp.exam).toUpperCase()) + '</span></div>'
+        + '  </div>'
+        + '  <div class="btn-row">'
+        + '    <a class="btn btn-primary btn-sm" href="#/practice?topic=' + encodeURIComponent(tp.slug) + '">' + esc(t("startPractice")) + '</a>'
+        + '    <a class="btn btn-sm" href="#/mock?topic=' + encodeURIComponent(tp.slug) + '">' + esc(t("takeMock")) + '</a>'
+        + '  </div>'
+        + '</div>';
+    }).join("");
     let html = ''
       + '<section class="hero">'
       + '  <div class="hero-main">'
@@ -246,38 +289,45 @@
       + '  </div>'
       + '  <div class="hero-side"><div class="stat-grid">'
       + '    <div class="stat"><strong>' + b.length + '</strong><span>' + esc(t("statQuestions")) + '</span></div>'
-      + '    <div class="stat"><strong>' + topics.size + '</strong><span>' + esc(t("statTopics")) + '</span></div>'
+      + '    <div class="stat"><strong>' + tps.length + '</strong><span>' + esc(t("statPapers")) + '</span></div>'
       + '    <div class="stat"><strong>2</strong><span>' + esc(t("statLangs")) + '</span></div>'
       + '    <div class="stat"><strong>LDC</strong><span>' + esc(t("statSource")) + '</span></div>'
       + '  </div></div>'
       + '</section>'
       + '<h2 class="section-title">' + esc(t("availableTitle")) + '</h2>'
-      + '<div class="card set-card">'
-      + '  <div class="set-icon">∑</div>'
-      + '  <div class="set-info">'
-      + '    <h3>' + esc(t("topicAge")) + '</h3>'
-      + '    <p class="muted small">' + esc(t("availableText")) + ' · ' + b.length + ' ' + esc(t("questionsWord")) + '</p>'
-      + '    <div class="chips"><span class="chip">LDC</span><span class="chip gray">Maths</span><span class="chip gray">Problems on Age</span></div>'
-      + '  </div>'
-      + '  <div class="btn-row">'
-      + '    <a class="btn btn-primary btn-sm" href="#/practice">' + esc(t("startPractice")) + '</a>'
-      + '    <a class="btn btn-sm" href="#/mock">' + esc(t("takeMock")) + '</a>'
-      + '  </div>'
-      + '</div>'
+      + cards
       + '<div class="note">' + esc(t("paperNote")) + '</div>';
     app.innerHTML = html;
   }
 
   /* ---------- setup ---------- */
+  function fillCountOptions() {
+    const topicSel = document.getElementById("topicSel");
+    const countSel = document.getElementById("countSel");
+    if (!topicSel || !countSel) return;
+    const topic = topicSel.value;
+    const b = bank();
+    const total = topic === "all" ? b.length : b.filter(function (q) { return q.topic === topic; }).length;
+    if (!total) { countSel.innerHTML = ''; return; }
+    const prev = Number(countSel.value);
+    const nums = [5, 10, 15, 20, 30].filter(function (n) { return n < total; }).concat([total]).filter(function (n, i, arr) { return arr.indexOf(n) === i; });
+    countSel.innerHTML = nums.map(function (n) {
+      const label = n === total ? t("all") + " (" + total + ")" : String(n);
+      return '<option value="' + n + '">' + label + '</option>';
+    }).join("");
+    const pick = nums.indexOf(prev) !== -1 ? prev : (nums.indexOf(10) !== -1 ? 10 : nums[nums.length - 1]);
+    countSel.value = String(pick);
+  }
+
   function renderSetup(mode) {
     const b = bank();
-    const total = b.length;
     const isMock = mode === "mock";
-    const counts = [5, 10, 15, 20].filter(function (n) { return n < total; }).concat([total]).filter(function (n, i, arr) { return arr.indexOf(n) === i; });
-    let countOpts = counts.map(function (n) {
-      const label = n === total ? t("all") + " (" + total + ")" : String(n);
-      return '<option value="' + n + '"' + (n === Math.min(10, total) ? " selected" : "") + '>' + label + '</option>';
-    }).join("");
+    const tps = topicsList();
+    const wanted = state.query.get("topic");
+    const current = tps.some(function (x) { return x.slug === wanted; }) ? wanted : (tps[0] ? tps[0].slug : "all");
+    const topicOpts = tps.map(function (x) {
+      return '<option value="' + esc(x.slug) + '"' + (x.slug === current ? " selected" : "") + '>' + esc(x.label) + ' (' + x.count + ')</option>';
+    }).join("") + '<option value="all"' + (current === "all" ? " selected" : "") + '>' + esc(t("allTopics")) + ' (' + b.length + ')</option>';
     let html = ''
       + '<div class="page-head">'
       + '  <h1>' + esc(isMock ? t("mockSetupTitle") : t("practiceSetupTitle")) + '</h1>'
@@ -285,8 +335,8 @@
       + '</div>'
       + '<div class="card">'
       + '  <div class="setup-grid">'
-      + '    <div class="field"><label>' + esc(t("topic")) + '</label><select class="select" id="topicSel"><option value="problems-on-age">' + esc(t("topicAge")) + '</option></select></div>'
-      + '    <div class="field"><label>' + esc(t("count")) + '</label><select class="select" id="countSel">' + countOpts + '</select></div>';
+      + '    <div class="field"><label>' + esc(t("topic")) + '</label><select class="select" id="topicSel">' + topicOpts + '</select></div>'
+      + '    <div class="field"><label>' + esc(t("count")) + '</label><select class="select" id="countSel"></select></div>';
     if (isMock) {
       html += ''
         + '    <div class="field"><label>' + esc(t("minutes")) + '</label><select class="select" id="minSel">'
@@ -305,14 +355,21 @@
       + '  </div>'
       + '</div>';
     app.innerHTML = html;
+    fillCountOptions();
+    const topicEl = document.getElementById("topicSel");
+    if (topicEl) topicEl.addEventListener("change", fillCountOptions);
   }
 
   function startTest(mode) {
     const b = bank();
     if (!b.length) return;
     const countEl = document.getElementById("countSel");
-    const n = Math.min(Number(countEl ? countEl.value : 10), b.length);
-    const ids = shuffle(b.map(function (q) { return q.id; })).slice(0, n);
+    const topicEl = document.getElementById("topicSel");
+    const topic = topicEl ? topicEl.value : "all";
+    const pool = topic === "all" ? b : b.filter(function (q) { return q.topic === topic; });
+    if (!pool.length) return;
+    const n = Math.min(Number(countEl ? countEl.value : 10), pool.length);
+    const ids = shuffle(pool.map(function (q) { return q.id; })).slice(0, n);
     let mins = 0;
     if (mode === "mock") {
       const minEl = document.getElementById("minSel");
@@ -408,6 +465,7 @@
       + '  <div class="card">'
       + '    <div class="q-meta">'
       + '      <span class="chip gray">' + esc(t("question")) + ' ' + (a.index + 1) + '</span>'
+      + '      <span class="chip gray">' + esc(paperLabel(q)) + '</span>'
       + '      <span class="chip gray">' + esc(typeLabel(q.type)) + '</span>'
       + '      <span class="chip amber">' + esc(diffLabel(q.difficulty)) + '</span>'
       + (q.type === "multiple_choice" ? '<span class="chip gray">' + esc(state.lang === "en" ? "Choose all correct options" : "ശരിയായ എല്ലാ ഉത്തരങ്ങളും തിരഞ്ഞെടുക്കൂ") + '</span>' : '')
