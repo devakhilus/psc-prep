@@ -1,6 +1,6 @@
 # PSC Prep — Kerala PSC Exam Practice
 
-A Malayalam-first practice site for Kerala PSC aspirants. It has 877 questions: 37 age problems from a previous year paper (Lakshya Kerala), plus practice sets for Kerala GK (2 sets), the Indian Constitution (2 sets), Indian Geography (2 sets), Reasoning (3 sets), Current Affairs (1 set), Science (2 sets), Indian GK (2 sets), Computer Awareness (8 sets) and Maths (48 sets). Every question has Malayalam and English text, options, an answer and a step-by-step explanation.
+A Malayalam-first practice site for Kerala PSC aspirants. It has 1,345 questions: 37 age problems from a previous year paper (Lakshya Kerala), plus practice sets for Kerala GK (3 sets), the Indian Constitution (3 sets), Indian Geography (3 sets), Reasoning (5 sets), Current Affairs (1 set), Science (3 sets), Indian GK (3 sets), Computer Awareness (10 sets) and Maths (78 sets). Every question has Malayalam and English text, options, an answer and a step-by-step explanation.
 
 Live site: https://psc-prep-39np2g.freebuff.site
 
@@ -8,7 +8,7 @@ Live site: https://psc-prep-39np2g.freebuff.site
 
 - `site/` — the working website (plain HTML, CSS and JavaScript; no build step).
   - `index.html`, `styles.css`, `app.js`
-  - `data/questions.json` — the question bank (877 questions in 10 topics)
+  - `data/questions.json` — the question bank (1,345 questions in 10 topics)
   - `worker.js` — small fetch handler used for static hosting
 - `files/age-questions-part2.csv` — the 37 age questions in the 25-column CSV import format
 - `files/psc-platform-database-and-question-format.md` — database design and CSV format guide for the full Laravel + Livewire build
@@ -23,7 +23,7 @@ Live site: https://psc-prep-39np2g.freebuff.site
 - Test history saved in the browser
 - Malayalam / English switch
 - Questions page with search and CSV import (checks each row before saving). It is locked for students with an owner code; the code is stored only as a hash in `site/app.js`.
-- Ten topics: Age Problems (Part II), Kerala GK (Sets 1–2), Indian Constitution (Sets 1–2), Indian Geography (Sets 1–2), Reasoning (Sets 1–3), Current Affairs (Set 1), Science (Sets 1–2), Indian GK (Sets 1–2), Computer Awareness (Sets 1–8), Maths (Sets 1–48)
+- Ten topics: Age Problems (Part II), Kerala GK (Sets 1–3), Indian Constitution (Sets 1–3), Indian Geography (Sets 1–3), Reasoning (Sets 1–5), Current Affairs (Set 1), Science (Sets 1–3), Indian GK (Sets 1–3), Computer Awareness (Sets 1–10), Maths (Sets 1–78)
 
 ## Run locally
 
