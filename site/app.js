@@ -1096,7 +1096,7 @@
 
   /* ---------- boot ---------- */
   updateStatic();
-  fetch("data/questions.json")
+  fetch("data/questions.json?v=2")
     .then(function (r) { return r.json(); })
     .then(function (data) { BASE = Array.isArray(data) ? data : []; route(); })
     .catch(function () { BASE = []; route(); });
