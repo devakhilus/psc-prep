@@ -1,0 +1,1704 @@
+[
+ {
+  "id": 1,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു പിതാവിന്റെ ഇപ്പോഴത്തെ പ്രായം മകന്റെ പ്രായത്തിന്റെ ഇരട്ടിയാണ്. 10 വർഷം മുൻപ് പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ മൂന്നിരട്ടിയായിരുന്നു. പിതാവിന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "The present age of a father is twice the age of his son. Ten years ago, the father's age was three times the son's age. What is the father's present age?",
+  "explanation_ml": "മകന്റെ പ്രായം x ആയാൽ പിതാവിന്റെ പ്രായം 2x ആണ്. 10 വർഷം മുൻപ്: 2x − 10 = 3(x − 10). ഇതിൽ നിന്ന് x = 20. പിതാവിന്റെ പ്രായം = 2 × 20 = 40.",
+  "explanation_en": "Let the son's age be x. Then the father's age is 2x. Ten years ago: 2x − 10 = 3(x − 10). This gives x = 20. Father's age = 2 × 20 = 40.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "30",
+    "en": "30",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "39",
+    "en": "39",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "40",
+    "en": "40",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "52",
+    "en": "52",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 1
+ },
+ {
+  "id": 2,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെയും മകന്റെയും പ്രായങ്ങളുടെ അനുപാതം 4:2 ആണ്. അവരുടെ പ്രായങ്ങളുടെ തുക 18 ആണ്. 10 വർഷം കഴിഞ്ഞാൽ പ്രായങ്ങളുടെ അനുപാതം എത്ര?",
+  "question_en": "The ratio of a father's age to his son's age is 4:2. The sum of their ages is 18. What will be the ratio of their ages after 10 years?",
+  "explanation_ml": "പ്രായങ്ങൾ 4x, 2x എന്നെടുക്കാം. 4x + 2x = 18, അതായത് 6x = 18, x = 3. പ്രായങ്ങൾ 12, 6. 10 വർഷം കഴിഞ്ഞാൽ 22, 16. അനുപാതം = 22:16 = 11:8.",
+  "explanation_en": "Let the ages be 4x and 2x. 4x + 2x = 18, so 6x = 18 and x = 3. The ages are 12 and 6. After 10 years: 22 and 16. Ratio = 22:16 = 11:8.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "10:4",
+    "en": "10:4",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "11:8",
+    "en": "11:8",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "8:4",
+    "en": "8:4",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "8:11",
+    "en": "8:11",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 2
+ },
+ {
+  "id": 3,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "രണ്ടു പേരുടെ ഇപ്പോഴത്തെ പ്രായങ്ങളുടെ തുക 'a' ആണ്. 'b' വർഷം കഴിഞ്ഞാൽ അവരുടെ പ്രായങ്ങളുടെ തുക എത്ര?",
+  "question_en": "The sum of two persons' present ages is 'a'. What will be the sum of their ages after 'b' years?",
+  "explanation_ml": "b വർഷം കഴിയുമ്പോൾ രണ്ടു പേരുടെയും പ്രായത്തിന് b വീതം കൂടും. അതായത് ആകെ 2b കൂടും. പുതിയ തുക = a + 2b.",
+  "explanation_en": "After b years, each person's age increases by b. So the total increases by 2b. New sum = a + 2b.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "a + b",
+    "en": "a + b",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "a + 2b",
+    "en": "a + 2b",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "2ab",
+    "en": "2ab",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ab",
+    "en": "ab",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 3
+ },
+ {
+  "id": 4,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെയും മകന്റെയും പ്രായങ്ങളുടെ തുക 60 ആണ്. അവരുടെ പ്രായങ്ങളുടെ വ്യത്യാസം 10 ആണ്. മകന്റെ പ്രായം എത്ര?",
+  "question_en": "The sum of a father's and son's ages is 60. The difference between their ages is 10. What is the son's age?",
+  "explanation_ml": "ചെറിയ പ്രായം = (തുക − വ്യത്യാസം) ÷ 2 = (60 − 10) ÷ 2 = 50 ÷ 2 = 25. അതിനാൽ മകന്റെ പ്രായം 25.",
+  "explanation_en": "Smaller age = (sum − difference) ÷ 2 = (60 − 10) ÷ 2 = 50 ÷ 2 = 25. So the son's age is 25.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "20",
+    "en": "20",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "30",
+    "en": "30",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "35",
+    "en": "35",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "25",
+    "en": "25",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 4
+ },
+ {
+  "id": 5,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെയും മകന്റെയും പ്രായങ്ങളുടെ തുക 49 ആണ്. 7 വർഷം മുൻപ് പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ നാലിരട്ടിയായിരുന്നു. പിതാവിന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "The sum of a father's and son's ages is 49. Seven years ago, the father's age was four times the son's age. What is the father's present age?",
+  "explanation_ml": "മകന്റെ പ്രായം x ആയാൽ പിതാവിന്റെ പ്രായം 49 − x. 7 വർഷം മുൻപ്: 49 − x − 7 = 4(x − 7). 42 − x = 4x − 28 → 70 = 5x → x = 14. പിതാവിന്റെ പ്രായം = 49 − 14 = 35.",
+  "explanation_en": "Let the son's age be x. Then the father's age is 49 − x. Seven years ago: 49 − x − 7 = 4(x − 7). 42 − x = 4x − 28, so 70 = 5x and x = 14. Father's age = 49 − 14 = 35.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "40",
+    "en": "40",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "45",
+    "en": "45",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "30",
+    "en": "30",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "35",
+    "en": "35",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 5
+ },
+ {
+  "id": 6,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "hard",
+  "question_ml": "4 വർഷം മുൻപ് രണ്ടു പേരുടെ പ്രായങ്ങളുടെ അനുപാതം 3:1 ആയിരുന്നു. 4 വർഷം കഴിഞ്ഞാൽ അത് 7:5 ആകും. ആദ്യത്തെയാളുടെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "Four years ago, the ratio of the ages of two persons was 3:1. After four years, it will be 7:5. What is the present age of the first person?",
+  "explanation_ml": "4 വർഷം മുൻപ് പ്രായങ്ങൾ 3x, x. 4 വർഷം മുൻപിൽ നിന്ന് 8 വർഷം കഴിഞ്ഞാൽ: (3x + 8) : (x + 8) = 7 : 5. 5(3x + 8) = 7(x + 8) → 15x + 40 = 7x + 56 → 8x = 16 → x = 2. ആദ്യത്തെയാളുടെ ഇപ്പോഴത്തെ പ്രായം = 3 × 2 + 4 = 10.",
+  "explanation_en": "Four years ago, the ages were 3x and x. Four years from now (8 years after that): (3x + 8) : (x + 8) = 7 : 5. 5(3x + 8) = 7(x + 8), so 15x + 40 = 7x + 56 and 8x = 16, x = 2. First person's age now = 3 × 2 + 4 = 10.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "6",
+    "en": "6",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "10",
+    "en": "10",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "12",
+    "en": "12",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "8",
+    "en": "8",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 6
+ },
+ {
+  "id": 7,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "രണ്ടു പേരുടെ പ്രായങ്ങളുടെ അനുപാതം 3:5 ആണ്. പ്രായങ്ങളുടെ തുക 40 ആണ്. 10 വർഷം കഴിഞ്ഞാൽ അനുപാതം എത്ര?",
+  "question_en": "The ratio of the ages of two persons is 3:5. The sum of their ages is 40. What will be the ratio of their ages after 10 years?",
+  "explanation_ml": "3x + 5x = 40 → 8x = 40 → x = 5. പ്രായങ്ങൾ 15, 25. 10 വർഷം കഴിഞ്ഞാൽ 25, 35. അനുപാതം = 25:35 = 5:7.",
+  "explanation_en": "3x + 5x = 40, so 8x = 40 and x = 5. The ages are 15 and 25. After 10 years: 25 and 35. Ratio = 25:35 = 5:7.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "7:5",
+    "en": "7:5",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "1:2",
+    "en": "1:2",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "5:7",
+    "en": "5:7",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "3:5",
+    "en": "3:5",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 7
+ },
+ {
+  "id": 8,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "A യുടെ പ്രായം B യുടെ പ്രായത്തിന്റെ മൂന്നിരട്ടിയാണ്. അവരുടെ പ്രായങ്ങളുടെ വ്യത്യാസം 4 വർഷം ആണ്. A യുടെ പ്രായം എത്ര?",
+  "question_en": "A's age is three times B's age. The difference between their ages is 4 years. What is A's age?",
+  "explanation_ml": "A = 3B, A − B = 4. 3B − B = 4 → 2B = 4 → B = 2. A = 3 × 2 = 6.",
+  "explanation_en": "A = 3B and A − B = 4. 3B − B = 4, so 2B = 4 and B = 2. A = 3 × 2 = 6.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "6",
+    "en": "6",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "3",
+    "en": "3",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "5",
+    "en": "5",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "4",
+    "en": "4",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 8
+ },
+ {
+  "id": 9,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ മൂന്നിരട്ടിയാണ്. ഒരു വർഷം മുൻപ് അത് നാലിരട്ടിയായിരുന്നു. മകന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "A father's age is three times his son's age. One year ago, it was four times. What is the son's present age?",
+  "explanation_ml": "മകന്റെ പ്രായം x ആയാൽ പിതാവിന്റെ പ്രായം 3x. 1 വർഷം മുൻപ്: 3x − 1 = 4(x − 1). 3x − 1 = 4x − 4 → x = 3. മകന്റെ പ്രായം 3.",
+  "explanation_en": "Let the son's age be x. Then the father's age is 3x. One year ago: 3x − 1 = 4(x − 1). 3x − 1 = 4x − 4, so x = 3. The son's age is 3.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "6",
+    "en": "6",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "9",
+    "en": "9",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "5",
+    "en": "5",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "3",
+    "en": "3",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 9
+ },
+ {
+  "id": 10,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ ആറിരട്ടിയാണ്. അവരുടെ പ്രായങ്ങളുടെ തുക 49 ആണ്. പ്രായങ്ങളുടെ വ്യത്യാസം എത്ര?",
+  "question_en": "A father's age is six times his son's age. The sum of their ages is 49. What is the difference between their ages?",
+  "explanation_ml": "മകന്റെ പ്രായം x ആയാൽ പിതാവിന്റെ പ്രായം 6x. x + 6x = 49 → 7x = 49 → x = 7. പ്രായങ്ങൾ 42, 7. വ്യത്യാസം = 42 − 7 = 35.",
+  "explanation_en": "Let the son's age be x. Then the father's age is 6x. x + 6x = 49, so 7x = 49 and x = 7. The ages are 42 and 7. Difference = 42 − 7 = 35.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "30",
+    "en": "30",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "35",
+    "en": "35",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "70",
+    "en": "70",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "40",
+    "en": "40",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 10
+ },
+ {
+  "id": 11,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ ആറിരട്ടിയാണ്. 6 വർഷം കഴിഞ്ഞാൽ അത് മൂന്നിരട്ടിയാകും. മകന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "A father's age is six times his son's age. After 6 years, it will be three times. What is the son's present age?",
+  "explanation_ml": "മകന്റെ പ്രായം x, പിതാവിന്റെ പ്രായം 6x. 6x + 6 = 3(x + 6) → 6x + 6 = 3x + 18 → 3x = 12 → x = 4. മകന്റെ പ്രായം 4.",
+  "explanation_en": "Let the son's age be x and the father's age be 6x. After 6 years: 6x + 6 = 3(x + 6). 6x + 6 = 3x + 18, so 3x = 12 and x = 4. The son's age is 4.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "3",
+    "en": "3",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "6",
+    "en": "6",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "5",
+    "en": "5",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "4",
+    "en": "4",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 11
+ },
+ {
+  "id": 12,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെയും മകന്റെയും പ്രായങ്ങൾ യഥാക്രമം 50 ഉം 22 ഉം ആണ്. എത്ര വർഷം കഴിഞ്ഞാൽ അവരുടെ പ്രായങ്ങളുടെ അനുപാതം 2:1 ആകും?",
+  "question_en": "The ages of a father and his son are 50 and 22 respectively. After how many years will the ratio of their ages become 2:1?",
+  "explanation_ml": "x വർഷം കഴിഞ്ഞാൽ: 50 + x = 2(22 + x). 50 + x = 44 + 2x → x = 6. അതിനാൽ 6 വർഷം കഴിഞ്ഞ്.",
+  "explanation_en": "After x years: 50 + x = 2(22 + x). 50 + x = 44 + 2x, so x = 6. The ratio becomes 2:1 after 6 years.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "6",
+    "en": "6",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "4",
+    "en": "4",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "7",
+    "en": "7",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "2",
+    "en": "2",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 12
+ },
+ {
+  "id": 13,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെയും മകന്റെയും പ്രായങ്ങളുടെ തുക 36 ആണ്. പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ മൂന്നിരട്ടിയാണ്. 10 വർഷം കഴിഞ്ഞാൽ മകന്റെ പ്രായം എത്ര?",
+  "question_en": "The sum of a father's and son's ages is 36. The father's age is three times the son's age. What will be the son's age after 10 years?",
+  "explanation_ml": "മകന്റെ പ്രായം x ആയാൽ പിതാവിന്റെ പ്രായം 3x. x + 3x = 36 → 4x = 36 → x = 9. 10 വർഷം കഴിഞ്ഞാൽ മകന്റെ പ്രായം = 9 + 10 = 19.",
+  "explanation_en": "Let the son's age be x. Then the father's age is 3x. x + 3x = 36, so 4x = 36 and x = 9. After 10 years, the son's age = 9 + 10 = 19.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "19",
+    "en": "19",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "9",
+    "en": "9",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "29",
+    "en": "29",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "നിർണ്ണയിക്കാനാവില്ല",
+    "en": "Cannot be determined",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 13
+ },
+ {
+  "id": 14,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ മൂന്നിരട്ടിയാണ്. അവരുടെ പ്രായങ്ങളുടെ വ്യത്യാസം 26 ആണ്. മകന്റെ പ്രായം എത്ര?",
+  "question_en": "A father's age is three times his son's age. The difference between their ages is 26. What is the son's age?",
+  "explanation_ml": "മകന്റെ പ്രായം x, പിതാവിന്റെ പ്രായം 3x. 3x − x = 26 → 2x = 26 → x = 13.",
+  "explanation_en": "Let the son's age be x and the father's age be 3x. 3x − x = 26, so 2x = 26 and x = 13.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "23",
+    "en": "23",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "26",
+    "en": "26",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "13",
+    "en": "13",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "38",
+    "en": "38",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 14
+ },
+ {
+  "id": 15,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "4 വർഷം മുൻപ് പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ നാലിരട്ടിയായിരുന്നു. 4 വർഷം കഴിഞ്ഞാൽ അത് ഇരട്ടിയാകും. മകന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "Four years ago, a father's age was four times his son's age. After four years, it will be twice. What is the son's present age?",
+  "explanation_ml": "4 വർഷം മുൻപ് പ്രായങ്ങൾ 4x, x. 4 വർഷം മുൻപിൽ നിന്ന് 8 വർഷം കഴിഞ്ഞാൽ: 4x + 8 = 2(x + 8). 4x + 8 = 2x + 16 → 2x = 8 → x = 4. മകന്റെ ഇപ്പോഴത്തെ പ്രായം = 4 + 4 = 8.",
+  "explanation_en": "Four years ago, the ages were 4x and x. Four years from now (8 years after that): 4x + 8 = 2(x + 8). 4x + 8 = 2x + 16, so 2x = 8 and x = 4. The son's age now = 4 + 4 = 8.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "16",
+    "en": "16",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "12",
+    "en": "12",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "10",
+    "en": "10",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "8",
+    "en": "8",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 15
+ },
+ {
+  "id": 16,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെയും മകന്റെയും പ്രായങ്ങളുടെ തുക 37 ആണ്. 10 വർഷം കഴിഞ്ഞാൽ പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ ഇരട്ടിയാകും. 10 വർഷം കഴിഞ്ഞാൽ മകന്റെ പ്രായം എത്ര?",
+  "question_en": "The sum of a father's and son's ages is 37. After 10 years, the father's age will be twice the son's age. What will be the son's age after 10 years?",
+  "explanation_ml": "മകന്റെ പ്രായം x ആയാൽ പിതാവിന്റെ പ്രായം 37 − x. 37 − x + 10 = 2(x + 10). 47 − x = 2x + 20 → 3x = 27 → x = 9. 10 വർഷം കഴിഞ്ഞാൽ = 9 + 10 = 19.",
+  "explanation_en": "Let the son's age be x. Then the father's age is 37 − x. After 10 years: 37 − x + 10 = 2(x + 10). 47 − x = 2x + 20, so 3x = 27 and x = 9. The son's age after 10 years = 9 + 10 = 19.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "9",
+    "en": "9",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "12",
+    "en": "12",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "19",
+    "en": "19",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "20",
+    "en": "20",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 16
+ },
+ {
+  "id": 17,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "24 വർഷം മുൻപ് പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ ആറിരട്ടിയായിരുന്നു. ഇപ്പോൾ അത് രണ്ടിരട്ടിയാണ്. പിതാവിന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "Twenty-four years ago, a father's age was six times his son's age. Now it is twice. What is the father's present age?",
+  "explanation_ml": "24 വർഷം മുൻപ് മകന്റെ പ്രായം x എന്നെടുക്കാം. അപ്പോൾ പിതാവിന്റെ പ്രായം 6x. ഇപ്പോൾ: 6x + 24 = 2(x + 24). 6x + 24 = 2x + 48 → 4x = 24 → x = 6. പിതാവിന്റെ പ്രായം = 6 × 6 + 24 = 60.",
+  "explanation_en": "Twenty-four years ago, let the son's age be x. Then the father's age was 6x. Now: 6x + 24 = 2(x + 24). 6x + 24 = 2x + 48, so 4x = 24 and x = 6. Father's age = 6 × 6 + 24 = 60.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "60",
+    "en": "60",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "48",
+    "en": "48",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "44",
+    "en": "44",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "54",
+    "en": "54",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 17
+ },
+ {
+  "id": 18,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെയും മകന്റെയും പ്രായങ്ങളുടെ തുക 72 ആണ്. 20 വർഷം മുൻപ് പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ മൂന്നിരട്ടിയായിരുന്നു. പിതാവിന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "The sum of a father's and son's ages is 72. Twenty years ago, the father's age was three times the son's age. What is the father's present age?",
+  "explanation_ml": "മകന്റെ പ്രായം x ആയാൽ പിതാവിന്റെ പ്രായം 72 − x. 72 − x − 20 = 3(x − 20). 52 − x = 3x − 60 → 4x = 112 → x = 28. പിതാവിന്റെ പ്രായം = 72 − 28 = 44.",
+  "explanation_en": "Let the son's age be x. Then the father's age is 72 − x. Twenty years ago: 72 − x − 20 = 3(x − 20). 52 − x = 3x − 60, so 4x = 112 and x = 28. Father's age = 72 − 28 = 44.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "43",
+    "en": "43",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "54",
+    "en": "54",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "45",
+    "en": "45",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "44",
+    "en": "44",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 18
+ },
+ {
+  "id": 19,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "hard",
+  "question_ml": "പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ മൂന്നിരട്ടിയാണ്. 3 വർഷം കഴിഞ്ഞാൽ അത് ഇരട്ടിയാകും. എത്ര വർഷം മുൻപ് അത് നാലിരട്ടിയായിരുന്നു?",
+  "question_en": "A father's age is three times his son's age. After 3 years, it will be twice. How many years ago was it four times?",
+  "explanation_ml": "മകന്റെ പ്രായം x, പിതാവിന്റെ പ്രായം 3x. 3x + 3 = 2(x + 3) → x = 3. അപ്പോൾ പിതാവിന് 9, മകന് 3. t വർഷം മുൻപ്: 9 − t = 4(3 − t) → 9 − t = 12 − 4t → 3t = 3 → t = 1.",
+  "explanation_en": "Let the son's age be x and the father's age be 3x. After 3 years: 3x + 3 = 2(x + 3), so x = 3. Now the father is 9 and the son is 3. t years ago: 9 − t = 4(3 − t). 9 − t = 12 − 4t, so 3t = 3 and t = 1.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "3",
+    "en": "3",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "2",
+    "en": "2",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "1",
+    "en": "1",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "4",
+    "en": "4",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 19
+ },
+ {
+  "id": 20,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെയും മകന്റെയും പ്രായങ്ങളുടെ തുക 38 ആണ്. 5 വർഷം കഴിഞ്ഞാൽ അവരുടെ പ്രായങ്ങളുടെ അനുപാതം 5:3 ആകും. 5 വർഷം കഴിഞ്ഞാൽ മകന്റെ പ്രായം എത്ര?",
+  "question_en": "The sum of a father's and son's ages is 38. After 5 years, the ratio of their ages will be 5:3. What will be the son's age after 5 years?",
+  "explanation_ml": "5 വർഷം കഴിഞ്ഞാൽ തുക = 38 + 10 = 48. അനുപാതം 5:3, ആകെ 8 ഭാഗം. ഓരോ ഭാഗം = 48 ÷ 8 = 6. മകന്റെ പ്രായം = 3 × 6 = 18.",
+  "explanation_en": "After 5 years, the sum = 38 + 10 = 48. Ratio = 5:3, total 8 parts. One part = 48 ÷ 8 = 6. Son's age = 3 × 6 = 18.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "10",
+    "en": "10",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "16",
+    "en": "16",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "13",
+    "en": "13",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "18",
+    "en": "18",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 20
+ },
+ {
+  "id": 21,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ മൂന്നിരട്ടിയാണ്. 10 വർഷം കഴിഞ്ഞാൽ അത് ഇരട്ടിയാകും. പിതാവിന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "A father's age is three times his son's age. After 10 years, it will be twice. What is the father's present age?",
+  "explanation_ml": "മകന്റെ പ്രായം x, പിതാവിന്റെ പ്രായം 3x. 3x + 10 = 2(x + 10) → 3x + 10 = 2x + 20 → x = 10. പിതാവിന്റെ പ്രായം = 3 × 10 = 30.",
+  "explanation_en": "Let the son's age be x and the father's age be 3x. After 10 years: 3x + 10 = 2(x + 10). 3x + 10 = 2x + 20, so x = 10. Father's age = 3 × 10 = 30.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "28",
+    "en": "28",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "29",
+    "en": "29",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "31",
+    "en": "31",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "30",
+    "en": "30",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 21
+ },
+ {
+  "id": 22,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "പിതാവിന്റെ പ്രായം 46 ആണ്. മകന്റെ പ്രായം 24 ആണ്. അവരുടെ പ്രായങ്ങളുടെ വ്യത്യാസം എത്ര?",
+  "question_en": "A father's age is 46. His son's age is 24. What is the difference between their ages?",
+  "explanation_ml": "വ്യത്യാസം = 46 − 24 = 22.",
+  "explanation_en": "Difference = 46 − 24 = 22.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "24",
+    "en": "24",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "25",
+    "en": "25",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "21",
+    "en": "21",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "22",
+    "en": "22",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 22
+ },
+ {
+  "id": 23,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "4 വർഷം മുൻപ് പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ ഒമ്പതിരട്ടിയായിരുന്നു. ഇപ്പോൾ അത് അഞ്ചിരട്ടിയാണ്. പിതാവിന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "Four years ago, a father's age was nine times his son's age. Now it is five times. What is the father's present age?",
+  "explanation_ml": "4 വർഷം മുൻപ് മകന്റെ പ്രായം x, പിതാവിന്റെ പ്രായം 9x. ഇപ്പോൾ: 9x + 4 = 5(x + 4) → 9x + 4 = 5x + 20 → 4x = 16 → x = 4. പിതാവിന്റെ പ്രായം = 9 × 4 + 4 = 40.",
+  "explanation_en": "Four years ago, let the son's age be x. Then the father's age was 9x. Now: 9x + 4 = 5(x + 4). 9x + 4 = 5x + 20, so 4x = 16 and x = 4. Father's age = 9 × 4 + 4 = 40.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "24",
+    "en": "24",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "30",
+    "en": "30",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "36",
+    "en": "36",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "40",
+    "en": "40",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 23
+ },
+ {
+  "id": 24,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "മകന്റെ ഇപ്പോഴത്തെ പ്രായം 32 ആണ്. 10 വർഷം മുൻപ് പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ ഇരട്ടിയായിരുന്നു. പിതാവിന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "A son's present age is 32. Ten years ago, the father's age was twice the son's age. What is the father's present age?",
+  "explanation_ml": "10 വർഷം മുൻപ് മകന്റെ പ്രായം = 32 − 10 = 22. അപ്പോൾ പിതാവിന്റെ പ്രായം = 2 × 22 = 44. ഇപ്പോൾ = 44 + 10 = 54.",
+  "explanation_en": "Ten years ago, the son's age = 32 − 10 = 22. Then the father's age = 2 × 22 = 44. Father's age now = 44 + 10 = 54.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "42",
+    "en": "42",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "54",
+    "en": "54",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "52",
+    "en": "52",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "44",
+    "en": "44",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 24
+ },
+ {
+  "id": 25,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ മൂന്നിരട്ടിയാണ്. പിതാവിന്റെ പ്രായം 54 ആണ്. മകന്റെ പ്രായം എത്ര?",
+  "question_en": "A father's age is three times his son's age. The father's age is 54. What is the son's age?",
+  "explanation_ml": "മകന്റെ പ്രായം = 54 ÷ 3 = 18.",
+  "explanation_en": "Son's age = 54 ÷ 3 = 18.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "15",
+    "en": "15",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "16",
+    "en": "16",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "18",
+    "en": "18",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "12",
+    "en": "12",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 25
+ },
+ {
+  "id": 26,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന് മകനേക്കാൾ 30 വയസ്സ് കൂടുതലാണ്. 8 വർഷം മുൻപ് മകന് 13 വയസ്സായിരുന്നു. പിതാവിന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "A father is 30 years older than his son. Eight years ago, the son was 13 years old. What is the father's present age?",
+  "explanation_ml": "മകന്റെ ഇപ്പോഴത്തെ പ്രായം = 13 + 8 = 21. പിതാവിന്റെ പ്രായം = 21 + 30 = 51.",
+  "explanation_en": "Son's age now = 13 + 8 = 21. Father's age = 21 + 30 = 51.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "43",
+    "en": "43",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "51",
+    "en": "51",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "38",
+    "en": "38",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "50",
+    "en": "50",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 26
+ },
+ {
+  "id": 27,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "hard",
+  "question_ml": "A യുടെ പ്രായം B യുടെ പ്രായത്തേക്കാൾ 4 കൂടുതലാണ്. C യുടെ പ്രായം A യുടെ പ്രായത്തേക്കാൾ 3 കൂടുതലാണ്. മൂവരുടെയും പ്രായങ്ങളുടെ തുക 29 ആണ്. അവരുടെ പ്രായങ്ങൾ ഏവ?",
+  "question_en": "A's age is 4 more than B's age. C's age is 3 more than A's age. The sum of all three ages is 29. What are their ages?",
+  "explanation_ml": "B യുടെ പ്രായം x ആയാൽ A = x + 4, C = x + 7. x + (x + 4) + (x + 7) = 29 → 3x + 11 = 29 → 3x = 18 → x = 6. അതിനാൽ A = 10, B = 6, C = 13.",
+  "explanation_en": "Let B's age be x. Then A = x + 4 and C = x + 7. x + (x + 4) + (x + 7) = 29, so 3x + 11 = 29, 3x = 18 and x = 6. So A = 10, B = 6, C = 13.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "10, 6, 13",
+    "en": "10, 6, 13",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "9, 13, 6",
+    "en": "9, 13, 6",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "11, 7, 14",
+    "en": "11, 7, 14",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "14, 9, 11",
+    "en": "14, 9, 11",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 27
+ },
+ {
+  "id": 28,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "പിതാവിന് മകനേക്കാൾ 11 വയസ്സ് കൂടുതലാണ്. 4 വർഷം മുൻപ് മകന് 5 വയസ്സായിരുന്നു. മകന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "A father is 11 years older than his son. Four years ago, the son was 5 years old. What is the son's present age?",
+  "explanation_ml": "മകന്റെ ഇപ്പോഴത്തെ പ്രായം = 5 + 4 = 9.",
+  "explanation_en": "Son's age now = 5 + 4 = 9.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "10",
+    "en": "10",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "8",
+    "en": "8",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "12",
+    "en": "12",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "9",
+    "en": "9",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 28
+ },
+ {
+  "id": 29,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെയും മകന്റെയും പ്രായങ്ങളുടെ അനുപാതം 9:1 ആണ്. 3 വർഷം കഴിഞ്ഞാൽ അത് 6:1 ആകും. പിതാവിന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "The ratio of a father's and son's ages is 9:1. After 3 years, it will be 6:1. What is the father's present age?",
+  "explanation_ml": "പ്രായങ്ങൾ 9x, x. 9x + 3 = 6(x + 3) → 9x + 3 = 6x + 18 → 3x = 15 → x = 5. പിതാവിന്റെ പ്രായം = 9 × 5 = 45.",
+  "explanation_en": "Let the ages be 9x and x. After 3 years: 9x + 3 = 6(x + 3). 9x + 3 = 6x + 18, so 3x = 15 and x = 5. Father's age = 9 × 5 = 45.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "30",
+    "en": "30",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "45",
+    "en": "45",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "36",
+    "en": "36",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "9",
+    "en": "9",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 29
+ },
+ {
+  "id": 30,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെയും മകന്റെയും പ്രായങ്ങളുടെ തുക 90 ആണ്. 5 വർഷം കഴിഞ്ഞാൽ പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ നാലിരട്ടിയാകും. പിതാവിന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "The sum of a father's and son's ages is 90. After 5 years, the father's age will be four times the son's age. What is the father's present age?",
+  "explanation_ml": "5 വർഷം കഴിഞ്ഞാൽ തുക = 90 + 10 = 100. അനുപാതം 4:1, ആകെ 5 ഭാഗം. ഓരോ ഭാഗം = 100 ÷ 5 = 20. അപ്പോൾ പിതാവിന് 80, മകന് 20. ഇപ്പോൾ പിതാവിന്റെ പ്രായം = 80 − 5 = 75.",
+  "explanation_en": "After 5 years, the sum = 90 + 10 = 100. Ratio = 4:1, total 5 parts. One part = 100 ÷ 5 = 20. So the father will be 80 and the son 20. Father's age now = 80 − 5 = 75.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "80",
+    "en": "80",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "75",
+    "en": "75",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "85",
+    "en": "85",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "70",
+    "en": "70",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 30
+ },
+ {
+  "id": 31,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "hard",
+  "question_ml": "പിതാവിന്റെയും മകന്റെയും പ്രായങ്ങളുടെ അനുപാതം 6:1 ആണ്. അവരുടെ പ്രായങ്ങളുടെ തുക 35 ആണ്. എത്ര വർഷം കഴിഞ്ഞാൽ അനുപാതം 7:2 ആകും?",
+  "question_en": "The ratio of a father's and son's ages is 6:1. The sum of their ages is 35. After how many years will the ratio be 7:2?",
+  "explanation_ml": "പ്രായങ്ങൾ 6x, x. 6x + x = 35 → 7x = 35 → x = 5. പ്രായങ്ങൾ 30, 5. t വർഷം കഴിഞ്ഞാൽ: (30 + t) / (5 + t) = 7 / 2. 60 + 2t = 35 + 7t → 25 = 5t → t = 5.",
+  "explanation_en": "Let the ages be 6x and x. 6x + x = 35, so 7x = 35 and x = 5. The ages are 30 and 5. After t years: (30 + t) / (5 + t) = 7 / 2. 60 + 2t = 35 + 7t, so 25 = 5t and t = 5.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "4",
+    "en": "4",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "5",
+    "en": "5",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "6",
+    "en": "6",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "10",
+    "en": "10",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 31
+ },
+ {
+  "id": 32,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ മൂന്നിരട്ടിയാണ്. 15 വർഷം കഴിഞ്ഞാൽ അത് ഇരട്ടിയാകും. പിതാവിന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "A father's age is three times his son's age. After 15 years, it will be twice. What is the father's present age?",
+  "explanation_ml": "മകന്റെ പ്രായം x, പിതാവിന്റെ പ്രായം 3x. 3x + 15 = 2(x + 15) → 3x + 15 = 2x + 30 → x = 15. പിതാവിന്റെ പ്രായം = 3 × 15 = 45.",
+  "explanation_en": "Let the son's age be x and the father's age be 3x. After 15 years: 3x + 15 = 2(x + 15). 3x + 15 = 2x + 30, so x = 15. Father's age = 3 × 15 = 45.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "45",
+    "en": "45",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "35",
+    "en": "35",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "30",
+    "en": "30",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "50",
+    "en": "50",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 32
+ },
+ {
+  "id": 33,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ അഞ്ചിരട്ടിയാണ്. 10 വർഷം കഴിഞ്ഞാൽ അത് മൂന്നിരട്ടിയാകും. മകന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "A father's age is five times his son's age. After 10 years, it will be three times. What is the son's present age?",
+  "explanation_ml": "മകന്റെ പ്രായം x, പിതാവിന്റെ പ്രായം 5x. 5x + 10 = 3(x + 10) → 5x + 10 = 3x + 30 → 2x = 20 → x = 10.",
+  "explanation_en": "Let the son's age be x and the father's age be 5x. After 10 years: 5x + 10 = 3(x + 10). 5x + 10 = 3x + 30, so 2x = 20 and x = 10.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "8",
+    "en": "8",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "6",
+    "en": "6",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "10",
+    "en": "10",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "16",
+    "en": "16",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 33
+ },
+ {
+  "id": 34,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ ഇരട്ടിയാണ്. അവരുടെ പ്രായങ്ങളുടെ വ്യത്യാസം 30 ആണ്. പിതാവിന്റെ പ്രായം എത്ര?",
+  "question_en": "A father's age is twice his son's age. The difference between their ages is 30. What is the father's present age?",
+  "explanation_ml": "മകന്റെ പ്രായം x ആയാൽ പിതാവിന്റെ പ്രായം 2x. 2x − x = 30 → x = 30. പിതാവിന്റെ പ്രായം = 2 × 30 = 60.",
+  "explanation_en": "Let the son's age be x. Then the father's age is 2x. 2x − x = 30, so x = 30. Father's age = 2 × 30 = 60.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "60",
+    "en": "60",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "50",
+    "en": "50",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "48",
+    "en": "48",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "64",
+    "en": "64",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 34
+ },
+ {
+  "id": 35,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "hard",
+  "question_ml": "5 വർഷം മുൻപ് പിതാവിന്റെ പ്രായം മകന്റെ പ്രായത്തിന്റെ ഏഴിരട്ടിയായിരുന്നു. 5 വർഷം കഴിഞ്ഞാൽ അത് മൂന്നിരട്ടിയാകും. പിതാവിന്റെ ഇപ്പോഴത്തെ പ്രായം എത്ര?",
+  "question_en": "Five years ago, a father's age was seven times his son's age. After five years, it will be three times. What is the father's present age?",
+  "explanation_ml": "5 വർഷം മുൻപ് മകന്റെ പ്രായം x, പിതാവിന്റെ പ്രായം 7x. 5 വർഷം മുൻപിൽ നിന്ന് 10 വർഷം കഴിഞ്ഞാൽ: 7x + 10 = 3(x + 10) → 7x + 10 = 3x + 30 → 4x = 20 → x = 5. പിതാവിന്റെ ഇപ്പോഴത്തെ പ്രായം = 7 × 5 + 5 = 40.",
+  "explanation_en": "Five years ago, let the son's age be x. Then the father's age was 7x. Five years from now (10 years after that): 7x + 10 = 3(x + 10). 7x + 10 = 3x + 30, so 4x = 20 and x = 5. Father's age now = 7 × 5 + 5 = 40.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "35",
+    "en": "35",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "45",
+    "en": "45",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "50",
+    "en": "50",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "40",
+    "en": "40",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 35
+ },
+ {
+  "id": 36,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പിതാവിന്റെയും മകന്റെയും പ്രായങ്ങളുടെ തുക 85 ആണ്. പിതാവിന് മകനേക്കാൾ 15 വയസ്സ് കൂടുതലാണ്. പിതാവിന്റെ പ്രായം എത്ര?",
+  "question_en": "The sum of a father's and son's ages is 85. The father is 15 years older than his son. What is the father's age?",
+  "explanation_ml": "പിതാവിന്റെ പ്രായം = (തുക + വ്യത്യാസം) ÷ 2 = (85 + 15) ÷ 2 = 100 ÷ 2 = 50.",
+  "explanation_en": "Father's age = (sum + difference) ÷ 2 = (85 + 15) ÷ 2 = 100 ÷ 2 = 50.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "50",
+    "en": "50",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "55",
+    "en": "55",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "60",
+    "en": "60",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "70",
+    "en": "70",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 36
+ },
+ {
+  "id": 37,
+  "type": "single_choice",
+  "subject": "maths",
+  "topic": "problems-on-age",
+  "exam": "ldc",
+  "difficulty": "easy",
+  "question_ml": "ഒരാളുടെ ഇപ്പോഴത്തെ പ്രായം x ആണ്. 15 വർഷം കഴിഞ്ഞാൽ അയാളുടെ പ്രായം എത്ര?",
+  "question_en": "A person's present age is x. What will be his age after 15 years?",
+  "explanation_ml": "15 വർഷം കഴിയുമ്പോൾ പ്രായത്തിന് 15 കൂടും. അതിനാൽ പുതിയ പ്രായം = x + 15.",
+  "explanation_en": "After 15 years, the age increases by 15. So the new age = x + 15.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "x + 15",
+    "en": "x + 15",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "x − 15",
+    "en": "x − 15",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "12",
+    "en": "12",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "9",
+    "en": "9",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Lakshya Kerala",
+  "source_year": "",
+  "source_question_no": 37
+ }
+]

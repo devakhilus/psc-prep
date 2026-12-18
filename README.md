@@ -1,0 +1,49 @@
+# PSC Prep — Kerala PSC Exam Practice
+
+A Malayalam-first practice site for Kerala PSC aspirants. It has 37 age-problem questions from previous year papers, with Malayalam and English text, options, answers and step-by-step explanations.
+
+Live site: https://psc-prep-39np2g.freebuff.site
+
+## What is in this repository
+
+- `site/` — the working website (plain HTML, CSS and JavaScript; no build step).
+  - `index.html`, `styles.css`, `app.js`
+  - `data/questions.json` — the question bank (37 questions)
+  - `worker.js` — small fetch handler used for static hosting
+- `files/age-questions-part2.csv` — question bank in the 25-column CSV import format
+- `files/psc-platform-database-and-question-format.md` — database design and CSV format guide for the full Laravel + Livewire build
+- `files/psc-exam-platform-brief.md` — short brief for the Laravel + Livewire build
+- `deploy-manifest.json`, `psc-site-id.txt` — hosting settings for the live site
+
+## Features
+
+- Practice tests with instant answer and explanation
+- Mock tests with a timer and −0.25 negative marking
+- Result page with score, percentage, time and full answer review
+- Test history saved in the browser
+- Malayalam / English switch
+- Questions page with search and CSV import (checks each row before saving)
+
+## Run locally
+
+```bash
+cd site
+python3 -m http.server 3000
+```
+
+Then open http://localhost:3000.
+
+Open `site/index.html` through a local web server, not as a file, so `data/questions.json` loads.
+
+## Notes
+
+- This demo has no login or shared server. Test history and imported questions stay in each student's browser.
+- Questions 13 to 37 were restated from a scanned paper to match the printed answer key. Compare them with the original paper before using them as exam material.
+- The full Laravel 11 + Livewire 3 + MySQL version should be built in Code mode using the brief and database guide in `files/`.
+
+## Tests done on the live site
+
+- Home page, practice test, instant feedback, submit, result and review
+- English language switch
+- Mock test timer
+- CSV import: duplicate check and importing a new row

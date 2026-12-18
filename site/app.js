@@ -1,0 +1,980 @@
+/* PSC Prep — exam practice demo (vanilla JS, no backend). */
+(function () {
+  "use strict";
+
+  const HEADER_COLS = ["question_type","subject_slug","topic_slug","exam_categories","difficulty","question_ml","question_en","explanation_ml","explanation_en","option_a_ml","option_a_en","option_b_ml","option_b_en","option_c_ml","option_c_en","option_d_ml","option_d_en","option_e_ml","option_e_en","correct_answers","numeric_answer","numeric_tolerance","source","source_year","source_question_no"];
+  const CHOICE_TYPES = ["single_choice", "multiple_choice", "true_false"];
+  const TYPE_SET = ["single_choice", "multiple_choice", "true_false", "numeric"];
+
+  const T = {
+    en: {
+      brand: "PSC Prep", tagline: "Kerala PSC exam practice",
+      home: "Home", practice: "Practice", mock: "Mock Test", history: "History", admin: "Questions",
+      switchLang: "മലയാളം", footNote: 'Practice demo · Questions from Lakshya Kerala "Problems on Age Part II"',
+      heroKicker: "Kerala PSC", heroTitle: "Practice Kerala PSC exam questions",
+      heroText: "Age problems from previous year papers, with clear steps in Malayalam and English.",
+      startPractice: "Start practice", takeMock: "Take a mock test",
+      statQuestions: "Questions", statTopics: "Topic", statLangs: "Languages", statSource: "Source paper",
+      availableTitle: "Available question sets", availableText: "Kerala PSC — LDC", topicAge: "Maths · Problems on Age",
+      questionsWord: "questions", start: "Start",
+      paperNote: 'Questions come from "Problems on Age Part II" — Lakshya Kerala. Questions 13 to 37 were restated from a scanned paper to match the answer key. Check them with the original paper.',
+      practiceSetupTitle: "Practice test", practiceSetupText: "No timer and no negative marking. You see the answer and the steps right after each question.",
+      mockSetupTitle: "Mock test", mockSetupText: "Timed test. A wrong answer gets a negative mark. You see the answers only after you submit.",
+      topic: "Topic", count: "Number of questions", all: "All", minutes: "Time (minutes)",
+      negativeNote: "Negative mark: 0.25 for each wrong answer", startTest: "Start test", back: "Back",
+      question: "Question", of: "of", previous: "Previous", next: "Next", submit: "Submit test", confirmSubmit: "Submit the test now?",
+      timer: "Time left", practiceMode: "Practice mode", mockMode: "Mock test",
+      paletteTitle: "Questions", legendDone: "Answered", legendCurrent: "Current", legendTodo: "Not answered",
+      typeAnswer: "Type your answer", checkAnswer: "Check answer",
+      explanation: "Explanation", correctAnswerIs: "Correct answer", yourAnswer: "Your answer", skipped: "Not answered",
+      right: "Correct", wrong: "Wrong", notAnswered: "Skipped", score: "Score", percentage: "Percentage",
+      timeTaken: "Time taken", resultTitle: "Test result", practiceResult: "Practice result",
+      review: "Answer review", tryAgain: "Try again", goHome: "Go home", viewHistory: "History",
+      historyTitle: "Your test history", historyEmpty: "No tests yet. Start a practice test or a mock test.",
+      clearHistory: "Clear history", date: "Date", mode: "Mode", marks: "Score", view: "View",
+      adminTitle: "Question bank", adminText: "Questions are loaded from age-questions-part2.csv. Import a CSV file in the question bank format to add more.",
+      importTitle: "Import questions (CSV)", importText: "Choose a CSV file in the 25-column format. Every row is checked first and the result is shown before saving.",
+      chooseFile: "Choose CSV file", checkFile: "Check file", noFile: "Please choose a CSV file first.",
+      validRows: "Valid rows", invalidRows: "Rows with errors", preview: "Preview", line: "Row", status: "Status", problem: "Problem",
+      importValid: "Import valid rows", imported: "Imported questions", importNothing: "No valid new rows to import. Fix the errors and try again.",
+      duplicates: "Duplicate question (already in bank)", bankTitle: "All questions", searchPlaceholder: "Search questions…",
+      resetCustom: "Remove imported questions", bankEmpty: "No questions match your search.",
+      typeLabel: "Type", difficultyLabel: "Difficulty", answerLabel: "Answer", idLabel: "#",
+      easy: "Easy", medium: "Medium", hard: "Hard",
+      typeSingle: "Single answer", typeMulti: "Multiple answers", typeTF: "True / false", typeNumeric: "Number",
+      sampleDownload: "Download sample CSV", allRowsOk: "All rows are valid.", rowsWithErrors: "rows have errors",
+      notFound: "This test was not found.", attemptSaved: "Saved on this device only. There is no login in this demo version.",
+      clearConfirm: "Clear all saved test history?", resetConfirm: "Remove all imported questions?",
+      csvHeaderBad: "The CSV header row does not match the 25-column format.", csvEmpty: "The file has no rows.",
+      valid: "OK", error: "Error", showsOnly: "Showing only the first 60 rows.", questionDeleted: "Question removed.",
+      noQuestions: "No questions in the bank yet."
+    },
+    ml: {
+      brand: "PSC പ്രിപ്പ്", tagline: "കേരള PSC പരീക്ഷാ പരിശീലനം",
+      home: "ഹോം", practice: "പരിശീലനം", mock: "മോക്ക് ടെസ്റ്റ്", history: "ചരിത്രം", admin: "ചോദ്യങ്ങൾ",
+      switchLang: "English", footNote: 'പരിശീലന ഡെമോ · ലക്ഷ്യ കേരള "Problems on Age Part II" ചോദ്യങ്ങൾ',
+      heroKicker: "കേരള PSC", heroTitle: "കേരള PSC പരീക്ഷാ ചോദ്യങ്ങൾ പരിശീലിക്കൂ",
+      heroText: "മുൻവർഷ ചോദ്യപേപ്പറുകളിലെ പ്രായ ചോദ്യങ്ങൾ. മലയാളത്തിലും ഇംഗ്ലീഷിലും ലളിതമായ ഘട്ടങ്ങളോടെ.",
+      startPractice: "പരിശീലനം തുടങ്ങൂ", takeMock: "മോക്ക് ടെസ്റ്റ് എഴുതൂ",
+      statQuestions: "ചോദ്യങ്ങൾ", statTopics: "വിഷയം", statLangs: "ഭാഷകൾ", statSource: "ഉറവിട പേപ്പർ",
+      availableTitle: "ലഭ്യമായ ചോദ്യശേഖരം", availableText: "കേരള PSC — LDC", topicAge: "ഗണിതം · പ്രായം",
+      questionsWord: "ചോദ്യങ്ങൾ", start: "തുടങ്ങൂ",
+      paperNote: '"Problems on Age Part II" — ലക്ഷ്യ കേരള എന്ന പേപ്പറിൽ നിന്നുള്ള ചോദ്യങ്ങൾ. സ്കാൻ ചെയ്ത പേപ്പറിൽ വ്യക്തമല്ലാതിരുന്നതിനാൽ 13 മുതൽ 37 വരെയുള്ള ചോദ്യങ്ങൾ ഉത്തരസൂചികയ്ക്ക് ഒത്ത ലളിതരൂപത്തിൽ എഴുതിയതാണ്. ഒറിജിനൽ പേപ്പറിൽ ഒത്തുനോക്കുക.',
+      practiceSetupTitle: "പരിശീലന ടെസ്റ്റ്", practiceSetupText: "സമയപരിധിയും നെഗറ്റീവ് മാർക്കിംഗും ഇല്ല. ഓരോ ചോദ്യത്തിനും ശേഷം ഉത്തരവും ഘട്ടങ്ങളും കാണാം.",
+      mockSetupTitle: "മോക്ക് ടെസ്റ്റ്", mockSetupText: "സമയപരിധി ഉണ്ട്. തെറ്റായ ഉത്തരത്തിന് മാർക്ക് കുറയും. സമർപ്പിച്ച ശേഷം മാത്രം ഉത്തരങ്ങൾ കാണാം.",
+      topic: "വിഷയം", count: "ചോദ്യങ്ങളുടെ എണ്ണം", all: "എല്ലാം", minutes: "സമയം (മിനിറ്റ്)",
+      negativeNote: "നെഗറ്റീവ് മാർക്ക്: ഓരോ തെറ്റിനും 0.25", startTest: "ടെസ്റ്റ് തുടങ്ങൂ", back: "തിരികെ",
+      question: "ചോദ്യം", of: "/", previous: "മുൻപത്തേത്", next: "അടുത്തത്", submit: "ടെസ്റ്റ് സമർപ്പിക്കൂ", confirmSubmit: "ടെസ്റ്റ് ഇപ്പോൾ സമർപ്പിക്കണോ?",
+      timer: "ബാക്കി സമയം", practiceMode: "പരിശീലന മോഡ്", mockMode: "മോക്ക് ടെസ്റ്റ്",
+      paletteTitle: "ചോദ്യങ്ങൾ", legendDone: "ഉത്തരം രേഖപ്പെടുത്തി", legendCurrent: "നിലവിൽ", legendTodo: "ഉത്തരം രേഖപ്പെടുത്തിയിട്ടില്ല",
+      typeAnswer: "ഉത്തരം ഇവിടെ എഴുതൂ", checkAnswer: "ഉത്തരം പരിശോധിക്കൂ",
+      explanation: "വിശദീകരണം", correctAnswerIs: "ശരിയായ ഉത്തരം", yourAnswer: "നിങ്ങളുടെ ഉത്തരം", skipped: "ഉത്തരം രേഖപ്പെടുത്തിയിട്ടില്ല",
+      right: "ശരി", wrong: "തെറ്റ്", notAnswered: "ഒഴിവാക്കി", score: "സ്കോർ", percentage: "ശതമാനം",
+      timeTaken: "എടുത്ത സമയം", resultTitle: "ടെസ്റ്റ് ഫലം", practiceResult: "പരിശീലന ഫലം",
+      review: "ഉത്തര പരിശോധന", tryAgain: "വീണ്ടും ശ്രമിക്കൂ", goHome: "ഹോമിലേക്ക്", viewHistory: "ചരിത്രം",
+      historyTitle: "നിങ്ങളുടെ ടെസ്റ്റ് ചരിത്രം", historyEmpty: "ഇതുവരെ ടെസ്റ്റുകൾ എഴുതിയിട്ടില്ല. പരിശീലനമോ മോക്ക് ടെസ്റ്റോ തുടങ്ങൂ.",
+      clearHistory: "ചരിത്രം മായ്ക്കൂ", date: "തീയതി", mode: "മോഡ്", marks: "സ്കോർ", view: "കാണൂ",
+      adminTitle: "ചോദ്യശേഖരം", adminText: "age-questions-part2.csv മുതൽ ചോദ്യങ്ങൾ ഇവിടെ ലോഡ് ചെയ്തിരിക്കുന്നു. കൂടുതൽ ചോദ്യങ്ങൾ ചേർക്കാൻ ചോദ്യശേഖര ഫോർമാറ്റിലുള്ള CSV ഫയൽ ഇംപോർട്ട് ചെയ്യൂ.",
+      importTitle: "ചോദ്യങ്ങൾ ഇംപോർട്ട് ചെയ്യുക (CSV)", importText: "25 കോളങ്ങളുള്ള ഫോർമാറ്റിലുള്ള CSV ഫയൽ തിരഞ്ഞെടുക്കൂ. സേവ് ചെയ്യുന്നതിന് മുൻപ് ഓരോ വരിയും പരിശോധിച്ച് ഫലം കാണിക്കും.",
+      chooseFile: "CSV ഫയൽ തിരഞ്ഞെടുക്കൂ", checkFile: "ഫയൽ പരിശോധിക്കൂ", noFile: "ആദ്യം ഒരു CSV ഫയൽ തിരഞ്ഞെടുക്കൂ.",
+      validRows: "ശരിയായ വരികൾ", invalidRows: "തെറ്റുള്ള വരികൾ", preview: "പ്രിവ്യൂ", line: "വരി", status: "നില", problem: "പ്രശ്നം",
+      importValid: "ശരിയായ വരികൾ ഇംപോർട്ട് ചെയ്യൂ", imported: "ഇംപോർട്ട് ചെയ്ത ചോദ്യങ്ങൾ", importNothing: "ഇംപോർട്ട് ചെയ്യാൻ പുതിയ ശരിയായ വരികൾ ഇല്ല. തെറ്റുകൾ പരിഹരിച്ച് വീണ്ടും ശ്രമിക്കൂ.",
+      duplicates: "ഇതേ ചോദ്യം ഇതിനകം ശേഖരത്തിലുണ്ട്", bankTitle: "എല്ലാ ചോദ്യങ്ങളും", searchPlaceholder: "ചോദ്യങ്ങൾ തിരയൂ…",
+      resetCustom: "ഇംപോർട്ട് ചെയ്ത ചോദ്യങ്ങൾ നീക്കൂ", bankEmpty: "തിരയലിന് ഒത്ത ചോദ്യങ്ങൾ ഇല്ല.",
+      typeLabel: "തരം", difficultyLabel: "ബുദ്ധിമുട്ട്", answerLabel: "ഉത്തരം", idLabel: "#",
+      easy: "എളുപ്പം", medium: "ഇടത്തരം", hard: "കഠിനം",
+      typeSingle: "ഒരു ഉത്തരം", typeMulti: "പല ഉത്തരങ്ങൾ", typeTF: "ശരി / തെറ്റ്", typeNumeric: "സംഖ്യ",
+      sampleDownload: "സാമ്പിൾ CSV ഡൗൺലോഡ്", allRowsOk: "എല്ലാ വരികളും ശരിയാണ്.", rowsWithErrors: "വരികളിൽ തെറ്റുകളുണ്ട്",
+      notFound: "ഈ ടെസ്റ്റ് കണ്ടെത്തിയില്ല.", attemptSaved: "ഈ ഉപകരണത്തിൽ മാത്രം സേവ് ചെയ്യുന്നു. ഈ ഡെമോയിൽ ലോഗിൻ ഇല്ല.",
+      clearConfirm: "സേവ് ചെയ്ത എല്ലാ ടെസ്റ്റ് ചരിത്രവും മായ്ക്കണോ?", resetConfirm: "ഇംപോർട്ട് ചെയ്ത എല്ലാ ചോദ്യങ്ങളും നീക്കണോ?",
+      csvHeaderBad: "CSV ഹെഡർ വരി 25 കോളം ഫോർമാറ്റുമായി ഒത്തുപോകുന്നില്ല.", csvEmpty: "ഫയലിൽ വരികൾ ഇല്ല.",
+      valid: "ശരി", error: "തെറ്റ്", showsOnly: "ആദ്യത്തെ 60 വരികൾ മാത്രം കാണിക്കുന്നു.", questionDeleted: "ചോദ്യം നീക്കി.",
+      noQuestions: "ശേഖരത്തിൽ ഇപ്പോൾ ചോദ്യങ്ങൾ ഇല്ല."
+    }
+  };
+
+  let BASE = [];
+  let timerId = null;
+  let state = {
+    lang: localStorage.getItem("psc_lang") || "ml",
+    adminPreview: null,
+    adminMsg: "",
+    adminSearch: ""
+  };
+
+  /* ---------- helpers ---------- */
+  function t(key) { return (T[state.lang] && T[state.lang][key]) || T.en[key] || key; }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function loadJSON(key, fallback) {
+    try { const v = JSON.parse(localStorage.getItem(key) || "null"); return v == null ? fallback : v; } catch (e) { return fallback; }
+  }
+  function custom() { const v = loadJSON("psc_custom_v1", []); return Array.isArray(v) ? v : []; }
+  function bank() { return BASE.concat(custom()); }
+  function findQ(id) { return bank().find(function (q) { return q.id === Number(id); }); }
+  function getActive() {
+    try { const v = JSON.parse(sessionStorage.getItem("psc_active_v1") || "null"); return v == null ? null : v; } catch (e) { return null; }
+  }
+  function setActive(a) {
+    if (a) sessionStorage.setItem("psc_active_v1", JSON.stringify(a));
+    else sessionStorage.removeItem("psc_active_v1");
+  }
+  function getAttempts() { const v = loadJSON("psc_attempts_v1", []); return Array.isArray(v) ? v : []; }
+  function saveAttempts(a) { localStorage.setItem("psc_attempts_v1", JSON.stringify(a)); }
+
+  function qText(q) { return state.lang === "en" ? (q.question_en || q.question_ml) : q.question_ml; }
+  function optText(o) { return state.lang === "en" ? (o.en || o.ml) : o.ml; }
+  function explText(q) { return state.lang === "en" ? (q.explanation_en || q.explanation_ml) : q.explanation_ml; }
+  function typeLabel(type) {
+    return { single_choice: t("typeSingle"), multiple_choice: t("typeMulti"), true_false: t("typeTF"), numeric: t("typeNumeric") }[type] || type;
+  }
+  function diffLabel(d) { return { easy: t("easy"), medium: t("medium"), hard: t("hard") }[d] || d; }
+  function answerHtml(q) {
+    if (q.type === "numeric") return esc(String(q.numeric_answer));
+    return q.correct.map(function (l) {
+      const o = (q.options || []).find(function (x) { return x.label === l; });
+      return l + (o ? ". " + esc(optText(o)) : "");
+    }).join("<br>");
+  }
+  function fmtTime(sec) {
+    sec = Math.max(0, Math.round(sec));
+    const m = Math.floor(sec / 60), s = sec % 60;
+    return (m < 10 ? "0" : "") + m + ":" + (s < 10 ? "0" : "") + s;
+  }
+  function fmtDur(sec) {
+    sec = Math.max(0, Math.round(sec));
+    const m = Math.floor(sec / 60), s = sec % 60;
+    if (state.lang === "en") return m + "m " + s + "s";
+    return m + " മിനിറ്റ് " + s + " സെക്കൻഡ്";
+  }
+  function shuffle(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const tmp = a[i]; a[i] = a[j]; a[j] = tmp;
+    }
+    return a;
+  }
+  function grade(q, ans) {
+    if (!ans) return "skipped";
+    if (q.type === "numeric") {
+      if (ans.text == null || String(ans.text).trim() === "") return "skipped";
+      const v = Number(ans.text);
+      if (isNaN(v)) return "wrong";
+      const tol = Number(q.numeric_tolerance || 0);
+      return Math.abs(v - Number(q.numeric_answer)) <= tol ? "correct" : "wrong";
+    }
+    const sel = ans.selected || [];
+    if (!sel.length) return "skipped";
+    const a = sel.slice().sort().join(";");
+    const b = (q.correct || []).slice().sort().join(";");
+    return a === b ? "correct" : "wrong";
+  }
+
+  /* ---------- static texts ---------- */
+  function updateStatic() {
+    document.documentElement.lang = state.lang === "ml" ? "ml" : "en";
+    document.querySelectorAll("[data-i18n]").forEach(function (el) { el.textContent = t(el.dataset.i18n); });
+    document.querySelectorAll("nav a[data-nav]").forEach(function (a) { a.textContent = t(a.dataset.nav); });
+    document.getElementById("langBtn").textContent = t("switchLang");
+  }
+
+  function setLang(lang) {
+    state.lang = lang;
+    localStorage.setItem("psc_lang", lang);
+    updateStatic();
+    route();
+  }
+
+  /* ---------- routing ---------- */
+  function route() {
+    if (timerId) { clearInterval(timerId); timerId = null; }
+    const hash = location.hash || "#/";
+    const parts = hash.replace(/^#\//, "").split("/");
+    const page = parts[0] || "home";
+    const navKey = page === "test" ? ((getActive() || {}).mode === "mock" ? "mock" : "practice") : page;
+    document.querySelectorAll("nav a[data-nav]").forEach(function (a) {
+      a.classList.toggle("active", a.dataset.nav === navKey);
+    });
+    if (page === "practice" || page === "mock") renderSetup(page);
+    else if (page === "test") renderTest();
+    else if (page === "result") renderResult(parts[1]);
+    else if (page === "history") renderHistory();
+    else if (page === "admin") renderAdmin();
+    else renderHome();
+    window.scrollTo(0, 0);
+  }
+
+  const app = document.getElementById("app");
+
+  /* ---------- home ---------- */
+  function renderHome() {
+    const b = bank();
+    const topics = new Set(b.map(function (q) { return q.topic; }));
+    let html = ''
+      + '<section class="hero">'
+      + '  <div class="hero-main">'
+      + '    <div class="hero-kicker">' + esc(t("heroKicker")) + '</div>'
+      + '    <h1>' + esc(t("heroTitle")) + '</h1>'
+      + '    <p>' + esc(t("heroText")) + '</p>'
+      + '    <div class="btn-row">'
+      + '      <a class="btn btn-primary" href="#/practice">' + esc(t("startPractice")) + '</a>'
+      + '      <a class="btn btn-ghost" href="#/mock">' + esc(t("takeMock")) + '</a>'
+      + '    </div>'
+      + '  </div>'
+      + '  <div class="hero-side"><div class="stat-grid">'
+      + '    <div class="stat"><strong>' + b.length + '</strong><span>' + esc(t("statQuestions")) + '</span></div>'
+      + '    <div class="stat"><strong>' + topics.size + '</strong><span>' + esc(t("statTopics")) + '</span></div>'
+      + '    <div class="stat"><strong>2</strong><span>' + esc(t("statLangs")) + '</span></div>'
+      + '    <div class="stat"><strong>LDC</strong><span>' + esc(t("statSource")) + '</span></div>'
+      + '  </div></div>'
+      + '</section>'
+      + '<h2 class="section-title">' + esc(t("availableTitle")) + '</h2>'
+      + '<div class="card set-card">'
+      + '  <div class="set-icon">∑</div>'
+      + '  <div class="set-info">'
+      + '    <h3>' + esc(t("topicAge")) + '</h3>'
+      + '    <p class="muted small">' + esc(t("availableText")) + ' · ' + b.length + ' ' + esc(t("questionsWord")) + '</p>'
+      + '    <div class="chips"><span class="chip">LDC</span><span class="chip gray">Maths</span><span class="chip gray">Problems on Age</span></div>'
+      + '  </div>'
+      + '  <div class="btn-row">'
+      + '    <a class="btn btn-primary btn-sm" href="#/practice">' + esc(t("startPractice")) + '</a>'
+      + '    <a class="btn btn-sm" href="#/mock">' + esc(t("takeMock")) + '</a>'
+      + '  </div>'
+      + '</div>'
+      + '<div class="note">' + esc(t("paperNote")) + '</div>';
+    app.innerHTML = html;
+  }
+
+  /* ---------- setup ---------- */
+  function renderSetup(mode) {
+    const b = bank();
+    const total = b.length;
+    const isMock = mode === "mock";
+    const counts = [5, 10, 15, 20].filter(function (n) { return n < total; }).concat([total]).filter(function (n, i, arr) { return arr.indexOf(n) === i; });
+    let countOpts = counts.map(function (n) {
+      const label = n === total ? t("all") + " (" + total + ")" : String(n);
+      return '<option value="' + n + '"' + (n === Math.min(10, total) ? " selected" : "") + '>' + label + '</option>';
+    }).join("");
+    let html = ''
+      + '<div class="page-head">'
+      + '  <h1>' + esc(isMock ? t("mockSetupTitle") : t("practiceSetupTitle")) + '</h1>'
+      + '  <p class="muted" style="margin:0">' + esc(isMock ? t("mockSetupText") : t("practiceSetupText")) + '</p>'
+      + '</div>'
+      + '<div class="card">'
+      + '  <div class="setup-grid">'
+      + '    <div class="field"><label>' + esc(t("topic")) + '</label><select class="select" id="topicSel"><option value="problems-on-age">' + esc(t("topicAge")) + '</option></select></div>'
+      + '    <div class="field"><label>' + esc(t("count")) + '</label><select class="select" id="countSel">' + countOpts + '</select></div>';
+    if (isMock) {
+      html += ''
+        + '    <div class="field"><label>' + esc(t("minutes")) + '</label><select class="select" id="minSel">'
+        + '      <option value="10">10</option><option value="15" selected>15</option><option value="20">20</option><option value="30">30</option>'
+        + '    </select></div>';
+    } else {
+      html += ''
+        + '    <div class="field"><label>' + esc(t("mode")) + '</label><div class="fixed-val">' + esc(t("practiceMode")) + '</div></div>';
+    }
+    html += '  </div>';
+    if (isMock) html += '<p class="muted small">' + esc(t("negativeNote")) + '</p>';
+    html += ''
+      + '  <div class="btn-row" style="margin-top:18px">'
+      + '    <button type="button" class="btn btn-primary" data-action="start-test" data-mode="' + mode + '">' + esc(t("startTest")) + '</button>'
+      + '    <a class="btn btn-ghost" href="#/">' + esc(t("back")) + '</a>'
+      + '  </div>'
+      + '</div>';
+    app.innerHTML = html;
+  }
+
+  function startTest(mode) {
+    const b = bank();
+    if (!b.length) return;
+    const countEl = document.getElementById("countSel");
+    const n = Math.min(Number(countEl ? countEl.value : 10), b.length);
+    const ids = shuffle(b.map(function (q) { return q.id; })).slice(0, n);
+    let mins = 0;
+    if (mode === "mock") {
+      const minEl = document.getElementById("minSel");
+      mins = minEl ? Number(minEl.value) : 15;
+    }
+    const active = {
+      mode: mode,
+      startedAt: Date.now(),
+      durationSec: mins * 60,
+      marks: 1,
+      negative: mode === "mock" ? 0.25 : 0,
+      qids: ids,
+      index: 0,
+      answers: {}
+    };
+    setActive(active);
+    location.hash = "#/test";
+  }
+
+  /* ---------- test player ---------- */
+  function renderTest() {
+    const a = getActive();
+    if (!a) { location.hash = "#/"; return; }
+    const b = bank();
+    const q = b.find(function (x) { return x.id === a.qids[a.index]; });
+    if (!q) { location.hash = "#/"; return; }
+    const qid = q.id;
+    const ans = a.answers[qid] || { selected: [], text: "", checked: false };
+    const total = a.qids.length;
+    const isPractice = a.mode === "practice";
+    const checked = isPractice && ans.checked;
+
+    // palette
+    let pal = "";
+    a.qids.forEach(function (id, i) {
+      const an = a.answers[id];
+      const done = an && ((an.selected && an.selected.length) || (an.text != null && String(an.text).trim() !== ""));
+      let cls = "pal-btn";
+      if (i === a.index) cls += " current";
+      else if (done) cls += " done";
+      pal += '<button type="button" class="' + cls + '" data-action="goto" data-index="' + i + '">' + (i + 1) + '</button>';
+    });
+
+    // options
+    let optsHtml = "";
+    if (q.type === "numeric") {
+      optsHtml += '<div class="numeric-row">'
+        + '<input id="numericInput" class="input" type="number" step="any" inputmode="decimal" placeholder="' + esc(t("typeAnswer")) + '" value="' + esc(ans.text || "") + '"' + (checked ? " disabled" : "") + '>'
+        + (isPractice && !checked ? '<button type="button" class="btn btn-primary" data-action="check-numeric">' + esc(t("checkAnswer")) + '</button>' : "")
+        + '</div>';
+    } else {
+      (q.options || []).forEach(function (o) {
+        let cls = "option";
+        const sel = (ans.selected || []).indexOf(o.label) !== -1;
+        if (checked) {
+          if (o.correct) cls += " correct";
+          else if (sel) cls += " wrong";
+        } else if (sel) cls += " selected";
+        optsHtml += '<button type="button" class="' + cls + '" data-action="pick" data-label="' + o.label + '"' + (checked ? " disabled" : "") + '>'
+          + '<span class="opt-key">' + o.label + '</span><span class="opt-text">' + esc(optText(o)) + '</span>'
+          + (checked && o.correct ? '<span class="tag ok">✓</span>' : '')
+          + '</button>';
+      });
+    }
+
+    // feedback (practice mode)
+    let feedback = "";
+    if (checked) {
+      const res = grade(q, ans);
+      const ok = res === "correct";
+      feedback = '<div class="feedback ' + (ok ? "ok" : "bad") + '">'
+        + '<strong>' + (ok ? "✓ " + esc(t("right")) : "✗ " + esc(t("wrong"))) + '</strong>'
+        + '<p>' + esc(t("correctAnswerIs")) + ': ' + answerHtml(q) + '</p>'
+        + (explText(q) ? '<div class="explain"><h4>' + esc(t("explanation")) + '</h4><p>' + esc(explText(q)) + '</p></div>' : '')
+        + '</div>';
+    }
+
+    const isLast = a.index === total - 1;
+    const modeLabel = a.mode === "mock" ? t("mockMode") : t("practiceMode");
+
+    let html = ''
+      + '<div class="test-top">'
+      + '  <div class="btn-row">'
+      + '    <span class="chip">' + esc(modeLabel) + '</span>'
+      + '    <span class="muted small">' + esc(t("question")) + ' ' + (a.index + 1) + ' ' + esc(t("of")) + ' ' + total + '</span>'
+      + '  </div>'
+      + '  <div class="btn-row">'
+      + (a.mode === "mock" ? '<span class="timer" id="timer"></span>' : '')
+      + '    <button type="button" class="btn btn-sm" data-action="submit">' + esc(t("submit")) + '</button>'
+      + '  </div>'
+      + '</div>'
+      + '<div class="test-layout">'
+      + '  <div class="card">'
+      + '    <div class="q-meta">'
+      + '      <span class="chip gray">' + esc(t("question")) + ' ' + (a.index + 1) + '</span>'
+      + '      <span class="chip gray">' + esc(typeLabel(q.type)) + '</span>'
+      + '      <span class="chip amber">' + esc(diffLabel(q.difficulty)) + '</span>'
+      + (q.type === "multiple_choice" ? '<span class="chip gray">' + esc(state.lang === "en" ? "Choose all correct options" : "ശരിയായ എല്ലാ ഉത്തരങ്ങളും തിരഞ്ഞെടുക്കൂ") + '</span>' : '')
+      + '    </div>'
+      + '    <p class="q-text">' + esc(qText(q)) + '</p>'
+      + '    <div class="options">' + optsHtml + '</div>'
+      + feedback
+      + '    <div class="footer-nav">'
+      + '      <button type="button" class="btn btn-ghost" data-action="prev"' + (a.index === 0 ? " disabled" : "") + '>← ' + esc(t("previous")) + '</button>'
+      + '      <div class="right">'
+      + (isLast
+          ? '<button type="button" class="btn btn-primary" data-action="submit">' + esc(t("submit")) + '</button>'
+          : '<button type="button" class="btn btn-primary" data-action="next">' + esc(t("next")) + ' →</button>')
+      + '      </div>'
+      + '    </div>'
+      + '  </div>'
+      + '  <aside class="card palette-card">'
+      + '    <h3>' + esc(t("paletteTitle")) + '</h3>'
+      + '    <div class="palette">' + pal + '</div>'
+      + '    <div class="legend">'
+      + '      <span><i class="dot done"></i>' + esc(t("legendDone")) + '</span>'
+      + '      <span><i class="dot current"></i>' + esc(t("legendCurrent")) + '</span>'
+      + '      <span><i class="dot"></i>' + esc(t("legendTodo")) + '</span>'
+      + '    </div>'
+      + '  </aside>'
+      + '</div>';
+    app.innerHTML = html;
+
+    const numEl = document.getElementById("numericInput");
+    if (numEl) {
+      numEl.addEventListener("input", function () {
+        const act = getActive();
+        if (!act) return;
+        const id = act.qids[act.index];
+        if (!act.answers[id]) act.answers[id] = { selected: [], text: "", checked: false };
+        act.answers[id].text = numEl.value;
+        setActive(act);
+      });
+    }
+
+    if (a.mode === "mock") startTimer(a);
+  }
+
+  function startTimer(a) {
+    if (timerId) { clearInterval(timerId); timerId = null; }
+    const tick = function () {
+      const el = document.getElementById("timer");
+      if (!el) { clearInterval(timerId); timerId = null; return; }
+      const left = Math.max(0, Math.round((a.startedAt + a.durationSec * 1000 - Date.now()) / 1000));
+      el.textContent = t("timer") + ": " + fmtTime(left);
+      el.classList.toggle("low", left <= 60);
+      if (left <= 0) {
+        clearInterval(timerId); timerId = null;
+        finishTest();
+      }
+    };
+    tick();
+    timerId = setInterval(tick, 500);
+  }
+
+  function pickOption(label) {
+    const a = getActive();
+    if (!a) return;
+    const q = findQ(a.qids[a.index]);
+    if (!q) return;
+    const isPractice = a.mode === "practice";
+    const cur = a.answers[q.id] || { selected: [], text: "", checked: false };
+    if (isPractice && cur.checked) return;
+    if (q.type === "multiple_choice") {
+      const i = cur.selected.indexOf(label);
+      if (i === -1) cur.selected.push(label); else cur.selected.splice(i, 1);
+    } else {
+      cur.selected = [label];
+    }
+    cur.checked = isPractice;
+    a.answers[q.id] = cur;
+    setActive(a);
+    renderTest();
+  }
+
+  function checkNumeric() {
+    const a = getActive();
+    if (!a) return;
+    const q = findQ(a.qids[a.index]);
+    const el = document.getElementById("numericInput");
+    if (!q || !el) return;
+    const cur = a.answers[q.id] || { selected: [], text: "", checked: false };
+    cur.text = el.value;
+    cur.checked = a.mode === "practice";
+    a.answers[q.id] = cur;
+    setActive(a);
+    renderTest();
+  }
+
+  function goTo(index) {
+    const a = getActive();
+    if (!a) return;
+    a.index = Math.max(0, Math.min(a.qids.length - 1, index));
+    setActive(a);
+    renderTest();
+    window.scrollTo(0, 0);
+  }
+
+  function finishTest() {
+    const a = getActive();
+    if (!a) { location.hash = "#/"; return; }
+    const b = bank();
+    let score = 0, c = 0, w = 0, s = 0;
+    const answers = {};
+    a.qids.forEach(function (qid) {
+      const q = b.find(function (x) { return x.id === qid; });
+      if (!q) return;
+      const ans = a.answers[qid] || { selected: [], text: "" };
+      const res = grade(q, ans);
+      let m = 0;
+      if (res === "correct") { c++; m = a.marks; }
+      else if (res === "wrong") { w++; m = -a.negative; }
+      else s++;
+      score += m;
+      answers[qid] = { selected: ans.selected || [], text: ans.text || "", result: res, marks: m };
+    });
+    const total = a.qids.length;
+    const pct = total ? Math.max(0, (score / (total * a.marks)) * 100) : 0;
+    const attempt = {
+      id: "a" + Date.now(),
+      mode: a.mode,
+      startedAt: a.startedAt,
+      submittedAt: Date.now(),
+      seconds: Math.round((Date.now() - a.startedAt) / 1000),
+      total: total, marks: a.marks, negative: a.negative,
+      qids: a.qids, answers: answers,
+      score: Math.round(score * 100) / 100,
+      pct: Math.round(pct * 10) / 10,
+      correctCount: c, wrongCount: w, skippedCount: s
+    };
+    const list = getAttempts();
+    list.unshift(attempt);
+    saveAttempts(list.slice(0, 50));
+    setActive(null);
+    if (timerId) { clearInterval(timerId); timerId = null; }
+    location.hash = "#/result/" + attempt.id;
+  }
+
+  /* ---------- result ---------- */
+  function renderResult(id) {
+    const a = getAttempts().find(function (x) { return x.id === id; });
+    if (!a) {
+      app.innerHTML = '<div class="card empty"><p>' + esc(t("notFound")) + '</p><a class="btn btn-primary" href="#/">' + esc(t("goHome")) + '</a></div>';
+      return;
+    }
+    const b = bank();
+    const pct = Math.max(0, Math.min(100, a.pct || 0));
+    const ring = '<div class="score-ring" style="--p:' + pct + '"><div class="score-ring-in"><strong>' + (Math.round(pct * 10) / 10) + '%</strong><span>' + esc(t("percentage")) + '</span></div></div>';
+
+    let review = "";
+    a.qids.forEach(function (qid, i) {
+      const q = b.find(function (x) { return x.id === qid; });
+      if (!q) return;
+      const ans = a.answers[qid] || { selected: [], text: "", result: "skipped" };
+      let opts = "";
+      if (q.type === "numeric") {
+        opts = '<p class="small" style="margin:6px 0">' + esc(t("yourAnswer")) + ': <strong>' + (ans.text ? esc(ans.text) : esc(t("skipped"))) + '</strong> · ' + esc(t("correctAnswerIs")) + ': <strong>' + esc(String(q.numeric_answer)) + '</strong></p>';
+      } else {
+        (q.options || []).forEach(function (o) {
+          const sel = (ans.selected || []).indexOf(o.label) !== -1;
+          let cls = "option";
+          if (o.correct) cls += " correct";
+          if (sel && !o.correct) cls += " wrong";
+          opts += '<div class="' + cls + '"><span class="opt-key">' + o.label + '</span><span class="opt-text">' + esc(optText(o)) + '</span>'
+            + (sel ? '<span class="tag">' + esc(t("yourAnswer")) + '</span>' : '')
+            + (o.correct ? '<span class="tag ok">✓</span>' : '')
+            + '</div>';
+        });
+      }
+      const resChip = ans.result === "correct" ? '<span class="chip">✓ ' + esc(t("right")) + '</span>'
+        : ans.result === "wrong" ? '<span class="chip red">✗ ' + esc(t("wrong")) + '</span>'
+        : '<span class="chip gray">' + esc(t("notAnswered")) + '</span>';
+      const optionsBlock = q.type === "numeric" ? opts : '<div class="options">' + opts + '</div>';
+      review += '<div class="card review-item">'
+        + '<div class="review-head"><span class="chip gray">' + esc(t("question")) + ' ' + (i + 1) + '</span>' + resChip + '<span class="chip amber">' + esc(diffLabel(q.difficulty)) + '</span></div>'
+        + '<p class="q-text">' + esc(qText(q)) + '</p>'
+        + optionsBlock
+        + (explText(q) ? '<div class="explain" style="background:#fafcfa;border:1px solid var(--line)"><h4>' + esc(t("explanation")) + '</h4><p>' + esc(explText(q)) + '</p></div>' : '')
+        + '</div>';
+    });
+
+    let html = ''
+      + '<div class="page-head"><h1>' + esc(a.mode === "practice" ? t("practiceResult") : t("resultTitle")) + '</h1>'
+      + '<p class="muted" style="margin:0">' + new Date(a.submittedAt).toLocaleString(state.lang === "ml" ? "ml-IN" : "en-IN") + ' · ' + esc(a.mode === "mock" ? t("mockMode") : t("practiceMode")) + '</p></div>'
+      + '<div class="card">'
+      + '  <div class="result-hero">'
+      +      ring
+      + '    <div>'
+      + '      <div class="score-grid">'
+      + '        <div class="score-cell"><strong>' + a.score + '</strong><span>' + esc(t("score")) + '</span></div>'
+      + '        <div class="score-cell"><strong>' + a.total + '</strong><span>' + esc(t("questionsWord")) + '</span></div>'
+      + '        <div class="score-cell ok"><strong>' + a.correctCount + '</strong><span>' + esc(t("right")) + '</span></div>'
+      + '        <div class="score-cell bad"><strong>' + a.wrongCount + '</strong><span>' + esc(t("wrong")) + '</span></div>'
+      + '        <div class="score-cell"><strong>' + a.skippedCount + '</strong><span>' + esc(t("notAnswered")) + '</span></div>'
+      + '        <div class="score-cell"><strong>' + esc(fmtTime(a.seconds)) + '</strong><span>' + esc(t("timeTaken")) + '</span></div>'
+      + '      </div>'
+      + '      <div class="btn-row" style="margin-top:16px">'
+      + '        <a class="btn btn-primary" href="#/' + (a.mode === "mock" ? "mock" : "practice") + '">' + esc(t("tryAgain")) + '</a>'
+      + '        <a class="btn" href="#/history">' + esc(t("viewHistory")) + '</a>'
+      + '        <a class="btn btn-ghost" href="#/">' + esc(t("goHome")) + '</a>'
+      + '      </div>'
+      + '    </div>'
+      + '  </div>'
+      + '</div>'
+      + '<h2 class="section-title">' + esc(t("review")) + '</h2>'
+      + review
+      + '<p class="muted small" style="margin-top:14px">' + esc(t("attemptSaved")) + '</p>';
+    app.innerHTML = html;
+  }
+
+  /* ---------- history ---------- */
+  function renderHistory() {
+    const list = getAttempts();
+    let html = '<div class="page-head"><h1>' + esc(t("historyTitle")) + '</h1></div>';
+    if (!list.length) {
+      html += '<div class="card empty"><p>' + esc(t("historyEmpty")) + '</p><a class="btn btn-primary" href="#/practice">' + esc(t("startPractice")) + '</a></div>';
+      app.innerHTML = html;
+      return;
+    }
+    html += '<div class="card"><div class="table-wrap"><table class="table"><thead><tr>'
+      + '<th>' + esc(t("date")) + '</th><th>' + esc(t("mode")) + '</th><th>' + esc(t("marks")) + '</th><th>' + esc(t("percentage")) + '</th><th></th>'
+      + '</tr></thead><tbody>';
+    list.forEach(function (a) {
+      html += '<tr>'
+        + '<td class="num">' + esc(new Date(a.submittedAt).toLocaleDateString(state.lang === "ml" ? "ml-IN" : "en-IN") + " " + new Date(a.submittedAt).toLocaleTimeString(state.lang === "ml" ? "ml-IN" : "en-IN", { hour: "2-digit", minute: "2-digit" })) + '</td>'
+        + '<td>' + esc(a.mode === "mock" ? t("mockMode") : t("practiceMode")) + '</td>'
+        + '<td class="num">' + a.score + ' / ' + a.total + '</td>'
+        + '<td class="num">' + a.pct + '%</td>'
+        + '<td class="num"><a class="btn btn-sm" href="#/result/' + esc(a.id) + '">' + esc(t("view")) + '</a></td>'
+        + '</tr>';
+    });
+    html += '</tbody></table></div></div>'
+      + '<div class="btn-row" style="margin-top:16px"><button type="button" class="btn btn-danger btn-sm" data-action="clear-history">' + esc(t("clearHistory")) + '</button></div>';
+    app.innerHTML = html;
+  }
+
+  /* ---------- CSV handling ---------- */
+  function parseCSV(text) {
+    text = text.replace(/^\uFEFF/, "");
+    const rows = [];
+    let row = [], field = "", inQ = false;
+    for (let i = 0; i < text.length; i++) {
+      const c = text[i];
+      if (inQ) {
+        if (c === '"') {
+          if (text[i + 1] === '"') { field += '"'; i++; } else inQ = false;
+        } else field += c;
+      } else if (c === '"') inQ = true;
+      else if (c === ",") { row.push(field); field = ""; }
+      else if (c === "\r") { /* skip */ }
+      else if (c === "\n") { row.push(field); rows.push(row); row = []; field = ""; }
+      else field += c;
+    }
+    if (field.length || row.length) { row.push(field); rows.push(row); }
+    return rows.filter(function (r) { return r.some(function (v) { return String(v).trim() !== ""; }); });
+  }
+
+  function csvCell(v) {
+    v = v == null ? "" : String(v);
+    return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+  }
+
+  function checkCSV(text, nextId) {
+    const rows = parseCSV(text);
+    if (!rows.length) return { empty: true, headerBad: false, rows: [], valid: 0, invalid: 0 };
+    const header = rows[0].map(function (h) { return h.trim(); });
+    const headerOk = header.length === HEADER_COLS.length && HEADER_COLS.every(function (h, i) { return h === header[i]; });
+    if (!headerOk) return { empty: false, headerBad: true, rows: [], valid: 0, invalid: 0 };
+
+    const existing = bank();
+    const keys = new Set(existing.map(function (q) { return (q.subject || "") + "|" + (q.question_ml || "").trim(); }));
+    const out = [];
+    let id = nextId;
+    let valid = 0, invalid = 0;
+
+    for (let i = 1; i < rows.length; i++) {
+      const r = rows[i];
+      const errors = [];
+      const get = function (name) {
+        const idx = HEADER_COLS.indexOf(name);
+        return idx === -1 ? "" : String(r[idx] == null ? "" : r[idx]).trim();
+      };
+      const type = get("question_type");
+      if (!TYPE_SET.includes(type)) errors.push("question_type is not valid");
+      const subject = get("subject_slug");
+      if (!subject) errors.push("subject_slug is missing");
+      const qml = get("question_ml");
+      if (!qml) errors.push("question_ml is missing");
+      const diffRaw = get("difficulty").toLowerCase();
+      const difficulty = diffRaw || "medium";
+      if (["easy", "medium", "hard"].indexOf(difficulty) === -1) errors.push("difficulty is not valid");
+      const qnoRaw = get("source_question_no");
+      let qno = null;
+      if (qnoRaw) {
+        if (!/^\d+$/.test(qnoRaw) || Number(qnoRaw) < 1) errors.push("source_question_no is not valid");
+        else qno = Number(qnoRaw);
+      }
+      const yearRaw = get("source_year");
+      if (yearRaw && !/^\d{4}$/.test(yearRaw)) errors.push("source_year is not valid");
+
+      let options = [], correct = [], numericAnswer = null, tolerance = 0;
+
+      if (CHOICE_TYPES.indexOf(type) !== -1) {
+        let used = [];
+        if (type === "true_false") {
+          options = [
+            { label: "A", ml: "ശരി", en: "True", correct: false },
+            { label: "B", ml: "തെറ്റ്", en: "False", correct: false }
+          ];
+          used = ["A", "B"];
+        } else {
+          ["a", "b", "c", "d", "e"].forEach(function (lab) {
+            const ml = get("option_" + lab + "_ml");
+            if (ml) used.push(lab.toUpperCase());
+            const en = get("option_" + lab + "_en");
+            if (ml || en) options.push({ label: lab.toUpperCase(), ml: ml || en, en: en || "", correct: false });
+          });
+          ["A", "B", "C", "D"].forEach(function (lab) {
+            if (used.indexOf(lab) === -1) errors.push("option " + lab + " is required");
+          });
+        }
+        const ca = get("correct_answers").toUpperCase().split(";").map(function (x) { return x.trim(); }).filter(function (x) { return x !== ""; });
+        if (!ca.length) errors.push("correct_answers is missing");
+        if (type === "multiple_choice") {
+          if (ca.length && ca.length < 2) errors.push("multiple_choice needs 2 or more correct answers");
+        } else {
+          if (ca.length && ca.length !== 1) errors.push("only one correct answer is allowed");
+        }
+        ca.forEach(function (lab) {
+          if (used.indexOf(lab) === -1) errors.push("correct answer " + lab + " matches no option");
+        });
+        if (!errors.length) {
+          correct = ca.slice();
+          options.forEach(function (o) { o.correct = correct.indexOf(o.label) !== -1; });
+        }
+      } else if (type === "numeric") {
+        const na = get("numeric_answer");
+        if (!na) errors.push("numeric_answer is missing");
+        else if (isNaN(Number(na))) errors.push("numeric_answer is not a number");
+        else numericAnswer = Number(na);
+        const tol = get("numeric_tolerance") || "0";
+        if (isNaN(Number(tol))) errors.push("numeric_tolerance is not a number");
+        else tolerance = Number(tol);
+      }
+
+      const dupKey = subject + "|" + qml;
+      if (qml && keys.has(dupKey)) errors.push(t("duplicates"));
+
+      const row = { line: i + 1, errors: errors, valid: errors.length === 0, question: null };
+      if (!errors.length) {
+        keys.add(dupKey);
+        row.question = {
+          id: id++,
+          type: type,
+          subject: subject,
+          topic: get("topic_slug"),
+          exam: get("exam_categories"),
+          difficulty: difficulty,
+          question_ml: qml,
+          question_en: get("question_en"),
+          explanation_ml: get("explanation_ml"),
+          explanation_en: get("explanation_en"),
+          options: options,
+          correct: correct,
+          numeric_answer: numericAnswer,
+          numeric_tolerance: String(tolerance),
+          source: get("source"),
+          source_year: yearRaw,
+          source_question_no: qno
+        };
+        valid++;
+      } else {
+        invalid++;
+        row.preview = qml || get("question_en") || "";
+      }
+      out.push(row);
+    }
+    return { empty: false, headerBad: false, rows: out, valid: valid, invalid: invalid, nextId: id };
+  }
+
+  function handleFile(input) {
+    const file = input.files && input.files[0];
+    if (!file) return;
+    state.adminMsg = "";
+    const reader = new FileReader();
+    reader.onload = function () {
+      const b = bank();
+      const nextId = b.reduce(function (m, q) { return Math.max(m, q.id); }, 0) + 1;
+      state.adminPreview = checkCSV(String(reader.result || ""), nextId);
+      renderAdmin();
+    };
+    reader.readAsText(file, "utf-8");
+  }
+
+  function doImport() {
+    const p = state.adminPreview;
+    if (!p || !p.rows) return;
+    const add = p.rows.filter(function (r) { return r.valid && r.question; }).map(function (r) { return r.question; });
+    if (!add.length) { state.adminMsg = "bad|" + t("importNothing"); renderAdmin(); return; }
+    const c = custom().concat(add);
+    localStorage.setItem("psc_custom_v1", JSON.stringify(c));
+    state.adminPreview = null;
+    state.adminMsg = "ok|" + t("imported") + ": " + add.length;
+    renderAdmin();
+  }
+
+  function downloadSample() {
+    const q = BASE[0];
+    let row = "";
+    if (q) {
+      const val = {};
+      val.question_type = q.type; val.subject_slug = q.subject; val.topic_slug = q.topic; val.exam_categories = q.exam;
+      val.difficulty = q.difficulty; val.question_ml = q.question_ml; val.question_en = q.question_en;
+      val.explanation_ml = q.explanation_ml; val.explanation_en = q.explanation_en;
+      (q.options || []).forEach(function (o) {
+        const l = o.label.toLowerCase();
+        val["option_" + l + "_ml"] = o.ml; val["option_" + l + "_en"] = o.en || "";
+      });
+      val.correct_answers = (q.correct || []).join(";");
+      val.numeric_answer = q.numeric_answer == null ? "" : q.numeric_answer;
+      val.numeric_tolerance = q.numeric_tolerance || "0";
+      val.source = q.source || ""; val.source_year = q.source_year || ""; val.source_question_no = q.source_question_no || "";
+      row = HEADER_COLS.map(function (h) { return csvCell(val[h]); }).join(",");
+    }
+    const content = "\uFEFF" + HEADER_COLS.join(",") + "\r\n" + row + "\r\n";
+    const blob = new Blob([content], { type: "text/csv;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "question-bank-sample.csv";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+  }
+
+  /* ---------- admin ---------- */
+  function renderAdmin() {
+    const b = bank();
+    const customIds = new Set(custom().map(function (q) { return q.id; }));
+
+    let html = ''
+      + '<div class="page-head"><h1>' + esc(t("adminTitle")) + '</h1>'
+      + '<p class="muted" style="margin:0">' + esc(t("adminText")) + '</p></div>'
+      + '<div class="card">'
+      + '  <h3 style="font-size:16px;margin-bottom:4px">' + esc(t("importTitle")) + '</h3>'
+      + '  <p class="muted small">' + esc(t("importText")) + '</p>'
+      + '  <div class="upload-box" style="margin-top:12px">'
+      + '    <input type="file" id="csvFile" accept=".csv,text/csv">'
+      + '  </div>'
+      + '  <div class="btn-row" style="margin-top:12px">'
+      + '    <button type="button" class="btn btn-sm" data-action="sample-csv">' + esc(t("sampleDownload")) + '</button>'
+      + '  </div>';
+    if (state.adminMsg) {
+      const parts = state.adminMsg.split("|");
+      html += '<div class="alert ' + (parts[0] === "ok" ? "ok" : "bad") + '">' + esc(parts[1] || "") + '</div>';
+    }
+    const p = state.adminPreview;
+    if (p) {
+      html += '<div class="preview">';
+      if (p.headerBad) html += '<div class="alert bad">' + esc(t("csvHeaderBad")) + '</div>';
+      else if (p.empty) html += '<div class="alert bad">' + esc(t("csvEmpty")) + '</div>';
+      else {
+        html += '<div class="preview-stats">'
+          + '<span class="chip">' + esc(t("validRows")) + ': ' + p.valid + '</span>'
+          + '<span class="chip ' + (p.invalid ? "red" : "") + '">' + esc(t("invalidRows")) + ': ' + p.invalid + '</span>'
+          + (p.invalid === 0 ? '<span class="chip">' + esc(t("allRowsOk")) + '</span>' : '')
+          + '</div>';
+        const show = p.rows.slice(0, 60);
+        html += '<div class="table-wrap"><table class="table"><thead><tr><th>' + esc(t("line")) + '</th><th>' + esc(t("status")) + '</th><th>' + esc(t("problem")) + '</th></tr></thead><tbody>';
+        show.forEach(function (r) {
+          const text = esc(r.question ? qText(r.question) : (r.preview || ""));
+          html += '<tr><td class="num">' + r.line + '</td><td>' + (r.valid ? '<span class="chip">' + esc(t("valid")) + '</span>' : '<span class="chip red">' + esc(t("error")) + '</span>') + '</td><td class="qcell">'
+            + (r.valid ? '<span class="muted small">' + text + '</span>' : '<strong class="small" style="color:var(--red);font-weight:600">' + esc(r.errors.join("; ")) + '</strong><div class="muted small">' + text + '</div>')
+            + '</td></tr>';
+        });
+        html += '</tbody></table></div>';
+        if (p.rows.length > show.length) html += '<p class="muted small">' + esc(t("showsOnly")) + '</p>';
+        html += '<div class="btn-row" style="margin-top:12px"><button type="button" class="btn btn-primary" data-action="do-import"' + (p.valid ? "" : " disabled") + '>' + esc(t("importValid")) + (p.valid ? " (" + p.valid + ")" : "") + '</button></div>';
+      }
+      html += '</div>';
+    }
+    html += '</div>';
+
+    // question list
+    html += '<div class="card">'
+      + '<h3 style="font-size:16px">' + esc(t("bankTitle")) + ' (' + b.length + ')</h3>'
+      + '<div class="search-row">'
+      + '  <input type="search" class="input" id="qSearch" placeholder="' + esc(t("searchPlaceholder")) + '" value="' + esc(state.adminSearch) + '" aria-label="' + esc(t("searchPlaceholder")) + '">'
+      + (custom().length ? '<button type="button" class="btn btn-danger btn-sm" data-action="reset-custom">' + esc(t("resetCustom")) + '</button>' : '')
+      + '</div>';
+
+    if (!b.length) {
+      html += '<div class="empty">' + esc(t("noQuestions")) + '</div>';
+    } else {
+      html += '<div class="table-wrap"><table class="table" id="qTable"><thead><tr>'
+        + '<th>' + esc(t("idLabel")) + '</th><th>' + esc(t("typeLabel")) + '</th><th>' + esc(t("difficultyLabel")) + '</th><th>' + esc(t("question")) + '</th><th>' + esc(t("answerLabel")) + '</th><th></th>'
+        + '</tr></thead><tbody>';
+      b.forEach(function (q) {
+        const search = (qText(q) + " " + (q.question_ml || "") + " " + (q.question_en || "") + " " + (q.subject || "") + " " + (q.topic || "")).toLowerCase();
+        const ansTxt = q.type === "numeric" ? String(q.numeric_answer) : (q.correct || []).join(";");
+        html += '<tr class="qrow" data-search="' + esc(search) + '">'
+          + '<td class="num">' + q.id + '</td>'
+          + '<td><span class="chip gray">' + esc(typeLabel(q.type)) + '</span></td>'
+          + '<td><span class="chip ' + (q.difficulty === "hard" ? "amber" : q.difficulty === "medium" ? "" : "gray") + '">' + esc(diffLabel(q.difficulty)) + '</span></td>'
+          + '<td class="qcell">' + esc(qText(q)) + '</td>'
+          + '<td class="num"><strong>' + esc(ansTxt) + '</strong></td>'
+          + '<td class="num">' + (customIds.has(q.id) ? '<button type="button" class="btn btn-sm btn-danger" data-action="del-q" data-id="' + q.id + '">✕</button>' : '') + '</td>'
+          + '</tr>';
+      });
+      html += '</tbody></table></div><p class="muted small" id="qEmpty" style="display:none;margin:14px 0 0">' + esc(t("bankEmpty")) + '</p>';
+    }
+    html += '</div>';
+    app.innerHTML = html;
+
+    const searchEl = document.getElementById("qSearch");
+    if (searchEl) {
+      searchEl.addEventListener("input", function () {
+        state.adminSearch = searchEl.value;
+        const term = state.adminSearch.trim().toLowerCase();
+        let shown = 0;
+        document.querySelectorAll("#qTable tbody tr.qrow").forEach(function (tr) {
+          const ok = !term || (tr.dataset.search || "").indexOf(term) !== -1;
+          tr.style.display = ok ? "" : "none";
+          if (ok) shown++;
+        });
+        const empty = document.getElementById("qEmpty");
+        if (empty) empty.style.display = shown ? "none" : "";
+      });
+    }
+  }
+
+  /* ---------- events ---------- */
+  app.addEventListener("click", function (e) {
+    const el = e.target.closest("[data-action]");
+    if (!el || el.disabled) return;
+    const action = el.dataset.action;
+    if (action === "start-test") { startTest(el.dataset.mode); return; }
+    if (action === "pick") { pickOption(el.dataset.label); return; }
+    if (action === "check-numeric") { checkNumeric(); return; }
+    if (action === "prev") { const a = getActive(); if (a) goTo(a.index - 1); return; }
+    if (action === "next") { const a = getActive(); if (a) goTo(a.index + 1); return; }
+    if (action === "goto") { goTo(Number(el.dataset.index)); return; }
+    if (action === "submit") { if (window.confirm(t("confirmSubmit"))) finishTest(); return; }
+    if (action === "clear-history") {
+      if (window.confirm(t("clearConfirm"))) { saveAttempts([]); renderHistory(); }
+      return;
+    }
+    if (action === "sample-csv") { downloadSample(); return; }
+    if (action === "do-import") { doImport(); return; }
+    if (action === "reset-custom") {
+      if (window.confirm(t("resetConfirm"))) {
+        localStorage.removeItem("psc_custom_v1");
+        state.adminMsg = "";
+        renderAdmin();
+      }
+      return;
+    }
+    if (action === "del-q") {
+      const id = Number(el.dataset.id);
+      const list = custom().filter(function (q) { return q.id !== id; });
+      localStorage.setItem("psc_custom_v1", JSON.stringify(list));
+      state.adminMsg = "ok|" + t("questionDeleted");
+      renderAdmin();
+      return;
+    }
+  });
+
+  app.addEventListener("change", function (e) {
+    if (e.target && e.target.id === "csvFile") handleFile(e.target);
+  });
+
+  document.getElementById("langBtn").addEventListener("click", function () {
+    setLang(state.lang === "ml" ? "en" : "ml");
+  });
+
+  window.addEventListener("hashchange", route);
+
+  /* ---------- boot ---------- */
+  updateStatic();
+  fetch("data/questions.json")
+    .then(function (r) { return r.json(); })
+    .then(function (data) { BASE = Array.isArray(data) ? data : []; route(); })
+    .catch(function () { BASE = []; route(); });
+})();
