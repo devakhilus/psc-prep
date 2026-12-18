@@ -37,7 +37,7 @@
       clearHistory: "Clear history", date: "Date", mode: "Mode", marks: "Score", view: "View",
       lockTitle: "Owner only", lockText: "This page is for the site owner. Enter the owner code to open the question bank.",
       ownerCode: "Owner code", unlock: "Open page", wrongCode: "Wrong code. Try again.", lockBtn: "Lock page",
-      adminTitle: "Question bank", adminText: "Questions are loaded from data/questions.json (the age paper and 193 practice sets). Import a CSV file in the question bank format to add more.",
+      adminTitle: "Question bank", adminText: "Questions are loaded from data/questions.json (the age paper and 1231 practice sets). Import a CSV file in the question bank format to add more.",
       importTitle: "Import questions (CSV)", importText: "Choose a CSV file in the 25-column format. Every row is checked first and the result is shown before saving.",
       chooseFile: "Choose CSV file", checkFile: "Check file", noFile: "Please choose a CSV file first.",
       validRows: "Valid rows", invalidRows: "Rows with errors", preview: "Preview", line: "Row", status: "Status", problem: "Problem",
@@ -81,7 +81,7 @@
       clearHistory: "ചരിത്രം മായ്ക്കൂ", date: "തീയതി", mode: "മോഡ്", marks: "സ്കോർ", view: "കാണൂ",
       lockTitle: "ഉടമയ്ക്ക് മാത്രം", lockText: "ഈ പേജ് സൈറ്റ് ഉടമയ്ക്കുള്ളതാണ്. ചോദ്യശേഖരം തുറക്കാൻ ഉടമയുടെ കോഡ് നൽകൂ.",
       ownerCode: "ഉടമയുടെ കോഡ്", unlock: "പേജ് തുറക്കൂ", wrongCode: "തെറ്റായ കോഡ്. വീണ്ടും ശ്രമിക്കൂ.", lockBtn: "പേജ് ലോക്ക് ചെയ്യൂ",
-      adminTitle: "ചോദ്യശേഖരം", adminText: "പ്രായ ചോദ്യപേപ്പറും 193 പരിശീലന സെറ്റുകളും ഇവിടെ ലോഡ് ചെയ്തിരിക്കുന്നു. കൂടുതൽ ചോദ്യങ്ങൾ ചേർക്കാൻ ചോദ്യശേഖര ഫോർമാറ്റിലുള്ള CSV ഫയൽ ഇംപോർട്ട് ചെയ്യൂ.",
+      adminTitle: "ചോദ്യശേഖരം", adminText: "പ്രായ ചോദ്യപേപ്പറും 1231 പരിശീലന സെറ്റുകളും ഇവിടെ ലോഡ് ചെയ്തിരിക്കുന്നു. കൂടുതൽ ചോദ്യങ്ങൾ ചേർക്കാൻ ചോദ്യശേഖര ഫോർമാറ്റിലുള്ള CSV ഫയൽ ഇംപോർട്ട് ചെയ്യൂ.",
       importTitle: "ചോദ്യങ്ങൾ ഇംപോർട്ട് ചെയ്യുക (CSV)", importText: "25 കോളങ്ങളുള്ള ഫോർമാറ്റിലുള്ള CSV ഫയൽ തിരഞ്ഞെടുക്കൂ. സേവ് ചെയ്യുന്നതിന് മുൻപ് ഓരോ വരിയും പരിശോധിച്ച് ഫലം കാണിക്കും.",
       chooseFile: "CSV ഫയൽ തിരഞ്ഞെടുക്കൂ", checkFile: "ഫയൽ പരിശോധിക്കൂ", noFile: "ആദ്യം ഒരു CSV ഫയൽ തിരഞ്ഞെടുക്കൂ.",
       validRows: "ശരിയായ വരികൾ", invalidRows: "തെറ്റുള്ള വരികൾ", preview: "പ്രിവ്യൂ", line: "വരി", status: "നില", problem: "പ്രശ്നം",
@@ -1102,7 +1102,7 @@
 
   /* ---------- boot ---------- */
   updateStatic();
-  fetch("data/questions.json?v=9")
+  fetch("data/questions.json?v=10")
     .then(function (r) { return r.json(); })
     .then(function (data) { BASE = Array.isArray(data) ? data : []; route(); })
     .catch(function () { BASE = []; route(); });
