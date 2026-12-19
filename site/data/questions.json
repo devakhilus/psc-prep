@@ -745298,5 +745298,4755 @@
   "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
   "source_year": "2017",
   "source_question_no": 100
+ },
+ {
+  "id": 14907,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "കേരളത്തിൽ പടിഞ്ഞാറുനിന്നും കിഴക്കോട്ടൊഴുകുന്ന നദി ഏത്?",
+  "question_en": "Which river in Kerala flows from west to east?",
+  "explanation_ml": "കേരളത്തിൽ പടിഞ്ഞാറുനിന്ന് കിഴക്കോട്ട് ഒഴുകുന്ന ഏക നദി കബനിയാണ്. ഇത് വയനാട്ടിലെ പശ്ചിമഘട്ടത്തിൽ നിന്ന് ഉത്ഭവിച്ച് കർണാടകയിലൂടെ കാവേരിയിൽ ചേരുന്നു.",
+  "explanation_en": "The Kabani is the only river in Kerala that flows from west to east. It rises in the Wayanad hills and joins the Kaveri in Karnataka.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "കബനി",
+    "en": "Kabani",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "പെരിയാർ",
+    "en": "Periyar",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ഭാരതപ്പുഴ",
+    "en": "Bharathappuzha",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "മുവാറ്റുപുഴ",
+    "en": "Muvattupuzha",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 1
+ },
+ {
+  "id": 14908,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "കേരളപ്പിറവി ദിനം ഏത്?",
+  "question_en": "On which day is Kerala Piravi (Kerala Formation Day) celebrated?",
+  "explanation_ml": "1956 നവംബർ 1-ന് ഭാഷാടിസ്ഥാനത്തിൽ കേരളസംസ്ഥാനം രൂപീകൃതമായി. അതിനാൽ നവംബർ 1 കേരളപ്പിറവി ദിനമായി ആചരിക്കുന്നു.",
+  "explanation_en": "The state of Kerala was formed on 1 November 1956 on a linguistic basis. That is why 1 November is observed as Kerala Piravi Day.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "1947 ഓഗസ്റ്റ് 15",
+    "en": "15 August 1947",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "1956 നവംബർ 1",
+    "en": "1 November 1956",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "1947 നവംബർ 1",
+    "en": "1 November 1947",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "1956 ഓഗസ്റ്റ് 15",
+    "en": "15 August 1956",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 2
+ },
+ {
+  "id": 14909,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "കേരളത്തിന്റെ ഭൂപ്രകൃതിയിൽ പെടാത്തത് ഏത്?",
+  "question_en": "Which one is not part of the physiography of Kerala?",
+  "explanation_ml": "കേരളത്തിന്റെ ഭൂപ്രകൃതിയെ മലനാട്, ഇടനാട്, തീരപ്രദേശം എന്നിങ്ങനെ മൂന്നായി തരംതിരിക്കുന്നു. പീഠഭൂമി കേരളത്തിന്റെ ഭൂപ്രകൃതിയുടെ ഭാഗമല്ല.",
+  "explanation_en": "Kerala's physiography is divided into three: highland (malanadu), midland (idanadu) and coastal lowland. Plateau is not part of it.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "മലനാട്",
+    "en": "Highland",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഇടനാട്",
+    "en": "Midland",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "പീഠഭൂമി",
+    "en": "Plateau",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "തീരപ്രദേശങ്ങൾ",
+    "en": "Coastal lowland",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 3
+ },
+ {
+  "id": 14910,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യൻ സ്റ്റാൻഡേർഡ് സമയം (IST) കണക്കാക്കുന്ന രേഖ ഏത്?",
+  "question_en": "The Indian Standard Time (IST) is calculated from which line?",
+  "explanation_ml": "ഇന്ത്യൻ സ്റ്റാൻഡേർഡ് സമയം ഗ്രീനിച്ചിന് കിഴക്ക് 82½° രേഖാംശത്തെ അടിസ്ഥാനമാക്കിയാണ് കണക്കാക്കുന്നത്. ഇത് UTC +5:30 ആണ്.",
+  "explanation_en": "IST is based on the 82½° East longitude and is UTC +5:30.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "82½° പടിഞ്ഞാറ്",
+    "en": "82½° West",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "82½° കിഴക്ക്",
+    "en": "82½° East",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "0° ഭൂമദ്ധ്യരേഖ",
+    "en": "0° Equator",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "അന്താരാഷ്ട്ര ദിനാങ്ക രേഖ",
+    "en": "International Date Line",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 6
+ },
+ {
+  "id": 14911,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "തെക്കേ ഇന്ത്യയിൽ കാണപ്പെടാത്ത ഒരു ഭൂപ്രകൃതി ഏത്?",
+  "question_en": "Which landform is not found in South India?",
+  "explanation_ml": "തെക്കേ ഇന്ത്യയിൽ മരുഭൂമികളില്ല. തീരപ്രദേശം, കായൽ, ഡക്കാൻ പീഠഭൂമി എന്നിവ തെക്കേ ഇന്ത്യയിൽ കാണാം.",
+  "explanation_en": "South India has no desert. Coastal plains, lagoons and the Deccan Plateau are found there.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "തീരപ്രദേശം",
+    "en": "Coastal plain",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "കായൽ",
+    "en": "Lagoon",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "മരുഭൂമി",
+    "en": "Desert",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ഡക്കാൻ പീഠഭൂമി",
+    "en": "Deccan Plateau",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 7
+ },
+ {
+  "id": 14912,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഭാരതീയർ പുണ്യനദിയായി കണക്കാക്കുന്ന നദി ഏത്?",
+  "question_en": "Which river is regarded as sacred by Indians?",
+  "explanation_ml": "ഗംഗയാണ് ഇന്ത്യക്കാരുടെ പ്രധാന പുണ്യനദി. ഉത്തരാഖണ്ഡിലെ ഗംഗോത്രിയിൽ നിന്ന് ഉത്ഭവിക്കുന്നു.",
+  "explanation_en": "The Ganga is the main sacred river of India. It rises at Gangotri in Uttarakhand.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "യമുന",
+    "en": "Yamuna",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ബ്രഹ്മപുത്ര",
+    "en": "Brahmaputra",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "നർമ്മദ",
+    "en": "Narmada",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഗംഗ",
+    "en": "Ganga",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 8
+ },
+ {
+  "id": 14913,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "അർത്ഥശാസ്ത്രത്തിന്റെ കർത്താവ് ആര്?",
+  "question_en": "Who is the author of Arthashastra?",
+  "explanation_ml": "ചാണക്യൻ എന്നും അറിയപ്പെടുന്ന കൗടില്യന്റെ കൃതിയാണ് അർത്ഥശാസ്ത്രം. രാഷ്ട്രതന്ത്രത്തെപ്പറ്റിയുള്ള പ്രാചീന ഗ്രന്ഥമാണിത്.",
+  "explanation_en": "Arthashastra was written by Kautilya, also known as Chanakya. It is an ancient treatise on statecraft and economics.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ആര്യഭട്ടൻ",
+    "en": "Aryabhata",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ചാണക്യൻ",
+    "en": "Chanakya",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "വാത്സീകി",
+    "en": "Vatsiki",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "വ്യാസൻ",
+    "en": "Vyasa",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 10
+ },
+ {
+  "id": 14914,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒന്നാം സ്വാതന്ത്ര്യസമരം നടന്ന വർഷം ഏത്?",
+  "question_en": "In which year did the First War of Independence take place?",
+  "explanation_ml": "1857-ലെ സിപ്പായി കലാപത്തെയാണ് ഒന്നാം സ്വാതന്ത്ര്യസമരം എന്ന് വിളിക്കുന്നത്. മീററ്റിൽ ആരംഭിച്ച ഈ കലാപം ഇന്ത്യയിലുടനീളം പടർന്നു.",
+  "explanation_en": "The 1857 revolt of the sepoys, which began at Meerut, is called the First War of Independence.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "1587",
+    "en": "1587",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "1875",
+    "en": "1875",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "1857",
+    "en": "1857",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "1578",
+    "en": "1578",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 11
+ },
+ {
+  "id": 14915,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "സ്വതന്ത്ര ഇന്ത്യയുടെ ഭൂപടം തയ്യാറാക്കിയത് ആര്?",
+  "question_en": "Who prepared the map of independent India?",
+  "explanation_ml": "ഇന്ത്യ-പാകിസ്താൻ അതിർത്തി നിർണ്ണയിച്ച സർ സിറിൽ റാഡ്ക്ലിഫ് ആണ് സ്വതന്ത്ര ഇന്ത്യയുടെ ഭൂപടം തയ്യാറാക്കിയത്.",
+  "explanation_en": "Sir Cyril Radcliffe, who drew the India-Pakistan boundary, prepared the map of independent India.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "മൗണ്ട് ബാറ്റൺ പ്രഭു",
+    "en": "Lord Mountbatten",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ജവഹർലാൽ നെഹ്റു",
+    "en": "Jawaharlal Nehru",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "മഹാത്മാഗാന്ധി",
+    "en": "Mahatma Gandhi",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "റാഡ് ക്ലിഫ്",
+    "en": "Sir Cyril Radcliffe",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 12
+ },
+ {
+  "id": 14916,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "നാട്ടുരാജ്യങ്ങളുടെ സംയോജനത്തിന് പദ്ധതി ഉണ്ടാക്കിയത് ആര്?",
+  "question_en": "Who prepared the plan for the integration of the princely states?",
+  "explanation_ml": "നാട്ടുരാജ്യങ്ങളെ ഇന്ത്യൻ യൂണിയനിൽ ചേർക്കുന്നതിനുള്ള പദ്ധതി തയ്യാറാക്കിയത് വി. പി. മേനോനാണ്. പട്ടേലിന്റെ നിർദ്ദേശപ്രകാരം ഉടമ്പടി രേഖയും അദ്ദേഹം തയ്യാറാക്കി.",
+  "explanation_en": "V. P. Menon prepared the plan to merge the princely states into the Indian Union. He also drafted the Instrument of Accession on Patel's instruction.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "വി. പി. മേനോൻ",
+    "en": "V. P. Menon",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "സർദാർ വല്ലഭായ് പട്ടേൽ",
+    "en": "Sardar Vallabhbhai Patel",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "മുഹമ്മദാലി ജിന്ന",
+    "en": "Muhammad Ali Jinnah",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ദാദാഭായ് നവരോജി",
+    "en": "Dadabhai Naoroji",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 13
+ },
+ {
+  "id": 14917,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "കേരളത്തിൽ 'വാഗൺ ട്രാജഡി' നടന്ന സ്ഥലം ഏത്?",
+  "question_en": "Where did the 'Wagon Tragedy' take place in Kerala?",
+  "explanation_ml": "1921-ലെ മലബാർ കലാപസമയത്ത് തടവുകാരെ കൊണ്ടുപോകുകയായിരുന്ന വാഗണിൽ ശ്വാസംമുട്ടി മരിച്ച സംഭവമാണ് വാഗൺ ട്രാജഡി. തിരൂരിൽ നിന്ന് കോഴിക്കോട്ടേക്കുള്ള യാത്രയിലാണ് ഇത് സംഭവിച്ചത്.",
+  "explanation_en": "During the Malabar Rebellion of 1921, prisoners suffocated to death in a locked railway wagon on the way from Tirur. This is known as the Wagon Tragedy.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "തൃശൂർ",
+    "en": "Thrissur",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "തിരൂർ",
+    "en": "Tirur",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "താനൂർ",
+    "en": "Thanoork",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ആലുവ",
+    "en": "Aluva",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 14
+ },
+ {
+  "id": 14918,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യയുടെ വിദേശനയത്തിന്റെ പേര്?",
+  "question_en": "India's foreign policy is known by which name?",
+  "explanation_ml": "ശീതയുദ്ധകാലത്ത് ഇന്ത്യ സ്വീകരിച്ച വിദേശനയമാണ് ചേരിചേരാനയം. ജവഹർലാൽ നെഹ്റു, നാസർ, റ്റിറ്റോ എന്നിവരുടെ നേതൃത്വത്തിൽ ചേരിചേരാ പ്രസ്ഥാനത്തിന് രൂപം നൽകി.",
+  "explanation_en": "Non-alignment was the foreign policy adopted by India during the Cold War. Jawaharlal Nehru, Nasser and Tito led the Non-Aligned Movement.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "മുതലാളിത്ത നയം",
+    "en": "Capitalist policy",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "സോഷ്യലിസ്റ്റ് നയം",
+    "en": "Socialist policy",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ചേരിചേരാനയം",
+    "en": "Non-alignment",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "തുറന്ന വാതിൽ നയം",
+    "en": "Open door policy",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 15
+ },
+ {
+  "id": 14919,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യയിലെ ഒന്നാം പഞ്ചവത്സര പദ്ധതി കൊണ്ട് വികസിപ്പിക്കാൻ ശ്രമിച്ച മേഖല ഏത്?",
+  "question_en": "Which sector did India's First Five-Year Plan focus on?",
+  "explanation_ml": "ഒന്നാം പഞ്ചവത്സര പദ്ധതി (1951-56) കൃഷി, ജലസേചനം, വൈദ്യുതി എന്നിവയ്ക്ക് മുൻതൂക്കം നൽകി. ഹരോദ്-ദോമർ മാതൃകയിൽ ഇത് ആസൂത്രണം ചെയ്തു.",
+  "explanation_en": "The First Five-Year Plan (1951-56) gave priority to agriculture, irrigation and power. It followed the Harrod-Domar model.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "വ്യവസായം",
+    "en": "Industry",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഖനനം",
+    "en": "Mining",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ഗതാഗതം",
+    "en": "Transport",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "കൃഷി",
+    "en": "Agriculture",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 16
+ },
+ {
+  "id": 14920,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "റിസർവ് ബാങ്കിന്റെ ചുമതലകളിൽ പെടാത്തത് ഏത്?",
+  "question_en": "Which is not a function of the Reserve Bank of India?",
+  "explanation_ml": "നോട്ട് നൽകൽ, ഗവണ്മെന്റിന്റെ ബാങ്കർ-ഉപദേശകൻ, ബാങ്കുകളുടെ ബാങ്ക് എന്നിവ ആർ.ബി.ഐ.യുടെ ചുമതലകളാണ്. കൃഷിക്കാർക്ക് നേരിട്ട് വായ്പ നൽകുന്നത് ആർ.ബി.ഐ.യുടെ ചുമതലയല്ല; അത് ബാങ്കുകളും സഹകരണ സ്ഥാപനങ്ങളും ചെയ്യുന്നു.",
+  "explanation_en": "Issuing notes, acting as banker and advisor to the government, and being bankers' bank are RBI functions. Giving agricultural loans directly to farmers is not an RBI function; banks and co-operative institutions do that.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "കാർഷിക വായ്പകൾ",
+    "en": "Agricultural loans",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "ഗവണ്മെന്റിന്റെ ഉപദേശകൻ",
+    "en": "Advisor to the government",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "നോട്ടടിച്ചിറക്കൽ",
+    "en": "Issuing currency notes",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ബാങ്കുകളുടെ ബാങ്ക്",
+    "en": "Bankers' bank",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 17
+ },
+ {
+  "id": 14921,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ജനങ്ങളിൽ സബാദ്ശീലവും പരസ്പരസഹകരണവും വളർത്തുന്ന പദ്ധതി ഏത്?",
+  "question_en": "Which scheme builds the habit of savings and mutual co-operation among people?",
+  "explanation_ml": "കൂട്ടായ ചെറിയ സമ്പാദ്യവും പരസ്പര സഹകരണവും വളർത്തി ചെറിയ വായ്പകൾ നൽകുന്ന സംവിധാനമാണ് മൈക്രോഫിനാൻസ്. സ്വയംസഹായ സംഘങ്ങളിലൂടെയാണ് ഇത് പ്രവർത്തിക്കുന്നത്.",
+  "explanation_en": "Microfinance gives small loans through group savings and mutual co-operation. It works through self-help groups (SHGs).",
+  "options": [
+   {
+    "label": "A",
+    "ml": "തൊഴിലുറപ്പ് പദ്ധതി",
+    "en": "MGNREGS",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "മൈക്രോഫിനാൻസ്",
+    "en": "Microfinance",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ജയന്തി റോസ്ഗാർ യോജന",
+    "en": "Jayanti Rozgar Yojana",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "കുടുംബശ്രീ",
+    "en": "Kudumbashree",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 18
+ },
+ {
+  "id": 14922,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യ വികസിപ്പിച്ചെടുത്ത ഒറ്റ വിക്ഷേപണത്തിൽ 20 ഉപഗ്രഹങ്ങൾ വരെ അയക്കാൻ കഴിയുന്ന റോക്കറ്റ് ഏത്?",
+  "question_en": "Which Indian rocket can carry up to 20 satellites in a single launch?",
+  "explanation_ml": "2016 ജൂൺ 22-ന് പി.എസ്.എൽ.വി. സി-34 ഒറ്റ വിക്ഷേപണത്തിൽ 20 ഉപഗ്രഹങ്ങൾ വിക്ഷേപിച്ചു. ഇതോടെ ഒറ്റ ലോഞ്ചിൽ കൂടുതൽ ഉപഗ്രഹങ്ങൾ എന്ന നേട്ടം ഇന്ത്യ നേടി.",
+  "explanation_en": "On 22 June 2016, PSLV-C34 launched 20 satellites in a single mission. ISRO thus set a record for launching many satellites at once.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ക്വാർട്ടോസാറ്റ് – 2 സി",
+    "en": "Quartosat-2C",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ആര്യഭട്ട",
+    "en": "Aryabhata",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "പി. എസ്. എൽ. വി. സി – 34",
+    "en": "PSLV-C34",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ഇൻസാറ്റ് – 1 ബി",
+    "en": "INSAT-1B",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 19
+ },
+ {
+  "id": 14923,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "‘സഞ്ചാരസ്വാതന്ത്ര്യം’ ഇന്ത്യൻ ഭരണഘടനയിൽ ഏതു വിഭാഗത്തിൽപ്പെടുന്നു?",
+  "question_en": "To which part of the Indian Constitution does 'freedom of movement' belong?",
+  "explanation_ml": "അനുച്ഛേദം 19(1)(ഡി) പ്രകാരം ഇന്ത്യയിലുടനീളം സ്വതന്ത്രമായി സഞ്ചരിക്കാനുള്ള അവകാശം മൗലികാവകാശമാണ്.",
+  "explanation_en": "Under Article 19(1)(d), the right to move freely throughout the territory of India is a fundamental right.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "മൗലിക കർത്തവ്യങ്ങൾ",
+    "en": "Fundamental duties",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ആമുഖം",
+    "en": "Preamble",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "നിർദ്ദേശകതത്വങ്ങൾ",
+    "en": "Directive principles",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "മൗലികാവകാശങ്ങൾ",
+    "en": "Fundamental rights",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 20
+ },
+ {
+  "id": 14924,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "വിവരാവകാശ നിയമപ്രകാരമുള്ള അപേക്ഷകളിൽ ഒട്ടികേണ്ട കോർട്ട്ഫീ സ്റ്റാമ്പിന്റെ മൂല്യം എത്ര?",
+  "question_en": "What is the value of the court fee stamp to be affixed on an application under the Right to Information Act?",
+  "explanation_ml": "വിവരാവകാശ നിയമപ്രകാരം അപേക്ഷ സമർപ്പിക്കാൻ 10 രൂപയാണ് ഫീസ്. എന്നാൽ ബി.പി.എൽ. കാർഡുള്ളവർക്ക് ഇത് ഒഴിവാണ്.",
+  "explanation_en": "The fee for an application under the RTI Act is Rs 10. BPL card holders are exempted.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "പത്തു രൂപ",
+    "en": "Rs 10",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "അഞ്ചു രൂപ",
+    "en": "Rs 5",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ഇരുപത് രൂപ",
+    "en": "Rs 20",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "സൗജന്യം",
+    "en": "Free",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 21
+ },
+ {
+  "id": 14925,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇപ്പോഴത്തെ സംസ്ഥാന വിവരാവകാശ കമ്മീഷണർ ആര്?",
+  "question_en": "Who is the State Information Commissioner?",
+  "explanation_ml": "2017-ലെ പരീക്ഷാസമയത്ത് കേരള സംസ്ഥാന വിവരാവകാശ കമ്മീഷണർ വിൻസൻ എം. പോൾ ആയിരുന്നു. ഉത്തരം ഔദ്യോഗിക കീ പ്രകാരം.",
+  "explanation_en": "At the time of the 2017 exam, Vinson M. Paul was the Kerala State Information Commissioner (answer as per the official key).",
+  "options": [
+   {
+    "label": "A",
+    "ml": "എ. ഹേമചന്ദ്രൻ",
+    "en": "A. Hemachandran",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "വിൻസൻ എം. പോൾ",
+    "en": "Vinson M. Paul",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "സെൻ കുമാർ",
+    "en": "Sen Kumar",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ലോക്നാഥ് ബെഹ്റ",
+    "en": "Loknath Behra",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 22
+ },
+ {
+  "id": 14926,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "സ്ത്രീകൾക്കെതിരെ വീടിനകത്തുള്ള അക്രമണങ്ങൾ തടയുന്നതിനുവേണ്ടിയുള്ള നിയമം ഏത്?",
+  "question_en": "Which law prevents violence against women within the home?",
+  "explanation_ml": "2005-ലെ ഗാർഹിക പീഡന നിരോധന നിയമം വീടിനുള്ളിലെ ശാരീരിക, മാനസിക, സാമ്പത്തിക പീഡനങ്ങളിൽ നിന്ന് സ്ത്രീകളെ സംരക്ഷിക്കുന്നു.",
+  "explanation_en": "The Protection of Women from Domestic Violence Act, 2005 protects women from physical, mental, sexual and economic abuse at home.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ബാലവേല നിരോധന നിയമം",
+    "en": "Child Labour (Prohibition) Act",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "സൈബർ നിയമം",
+    "en": "Cyber law",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ഗാർഹികപീഡന നിരോധന നിയമം",
+    "en": "Protection of Women from Domestic Violence Act",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ഐ. പി. സി.",
+    "en": "IPC",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 23
+ },
+ {
+  "id": 14927,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "മൊബൈൽ ഫോണിൽ മറ്റൊരാളെ വിളിച്ച് അശ്ലീലം പറയുന്നു. ഇത് ഏത് നിയമപ്രകാരം കുറ്റകരമാണ്?",
+  "question_en": "A person calls another on a mobile phone and speaks obscenely. Under which law is this punishable?",
+  "explanation_ml": "മൊബൈൽ ഫോൺ, ഇന്റർനെറ്റ് തുടങ്ങിയ ഇലക്ട്രോണിക് മാർഗങ്ങളിലൂടെയുള്ള അശ്ലീല പ്രവൃത്തികൾ ഇൻഫർമേഷൻ ടെക്നോളജി നിയമപ്രകാരം (സൈബർ നിയമം) കുറ്റകരമാണ്.",
+  "explanation_en": "Obscene acts through mobile phones and the internet are punishable under the Information Technology Act (cyber law).",
+  "options": [
+   {
+    "label": "A",
+    "ml": "സി. പി. സി.",
+    "en": "CrPC",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഐ. പി. സി.",
+    "en": "IPC",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ബാലവേല നിരോധന നിയമം",
+    "en": "Child Labour (Prohibition) Act",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "സൈബർ നിയമം",
+    "en": "Cyber law",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 24
+ },
+ {
+  "id": 14928,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'ഇൻഡിക' എന്ന യാത്രാവിവരണം എഴുതിയ ഗ്രീക്ക് സഞ്ചാരി ആര്?",
+  "question_en": "Which Greek traveller wrote the travel account 'Indica'?",
+  "explanation_ml": "ചന്ദ്രഗുപ്ത മൗര്യന്റെ സഭയിൽ സെലൂക്കസിന്റെ സ്ഥാനപതിയായിരുന്ന മെഗസ്തനീസ് എഴുതിയ യാത്രാവിവരണമാണ് 'ഇൻഡിക'.",
+  "explanation_en": "Megasthenes, the Greek ambassador of Seleucus at Chandragupta Maurya's court, wrote the account 'Indica'.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "മെഗസ്തനീസ്",
+    "en": "Megasthenes",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "ഇബ്നുബത്തൂത്ത",
+    "en": "Ibn Battuta",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ഫാഹിയാൻ",
+    "en": "Faxian",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഹുയാൻസാങ്",
+    "en": "Hiuen Tsang",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 25
+ },
+ {
+  "id": 14929,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "അടുത്തയിടെ അന്തരിച്ച ബോക്സിംഗ് ഇതിഹാസം",
+  "question_en": "Which legendary boxer passed away recently (at the time of the exam)?",
+  "explanation_ml": "2016 ജൂൺ 3-ന് അന്തരിച്ച അമേരിക്കൻ ബോക്സിംഗ് ഇതിഹാസമാണ് മുഹമ്മദ് അലി. 'ദ ഗ്രേറ്റസ്റ്റ്' എന്നറിയപ്പെട്ടു.",
+  "explanation_en": "Muhammad Ali, the American boxing legend known as 'The Greatest', died on 3 June 2016.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "പെലെ",
+    "en": "Pele",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "മുഹമ്മദ് അലി",
+    "en": "Muhammad Ali",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "മൈക്ക് ടൈസൺ",
+    "en": "Mike Tyson",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഫ്ലോയ്ഡ് മേവെദർ",
+    "en": "Floyd Mayweather",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 26
+ },
+ {
+  "id": 14930,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "കൈലാഷ് സത്യാർത്ഥി, മലാല യൂസഫ്സായ് എന്നിവരുടെ പ്രവർത്തന മേഖലകളിൽ പൊതുവായത് ഏത്?",
+  "question_en": "What is common to the work of Kailash Satyarthi and Malala Yousafzai?",
+  "explanation_ml": "കൈലാഷ് സത്യാർത്ഥി കുട്ടികളുടെ അവകാശങ്ങൾക്കും മലാല യൂസഫ്സായ് പെൺകുട്ടികളുടെ വിദ്യാഭ്യാസ അവകാശത്തിനും വേണ്ടി പ്രവർത്തിച്ചു. ഇരുവർക്കും 2014-ൽ സമാധാന നൊബേൽ പുരസ്കാരം ലഭിച്ചു.",
+  "explanation_en": "Kailash Satyarthi worked for children's rights and Malala Yousafzai for girls' right to education. Both won the Nobel Peace Prize in 2014.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ബാലവേല",
+    "en": "Child labour",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "സ്ത്രീ ശാക്തീകരണം",
+    "en": "Women's empowerment",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "അവകാശങ്ങൾ",
+    "en": "Rights",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ദാരിദ്ര്യനിർമ്മാർജ്ജനം",
+    "en": "Poverty eradication",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 27
+ },
+ {
+  "id": 14931,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ശാസ്ത്രരംഗത്ത് പ്രഗത്ഭനായിരുന്ന മുൻ ഇന്ത്യൻ രാഷ്ട്രപതി ആര്?",
+  "question_en": "Which former Indian President was a distinguished scientist?",
+  "explanation_ml": "ഇസ്രോയിലെ പ്രമുഖ ശാസ്ത്രജ്ഞനും മിസൈൽ സാങ്കേതികവിദ്യയുടെ പിതാവുമായ ഡോ. എ. പി. ജെ. അബ്ദുൾ കലാം 2002-2007 കാലത്ത് ഇന്ത്യൻ രാഷ്ട്രപതിയായിരുന്നു.",
+  "explanation_en": "Dr A. P. J. Abdul Kalam, an ISRO scientist known as the father of India's missile technology, was President of India from 2002 to 2007.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഡോ. രാജേന്ദ്രപ്രസാദ്",
+    "en": "Dr Rajendra Prasad",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "വി. വി. ഗിരി",
+    "en": "V. V. Giri",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ശങ്കർദയാൽ ശർമ്മ",
+    "en": "Shankar Dayal Sharma",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഡോ. എ. പി. ജെ. അബ്ദുൾകലാം",
+    "en": "Dr A. P. J. Abdul Kalam",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 28
+ },
+ {
+  "id": 14932,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "കോളാപരിഷ്കരണം നടപ്പിലാക്കിയ ഡൽഹി ഭരണാധികാരി ആരായിരുന്നു?",
+  "question_en": "Which Delhi ruler introduced the 'kolaparishkarana' (market and land reforms)?",
+  "explanation_ml": "വിലനിയന്ത്രണം, കരഭാര പരിഷ്കാരങ്ങൾ തുടങ്ങിയ കോളാപരിഷ്കരണം അലാവുദ്ദീൻ ഖിൽജിയാണ് നടപ്പാക്കിയത്.",
+  "explanation_en": "Alauddin Khilji introduced 'kolaparishkarana' - market control and land revenue reforms.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "അലാവുദ്ദീൻ ഖിൽജി",
+    "en": "Alauddin Khilji",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "മുഹമ്മദ് ബിൻ തുഗ്ലക്",
+    "en": "Muhammad bin Tughluq",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "അക്ബർ",
+    "en": "Akbar",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ബാബർ",
+    "en": "Babur",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 29
+ },
+ {
+  "id": 14933,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "അക്ബർ രൂപം കൊടുത്ത മതം ഏത്?",
+  "question_en": "Which religion was founded by Akbar?",
+  "explanation_ml": "1582-ൽ അക്ബർ പ്രഖ്യാപിച്ച സർവമത സമന്വയ മതമാണ് ദിൻ ഇലാഹി. ഇത് ഇസ്ലാമിന്റെയും ഹിന്ദുമതത്തിന്റെയും മറ്റ് മതങ്ങളുടെയും ആശയങ്ങൾ ഉൾക്കൊണ്ടു.",
+  "explanation_en": "Din-i-Ilahi was the syncretic religion proclaimed by Akbar in 1582. It mixed ideas from Islam, Hinduism and other faiths.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഇസ്ലാം",
+    "en": "Islam",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ദിൻ ഇലാഹി",
+    "en": "Din-i-Ilahi",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "സൂഫിസം",
+    "en": "Sufism",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "സിഖ്",
+    "en": "Sikhism",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 30
+ },
+ {
+  "id": 14934,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരാറ്റത്തിലെ 'K' ഷെല്ലിൽ അടങ്ങിയിരിക്കുന്ന ഇലക്ട്രോണുകളുടെ എണ്ണം എത്ര?",
+  "question_en": "How many electrons are present in the 'K' shell of an atom?",
+  "explanation_ml": "ഒരു ആറ്റത്തിന്റെ ഏറ്റവും അകത്തെ ഷെല്ലാണ് K ഷെൽ. അതിൽ പരമാവധി 2 ഇലക്ട്രോണുകൾ വരെ മാത്രമേ ഉണ്ടാകൂ.",
+  "explanation_en": "The K shell is the innermost shell of an atom. It can hold a maximum of 2 electrons.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "2",
+    "en": "2",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "8",
+    "en": "8",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "18",
+    "en": "18",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "32",
+    "en": "32",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 31
+ },
+ {
+  "id": 14935,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "അലുമിനിയത്തിന്റെ അയിര് ഏതാണ്?",
+  "question_en": "Aluminium is extracted from which ore?",
+  "explanation_ml": "ബോക്സൈറ്റ് ആണ് അലുമിനിയത്തിന്റെ പ്രധാന അയിര്. ഹേമറ്റൈറ്റും മാഗ്നറ്റൈറ്റും ഇരുമ്പിന്റെ അയിരുകളാണ്.",
+  "explanation_en": "Bauxite is the main ore of aluminium. Haematite and magnetite are ores of iron.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഹേമറ്റൈറ്റ്",
+    "en": "Haematite",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "മാഗ്നറ്റൈറ്റ്",
+    "en": "Magnetite",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ബോക്സൈറ്റ്",
+    "en": "Bauxite",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "കളിമണ്ണ്",
+    "en": "Clay",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 32
+ },
+ {
+  "id": 14936,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ലോഹങ്ങൾ, അലോഹങ്ങൾ എന്ന മൂലകങ്ങളെ തരംതിരിച്ച് വർഗീകരിച്ച ശാസ്ത്രജ്ഞൻ ആര്?",
+  "question_en": "Which scientist classified elements into metals and non-metals?",
+  "explanation_ml": "മൂലകങ്ങളെ ലോഹങ്ങൾ, അലോഹങ്ങൾ എന്നിങ്ങനെ ആദ്യമായി വർഗീകരിച്ചത് ഫ്രഞ്ച് ശാസ്ത്രജ്ഞനായ അന്റോയിൽ ലാവോസിയെ ആണ്.",
+  "explanation_en": "The French scientist Antoine Lavoisier first classified elements as metals and non-metals.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഡോബറൈനർ",
+    "en": "Dobereiner",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "അന്റോയിൽ ലാവോസിയെ",
+    "en": "Antoine Lavoisier",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ന്യൂലാൻഡ്സ്",
+    "en": "Newlands",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "മെൻഡലിയേഫ്",
+    "en": "Mendeleev",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 33
+ },
+ {
+  "id": 14937,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ജലത്തിന്റെ സാന്ദ്രത ഏറ്റവും കൂടുതൽ എത്ര ഡിഗ്രി സെൽഷ്യസിൽ ആണ്?",
+  "question_en": "At what temperature (in degrees Celsius) is the density of water the highest?",
+  "explanation_ml": "4°C-ൽ ജലത്തിന്റെ സാന്ദ്രത ഏറ്റവും കൂടുതലാണ് (1 g/cm³). ഇതിനെ ജലത്തിന്റെ അപാരതാപനില എന്ന് വിളിക്കുന്നു.",
+  "explanation_en": "Water has its maximum density (1 g/cm³) at 4°C. This is called the temperature of maximum density of water.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "0°C",
+    "en": "0°C",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "100°C",
+    "en": "100°C",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "120°C",
+    "en": "120°C",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "4°C",
+    "en": "4°C",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 34
+ },
+ {
+  "id": 14938,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "അജിനോമോട്ടോ എന്ന രുചിവർദ്ധക വസ്തുവിന്റെ ശരിയായ പേരെന്ത്?",
+  "question_en": "What is the chemical name of the taste enhancer Ajinomoto?",
+  "explanation_ml": "അജിനോമോട്ടോയുടെ രാസനാമം മോണോ സോഡിയം ഗ്ലൂട്ടമേയ്റ്റ് (MSG) എന്നാണ്. ഇത് ഒരു രുചിവർദ്ധക വസ്തുവാണ്.",
+  "explanation_en": "Ajinomoto is monosodium glutamate (MSG), a flavour enhancer.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "മോണോ സോഡിയം ഗ്ലൂട്ടമേയ്റ്റ്",
+    "en": "Monosodium glutamate",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "ഡൈസോഡിയം ഗ്ലൂട്ടമേയ്റ്റ്",
+    "en": "Disodium glutamate",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "സോഡിയം അസറ്റേറ്റ്",
+    "en": "Sodium acetate",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "സോഡിയം ബൈകാർബണേറ്റ്",
+    "en": "Sodium bicarbonate",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 35
+ },
+ {
+  "id": 14939,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു ഉപകരണത്തിന്റെ പവർ പ്രസ്താവിക്കുന്നതിന് ഉപയോഗിക്കുന്ന യൂണിറ്റ് ഏതാണ്?",
+  "question_en": "Which unit is used to express the power of a device?",
+  "explanation_ml": "പവറിന്റെ യൂണിറ്റ് വാട്ട് (W) ആണ്. ജൂൾ ഊർജ്ജത്തിന്റെയും ന്യൂട്ടൺ ബലത്തിന്റെയും യൂണിറ്റാണ്.",
+  "explanation_en": "The unit of power is the watt (W). Joule is the unit of energy and newton the unit of force.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ന്യൂട്ടൺ",
+    "en": "Newton",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ജൂൾ",
+    "en": "Joule",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ജൂൾ പെർ കിലോഗ്രാം",
+    "en": "Joule per kilogram",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "വാട്ട്",
+    "en": "Watt",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 36
+ },
+ {
+  "id": 14940,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "സൂര്യനിൽ നടക്കുന്ന ഊർജ്ജപരിവർത്തനം ഏതാണ്?",
+  "question_en": "Which energy conversion takes place in the Sun?",
+  "explanation_ml": "സൂര്യനിൽ ഹൈഡ്രജൻ ആറ്റങ്ങൾ ഹീലിയം ആയി മാറുന്ന ന്യൂക്ലിയർ ഫ്യൂഷൻ പ്രക്രിയയിലൂടെയാണ് ഊർജ്ജം ഉൽപാദിപ്പിക്കുന്നത്.",
+  "explanation_en": "The Sun produces energy through nuclear fusion, in which hydrogen atoms fuse into helium.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ന്യൂക്ലിയർ ഫിഷൻ",
+    "en": "Nuclear fission",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ന്യൂക്ലിയർ ഫ്യൂഷൻ",
+    "en": "Nuclear fusion",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ചെയിൻ റിയാക്ഷൻ",
+    "en": "Chain reaction",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഇവ ഒന്നും അല്ല",
+    "en": "None of these",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 37
+ },
+ {
+  "id": 14941,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഏറ്റവും ഉയർന്ന താപനിലയിലുള്ള നക്ഷത്രങ്ങൾ ഏത് നിറത്തിൽ കാണപ്പെടുന്നു?",
+  "question_en": "Stars with the highest temperature appear in which colour?",
+  "explanation_ml": "നക്ഷത്രത്തിന്റെ നിറം അതിന്റെ ഉപരിതല താപനിലയെ സൂചിപ്പിക്കുന്നു. ഏറ്റവും ചൂടുള്ള നക്ഷത്രങ്ങൾ നീലയും തണുത്തവ ചുവപ്പുമാണ്.",
+  "explanation_en": "A star's colour shows its surface temperature. The hottest stars are blue and the coolest are red.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "നീല",
+    "en": "Blue",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "ചുവപ്പ്",
+    "en": "Red",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "മഞ്ഞ",
+    "en": "Yellow",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "വെള്ള",
+    "en": "White",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 38
+ },
+ {
+  "id": 14942,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു ദ്രാവകത്തിൽ മുങ്ങിയിരിക്കുന്ന വസ്തുക്കൾക്ക് ഭാരക്കുറവ് തോന്നാനുള്ള കാരണം",
+  "question_en": "Why does an object feel lighter when it is immersed in a liquid?",
+  "explanation_ml": "ദ്രാവകത്തിൽ മുങ്ങുന്ന വസ്തുവിന് ദ്രാവകം മുകളിലേക്ക് പ്രയോഗിക്കുന്ന ബലമാണ് പ്ലവക്ഷമബലം (ഉത്പ്ലാവബലം). ഇതിനാൽ വസ്തുവിന് ഭാരക്കുറവ് അനുഭവപ്പെടുന്നു.",
+  "explanation_en": "A liquid exerts an upward force on an object immersed in it. This buoyant force makes the object feel lighter.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഘർഷണബലം",
+    "en": "Friction",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഗുരുത്വാകർഷണബലം",
+    "en": "Gravitational force",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "പ്ലവക്ഷമബലം",
+    "en": "Buoyant force",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "കാന്തികബലം",
+    "en": "Magnetic force",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 39
+ },
+ {
+  "id": 14943,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "രാത്രികാലങ്ങളിൽ ശത്രുവിന്റെ നീക്കങ്ങൾ അറിയാൻ സൈനികർ പ്രത്യേകതരം കണ്ണാടകൾ ഉപയോഗിക്കുന്നുണ്ട്. ഏത് തരം വികിരണമാണ് ഇതിൽ പ്രയോജനപ്പെടുത്തിയിരിക്കുന്നത്?",
+  "question_en": "Soldiers use special glasses to detect enemy movement at night. Which radiation is used for this?",
+  "explanation_ml": "മനുഷ്യരും മൃഗങ്ങളും പുറപ്പെടുവിക്കുന്ന താപത്തെ ഇൻഫ്രാറെഡ് വികിരണങ്ങളായി കണ്ടെത്താനാകും. രാത്രികാല കാഴ്ചയ്ക്കുള്ള ഉപകരണങ്ങളിൽ ഇതാണ് ഉപയോഗിക്കുന്നത്.",
+  "explanation_en": "Infrared rays can detect the heat given off by people and animals. Night-vision devices use infrared radiation.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "എക്സ്റേ",
+    "en": "X-rays",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "അൾട്രാവയലറ്റ് വികിരണങ്ങൾ",
+    "en": "Ultraviolet rays",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ഗാമാകിരണങ്ങൾ",
+    "en": "Gamma rays",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഇൻഫ്രാറെഡ് വികിരണങ്ങൾ",
+    "en": "Infrared rays",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 40
+ },
+ {
+  "id": 14944,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "മനുഷ്യരുടെ ക്രോമോസോം സംഖ്യ എത്ര?",
+  "question_en": "What is the number of chromosomes in humans?",
+  "explanation_ml": "മനുഷ്യരിൽ ആകെ 46 ക്രോമോസോമുകൾ (23 ജോഡികൾ) ഉണ്ട്. ഇതിൽ 44 ഓട്ടോസോമുകളും 2 ലിംഗ ക്രോമോസോമുകളുമാണ്.",
+  "explanation_en": "Humans have 46 chromosomes (23 pairs): 44 autosomes and 2 sex chromosomes.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "23 എണ്ണം",
+    "en": "23",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "46 എണ്ണം",
+    "en": "46",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "22 എണ്ണം",
+    "en": "22",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "44 എണ്ണം",
+    "en": "44",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 41
+ },
+ {
+  "id": 14945,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ശാസ്ത്രീയമായി മുയലുകളെ വളർത്തൽ ഏത് പേരിൽ അറിയപ്പെടുന്നു?",
+  "question_en": "What is the scientific rearing of rabbits called?",
+  "explanation_ml": "മുയലുകളെ ശാസ്ത്രീയമായി വളർത്തുന്നതിന് ക്യൂണികൾച്ചർ (cuniculture) എന്നാണ് പറയുന്നത്. എപ്പികൾച്ചർ തേനീച്ച വളർത്തലും പിസികൾച്ചർ മത്സ്യകൃഷിയുമാണ്.",
+  "explanation_en": "Cuniculture is the scientific rearing of rabbits. Apiculture is beekeeping and pisciculture is fish farming.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഹോർട്ടികൾച്ചർ",
+    "en": "Horticulture",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "പിസികൾച്ചർ",
+    "en": "Pisciculture",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "എപ്പികൾച്ചർ",
+    "en": "Apiculture",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ക്യൂണികൾച്ചർ",
+    "en": "Cuniculture",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 42
+ },
+ {
+  "id": 14946,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "മലബാർ ബൊട്ടാണിക്കൽ ഗാർഡൻ (MBG) സ്ഥിതി ചെയ്യുന്നത് ഏത് ജില്ലയിലാണ്?",
+  "question_en": "In which district is the Malabar Botanical Garden located?",
+  "explanation_ml": "മലബാർ ബൊട്ടാണിക്കൽ ഗാർഡൻ കോഴിക്കോട് ജില്ലയിലെ ഒളവണ്ണയിലാണ് സ്ഥിതിചെയ്യുന്നത്.",
+  "explanation_en": "The Malabar Botanical Garden is located at Olavanna in Kozhikode district.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "കോഴിക്കോട്",
+    "en": "Kozhikode",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "മലപ്പുറം",
+    "en": "Malappuram",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "കണ്ണൂർ",
+    "en": "Kannur",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "വയനാട്",
+    "en": "Wayanad",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 43
+ },
+ {
+  "id": 14947,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "താഴെ കൊടുത്തവയിൽ വൈറസ് രോഗം അല്ലാത്തത് ഏത്?",
+  "question_en": "Which of the following is not a viral disease?",
+  "explanation_ml": "കോളറ ബാക്ടീരിയ മൂലമുണ്ടാകുന്ന രോഗമാണ് (Vibrio cholerae). എയ്ഡ്സ്, ചിക്കൻപോക്സ്, ഡെങ്കിപ്പനി എന്നിവ വൈറസ് രോഗങ്ങളാണ്.",
+  "explanation_en": "Cholera is caused by bacteria (Vibrio cholerae). AIDS, chickenpox and dengue are viral diseases.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "എയ്ഡ്സ്",
+    "en": "AIDS",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ചിക്കൻ പോക്സ്",
+    "en": "Chickenpox",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "കോളറ",
+    "en": "Cholera",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ഡെങ്കിപ്പനി",
+    "en": "Dengue",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 44
+ },
+ {
+  "id": 14948,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'ലോക പ്രമേഹ ദിനം' ആചരിക്കുന്നത് എന്ന്?",
+  "question_en": "When is World Diabetes Day observed?",
+  "explanation_ml": "ഇൻസുലിൻ കണ്ടുപിടിച്ച ഫ്രെഡറിക് ബാന്റിംഗിന്റെ ജന്മദിനമായ നവംബർ 14-നാണ് ലോക പ്രമേഹ ദിനം ആചരിക്കുന്നത്.",
+  "explanation_en": "World Diabetes Day is observed on 14 November, the birthday of Frederick Banting, who discovered insulin.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഡിസംബർ 1",
+    "en": "December 1",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഏപ്രിൽ 22",
+    "en": "April 22",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ജൂലൈ 11",
+    "en": "July 11",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "നവംബർ 14",
+    "en": "November 14",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 45
+ },
+ {
+  "id": 14949,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "താഴെ കൊടുത്തവയിൽ വംശനാശം സംഭവിച്ച ജീവിയിനം ഏത്?",
+  "question_en": "Which of the following species is extinct?",
+  "explanation_ml": "ആഫ്രിക്കയിലെ സീബ്രയോട് സാമ്യമുള്ള ക്വാഗ്ഗ എന്ന ജീവി വംശനാശം സംഭവിച്ചാണ്. സിംഹവാലൻ കുരങ്ങ്, വരയാട്, മലബാർ വെരുക് എന്നിവ വംശനാശ ഭീഷണി നേരിടുന്നവയാണ്.",
+  "explanation_en": "The quagga, a zebra-like animal of Africa, is extinct. The lion-tailed macaque, Nilgiri tahr and Malabar civet are endangered.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ക്വാഗ്ഗ",
+    "en": "Quagga",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "സിംഹവാലൻ കുരങ്ങ്",
+    "en": "Lion-tailed macaque",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "വരയാട്",
+    "en": "Nilgiri tahr",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "മലബാർ വെരുക്",
+    "en": "Malabar civet",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 46
+ },
+ {
+  "id": 14950,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'DOTS' എന്ന ചികിത്സാ സംവിധാനം ഏത് രോഗ ചികിത്സക്കുള്ളതാണ്?",
+  "question_en": "The 'DOTS' treatment strategy is for which disease?",
+  "explanation_ml": "ഡയറക്ട്ലി ഒബ്സർവ്ഡ് ട്രീറ്റ്മെന്റ്, ഷോർട്ട് കോഴ്സ് (DOTS) ക്ഷയരോഗ ചികിത്സയ്ക്കുള്ള സംവിധാനമാണ്.",
+  "explanation_en": "DOTS (Directly Observed Treatment, Short Course) is the strategy for treating tuberculosis.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "പോളിയോ",
+    "en": "Polio",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "എബോള",
+    "en": "Ebola",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ക്ഷയം",
+    "en": "Tuberculosis",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ഹീമോഫീലിയ",
+    "en": "Haemophilia",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 47
+ },
+ {
+  "id": 14951,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "കേരളത്തിലെ നാഷണൽ പാർക്കുകൾക്ക് ഉദാഹരണമല്ലാത്തത് ഏത്?",
+  "question_en": "Which of the following is not a national park in Kerala?",
+  "explanation_ml": "ഇരവികുളം, സൈലന്റ് വാലി, ആനമുടിച്ചോല എന്നിവ കേരളത്തിലെ നാഷണൽ പാർക്കുകളാണ്. പേപ്പാറ ഒരു വന്യജീവി സങ്കേതമാണ്, നാഷണൽ പാർക്കല്ല.",
+  "explanation_en": "Eravikulam, Silent Valley and Anamudi Shola are national parks in Kerala. Peppara is a wildlife sanctuary, not a national park.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഇരവികുളം",
+    "en": "Eravikulam",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "പേപ്പാറ",
+    "en": "Peppara",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "സൈലന്റ് വാലി",
+    "en": "Silent Valley",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ആനമുടിച്ചോല",
+    "en": "Anamudi Shola",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 48
+ },
+ {
+  "id": 14952,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "രക്തത്തിലെ കാൽസ്യത്തിന്റെ സാധാരണ തോത് എത്ര?",
+  "question_en": "What is the normal calcium level in blood?",
+  "explanation_ml": "രക്തത്തിലെ കാൽസ്യത്തിന്റെ സാധാരണ അളവ് 100 മില്ലി രക്തത്തിൽ 9 മുതൽ 11 മില്ലിഗ്രാം വരെയാണ്.",
+  "explanation_en": "The normal blood calcium level is 9 to 11 mg per 100 ml of blood.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "9-11 mg/100 ml",
+    "en": "9-11 mg/100 ml",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "90-110 mg/100 ml",
+    "en": "90-110 mg/100 ml",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "80-100 mg/100 ml",
+    "en": "80-100 mg/100 ml",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "15-17 mg/100 ml",
+    "en": "15-17 mg/100 ml",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 49
+ },
+ {
+  "id": 14953,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഭക്ഷണ പദാർത്ഥങ്ങൾ ഇല്ലാതെ വരുമ്പോൾ ആമാശയത്തിൽ ഉൽപാദിപ്പിക്കുന്ന ഹോർമോൺ ഏത്?",
+  "question_en": "Which hormone is produced by the stomach when food is not available?",
+  "explanation_ml": "വിശക്കുമ്പോൾ ആമാശയത്തിൽ നിന്ന് ഉൽപാദിപ്പിക്കുന്ന ഹോർമോണാണ് ഗ്രെലിൻ. ഇത് വിശപ്പ് തോന്നിപ്പിക്കുന്നു.",
+  "explanation_en": "Ghrelin is produced by the stomach when it is empty. It is the 'hunger hormone'.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഗാസ്ട്രിൻ",
+    "en": "Gastrin",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "സെക്രീറ്റിൻ",
+    "en": "Secretin",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "എപിനെഫ്രിൻ",
+    "en": "Epinephrine",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഗ്രെലിൻ",
+    "en": "Ghrelin",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 50
+ },
+ {
+  "id": 14954,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "(−15)³ + (12)³ + (3)³ ന്റെ വിലയെന്ത്?",
+  "question_en": "Find the value of (−15)³ + (12)³ + (3)³.",
+  "explanation_ml": "a + b + c = 0 ആയാൽ a³ + b³ + c³ = 3abc. ഇവിടെ a = −15, b = 12, c = 3; അതിനാൽ വില = 3 × (−15) × 12 × 3 = −1620.",
+  "explanation_en": "If a + b + c = 0, then a³ + b³ + c³ = 3abc. Here a = −15, b = 12, c = 3, so the value is 3 × (−15) × 12 × 3 = −1620.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "−1620",
+    "en": "−1620",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "0",
+    "en": "0",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "−360",
+    "en": "−360",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "1430",
+    "en": "1430",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 51
+ },
+ {
+  "id": 14955,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു പ്രത്യേക കോഡ് ഭാഷയിൽ MALE എന്നത് 7512 എന്നും HAM എന്നത് 216 എന്നും കോഡ് ചെയ്യിരിക്കുന്നു. ഇതേ രീതിയിൽ HALL എന്നത് എങ്ങനെ കോഡ് ചെയ്യാം?",
+  "question_en": "In a certain code, MALE is written as 7512 and HAM as 216. How is HALL written in that code?",
+  "explanation_ml": "വാക്ക് വലത്തുനിന്ന് ഇടത്തോട്ട് എഴുതി ഓരോ അക്ഷരത്തിനും കോഡ് നൽകുന്നു: E → 7, L → 5, A → 1, M → 2, H → 6. MALE → ELAM → 7512; HAM → MAH → 216; HALL → LLAH → 5516.",
+  "explanation_en": "Write the word in reverse and give each letter its digit code: E → 7, L → 5, A → 1, M → 2, H → 6. MALE → ELAM → 7512; HAM → MAH → 216; HALL → LLAH → 5516.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "6155",
+    "en": "6155",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "6551",
+    "en": "6551",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "5516",
+    "en": "5516",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "5615",
+    "en": "5615",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 52
+ },
+ {
+  "id": 14956,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "200 നും 500 നും ഇടയ്ക്ക് 3 കൊണ്ട് ഹരിക്കുമ്പോൾ ശിഷ്ടം 1 വരുന്ന എത്ര സംഖ്യകൾ ഉണ്ട്?",
+  "question_en": "How many numbers between 200 and 500 leave a remainder 1 when divided by 3?",
+  "explanation_ml": "സംഖ്യകൾ: 202, 205, 208, ..., 499. ഇത് 3 എന്ന സംഭേദ്യമുള്ള സമാന്തര ശ്രേണിയാണ്. എണ്ണം = ((499 − 202) / 3) + 1 = 99 + 1 = 100.",
+  "explanation_en": "The numbers are 202, 205, 208, ..., 499 (an arithmetic sequence with common difference 3). Count = ((499 − 202) / 3) + 1 = 99 + 1 = 100.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "102",
+    "en": "102",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "104",
+    "en": "104",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "100",
+    "en": "100",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "99",
+    "en": "99",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 53
+ },
+ {
+  "id": 14957,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "75 രൂപയ്ക്ക് ഒരു സാധനം വിറ്റപ്പോൾ വാങ്ങിയ വില തന്നെ ലാഭശതമാനമായി കിട്ടിയെങ്കിൽ വാങ്ങിയ വിലയെത്ര?",
+  "question_en": "An article is sold for Rs 75. If the profit percentage equals the cost price (in rupees), what is the cost price?",
+  "explanation_ml": "വാങ്ങിയ വില x എന്നെടുക്കുക. ലാഭശതമാനം = x ആണ്. അതായത് വിൽപ്പന വില = x + x²/100 = 75 → x² + 100x − 7500 = 0 → x = 50. അതിനാൽ വാങ്ങിയ വില 50 രൂപ (ലാഭം 25 രൂപ, 50%).",
+  "explanation_en": "Let the cost price be x. The profit percentage is x, so selling price = x + x²/100 = 75 → x² + 100x − 7500 = 0 → x = 50. The cost price is Rs 50 (profit Rs 25, i.e. 50%).",
+  "options": [
+   {
+    "label": "A",
+    "ml": "40",
+    "en": "40",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "75",
+    "en": "75",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "45",
+    "en": "45",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "50",
+    "en": "50",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 54
+ },
+ {
+  "id": 14958,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു സംഖ്യയുടെ ⅓ അതേ സംഖ്യയുടെ ½ നേക്കാൾ 20 കുറവാണ്. ഈ സംഖ്യയുടെ 70% എത്രയാണ്?",
+  "question_en": "One-third of a number is 20 less than half of the same number. What is 70% of the number?",
+  "explanation_ml": "x/3 = x/2 − 20 → 20 = x/2 − x/3 = x/6 → x = 120. 120-ന്റെ 70% = 84.",
+  "explanation_en": "x/3 = x/2 − 20 → x/6 = 20 → x = 120. 70% of 120 = 84.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "120",
+    "en": "120",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "84",
+    "en": "84",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "80",
+    "en": "80",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "94",
+    "en": "94",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 55
+ },
+ {
+  "id": 14959,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "9 − 5 ÷ (8 − 3) × 2 + 6 ന്റെ വിലയെത്ര?",
+  "question_en": "Find the value of 9 − 5 ÷ (8 − 3) × 2 + 6.",
+  "explanation_ml": "BODMAS പ്രകാരം: 8 − 3 = 5; 5 ÷ 5 = 1; 1 × 2 = 2; 9 − 2 + 6 = 13.",
+  "explanation_en": "By BODMAS: 8 − 3 = 5; 5 ÷ 5 = 1; 1 × 2 = 2; 9 − 2 + 6 = 13.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "13",
+    "en": "13",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "4",
+    "en": "4",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "¼",
+    "en": "¼",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഇവയൊന്നുമല്ല",
+    "en": "None of these",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 56
+ },
+ {
+  "id": 14960,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "x = yᵃ, y = zᵇ, z = xᶜ ആയാൽ abc യുടെ വിലയെന്ത്?",
+  "question_en": "If x = yᵃ, y = zᵇ and z = xᶜ, what is the value of abc?",
+  "explanation_ml": "x = yᵃ = (zᵇ)ᵃ = z^(ab) = (xᶜ)^(ab) = x^(abc). അതിനാൽ abc = 1.",
+  "explanation_en": "x = yᵃ = (zᵇ)ᵃ = z^(ab) = (xᶜ)^(ab) = x^(abc). Hence abc = 1.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "0",
+    "en": "0",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "1",
+    "en": "1",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "½",
+    "en": "½",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഇവയൊന്നുമല്ല",
+    "en": "None of these",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 57
+ },
+ {
+  "id": 14961,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "രണ്ട് സംഖ്യകളിൽ ഒന്നാമത്തെതിന്റെ ¼ രണ്ടാമത്തെ സംഖ്യയോട് കൂട്ടിയപ്പോൾ രണ്ടാമത്തെ സംഖ്യയുടെ മൂന്നിരട്ടി കിട്ടി. ഒന്നാമത്തെ സംഖ്യയും രണ്ടാമത്തെ സംഖ്യയും തമ്മിലുള്ള അംശബന്ധം എത്ര?",
+  "question_en": "One-fourth of the first of two numbers added to the second gives three times the second. What is the ratio of the first number to the second?",
+  "explanation_ml": "a/4 + b = 3b → a/4 = 2b → a = 8b → a:b = 8:1.",
+  "explanation_en": "a/4 + b = 3b → a/4 = 2b → a = 8b, so a:b = 8:1.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "8:1",
+    "en": "8:1",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "1:8",
+    "en": "1:8",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "4:1",
+    "en": "4:1",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "16:1",
+    "en": "16:1",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 58
+ },
+ {
+  "id": 14962,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "1, 4, 7, 8, 13, 12, 9, ___ അടുത്ത സംഖ്യ ഏതാണ്?",
+  "question_en": "Find the next number: 1, 4, 7, 8, 13, 12, 9, ___",
+  "explanation_ml": "തുടർച്ചയായ വ്യത്യാസങ്ങൾ: +3, +3, +1, +5, −1, −3, ... ഒറ്റസ്ഥാന വ്യത്യാസങ്ങൾ (3, 1, −1, −3) 2 വീതം കുറയുന്നു; ഇരട്ടസ്ഥാന വ്യത്യാസങ്ങൾ (3, 5, ...) 2 വീതം കൂടുന്നു. അടുത്ത വ്യത്യാസം +7 → 9 + 7 = 16.",
+  "explanation_en": "The consecutive differences are +3, +3, +1, +5, −1, −3, ... The odd-position differences (3, 1, −1, −3) decrease by 2 and the even-position ones (3, 5, ...) increase by 2. The next difference is +7, so 9 + 7 = 16.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "22",
+    "en": "22",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "18",
+    "en": "18",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "16",
+    "en": "16",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "20",
+    "en": "20",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 59
+ },
+ {
+  "id": 14963,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു സമചതുരത്തിനും സമഭുജത്രികോണത്തിനും ഒരേ ചുറ്റളവാണ്. സമചതുരത്തിന്റെ വികർണ്ണത്തിന്റെ നീളം 12√2 സെ.മീ. ആണെങ്കിൽ സമഭുജത്രികോണത്തിന്റെ പരപ്പളവ് എത്രയാണ്?",
+  "question_en": "A square and an equilateral triangle have the same perimeter. If the diagonal of the square is 12√2 cm, what is the area of the equilateral triangle?",
+  "explanation_ml": "വികർണ്ണം = a√2 = 12√2 → വശം a = 12, ചുറ്റളവ് = 48. ത്രികോണത്തിന്റെ വശം = 48/3 = 16. പരപ്പളവ് = (√3/4) × 16² = 64√3 ച.സെ.മീ.",
+  "explanation_en": "Diagonal = a√2 = 12√2, so side a = 12 and perimeter = 48. Triangle side = 48/3 = 16. Area = (√3/4) × 16² = 64√3 cm².",
+  "options": [
+   {
+    "label": "A",
+    "ml": "24√3",
+    "en": "24√3",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "64√3",
+    "en": "64√3",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "64√2",
+    "en": "64√2",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "32√2",
+    "en": "32√2",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 60
+ },
+ {
+  "id": 14964,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ആനന്ദ് തന്റെ താമസസ്ഥലത്ത് നിന്ന് പടിഞ്ഞാറോട്ട് നടക്കുവാൻ തുടങ്ങി. 8 കി.മീ. കഴിഞ്ഞപ്പോൾ അയാൾ 90° ഇടത്തോട്ട് തിരിഞ്ഞ് 6 കി.മീ. നടന്നു. ഇപ്പോൾ ആനന്ദ് തന്റെ താമസസ്ഥലത്ത് നിന്നും എത്ര അകലത്തിലാണ്?",
+  "question_en": "Anand starts walking west from his house. After 8 km he turns 90° left and walks 6 km. How far and in which direction is he from his house now?",
+  "explanation_ml": "പടിഞ്ഞാറോട്ട് 8 കി.മീ., പിന്നെ ഇടത്തോട്ട് (തെക്കോട്ട്) 6 കി.മീ. അകലം = √(8² + 6²) = 10 കി.മീ. ദിശ തെക്ക്.",
+  "explanation_en": "He goes 8 km west, then 6 km left (south). Distance = √(8² + 6²) = 10 km, towards south.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "14 km തെക്ക്",
+    "en": "14 km south",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "2 km വടക്ക്",
+    "en": "2 km north",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "14 km വടക്ക്",
+    "en": "14 km north",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "10 km തെക്ക്",
+    "en": "10 km south",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 61
+ },
+ {
+  "id": 14965,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "12.20 ന് ഒരു ക്ലോക്കിലെ മണിക്കൂർ സൂചിക്കും മിനിറ്റ് സൂചിക്കും ഇടയിലുള്ള കോണളവ് എത്രയായിരിക്കും?",
+  "question_en": "What is the angle between the hour hand and the minute hand of a clock at 12.20?",
+  "explanation_ml": "മിനിറ്റ് സൂചി 4-ൽ ആണ് → 120°. മണിക്കൂർ സൂചി 20 മിനിറ്റിൽ 10° നീങ്ങി. കോൺ = 120° − 10° = 110°.",
+  "explanation_en": "The minute hand is at 4 (120°). The hour hand moves 10° in 20 minutes. Angle = 120° − 10° = 110°.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "120°",
+    "en": "120°",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "10°",
+    "en": "10°",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "108½°",
+    "en": "108½°",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "110°",
+    "en": "110°",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 62
+ },
+ {
+  "id": 14966,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു പരീക്ഷ എഴുതിയവരിൽ 300 പേർ ആൺകുട്ടികളും 700 പേർ പെൺകുട്ടികളുമാണ്. ആൺകുട്ടികളിൽ 40% പേരും പെൺകുട്ടികളിൽ 60% പേരും പരീക്ഷയിൽ വിജയിച്ചുവെങ്കിൽ പരീക്ഷയിൽ എത്ര ശതമാനം കുട്ടികൾ തോറ്റു?",
+  "question_en": "In an exam, 300 boys and 700 girls appeared. 40% of the boys and 60% of the girls passed. What percentage of students failed the exam?",
+  "explanation_ml": "ആകെ = 1000. വിജയിച്ച ആൺകുട്ടികൾ = 120, പെൺകുട്ടികൾ = 420. ആകെ വിജയം = 540 (54%). തോറ്റവർ = 46%.",
+  "explanation_en": "Total = 1000. Boys passed = 120, girls passed = 420, total passed = 540 (54%). Failed = 46%.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "54%",
+    "en": "54%",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "42%",
+    "en": "42%",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "46%",
+    "en": "46%",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "52%",
+    "en": "52%",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 63
+ },
+ {
+  "id": 14967,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "2004 ജനുവരി 1 വ്യാഴാഴ്ച ആയാൽ 2010 ജനുവരി 1 ആഴ്ചയിലെ ഏത് ദിവസമാണ്?",
+  "question_en": "If 1 January 2004 was a Thursday, what day of the week was 1 January 2010?",
+  "explanation_ml": "2004 മുതൽ 2009 വരെ 6 വർഷം: 366 + 365 + 365 + 365 + 366 + 365 = 2192 ദിവസം. 2192 ÷ 7 ശിഷ്ടം 1. വ്യാഴാഴ്ച + 1 = വെള്ളി.",
+  "explanation_en": "From 2004 to 2009 there are 6 years: 366 + 365 + 365 + 365 + 366 + 365 = 2192 days. 2192 ÷ 7 leaves remainder 1. Thursday + 1 = Friday.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "വെള്ളി",
+    "en": "Friday",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "ബുധൻ",
+    "en": "Wednesday",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ശനി",
+    "en": "Saturday",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "വ്യാഴം",
+    "en": "Thursday",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 64
+ },
+ {
+  "id": 14968,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "വാർഷികമായി കൂട്ടുപലിശ കണക്കാക്കുന്ന ഒരു ബാങ്കിൽ റീത്ത ഒരു തുക നിക്ഷേപിക്കുന്നു. 6 വർഷം കഴിഞ്ഞ് പരിശോധിച്ചപ്പോൾ ഇത് 6,500 രൂപ ആയതായി കണ്ടു. പിന്നീട് 2 വർഷം കഴിഞ്ഞ് നോക്കിയപ്പോൾ ഇത് 7,800 രൂപ ആയതായി കണ്ടു. എങ്കിൽ 10 വർഷം കഴിഞ്ഞ് ഇത് എത്ര രൂപയാകും?",
+  "question_en": "Reetha deposits an amount in a bank that pays compound interest annually. After 6 years it is Rs 6,500 and after 2 more years it is Rs 7,800. What will it be after 10 years?",
+  "explanation_ml": "2 വർഷത്തിൽ തുക 6500-ൽ നിന്ന് 7800 ആയി; അതായത് 1.2 മടങ്ങ്. അടുത്ത 2 വർഷത്തിനും അതേ 1.2 മടങ്ങ് ബാധകം. 10 വർഷത്തിനുശേഷം = 7800 × 1.2 = 9,360 രൂപ.",
+  "explanation_en": "The amount grows from Rs 6,500 to Rs 7,800 in 2 years (a factor of 1.2). The same factor applies to the next 2 years. After 10 years = 7800 × 1.2 = Rs 9,360.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "9,100",
+    "en": "9,100",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "9,260",
+    "en": "9,260",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "9,360",
+    "en": "9,360",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "9,200",
+    "en": "9,200",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 65
+ },
+ {
+  "id": 14969,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "LOGIC : BHFNK :: CLERK : ?",
+  "question_en": "LOGIC : BHFNK :: CLERK : ?",
+  "explanation_ml": "വാക്ക് വിപരീതമാക്കി ഓരോ അക്ഷരത്തിൽ നിന്നും ഒന്ന് കുറയ്ക്കുന്നു. LOGIC → CIGOL → BHFNK. CLERK → KRELC → JQDKB.",
+  "explanation_en": "Reverse the word and move each letter one step back. LOGIC → CIGOL → BHFNK; CLERK → KRELC → JQDKB.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "BMFSL",
+    "en": "BMFSL",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "BKDQJ",
+    "en": "BKDQJ",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ENGTM",
+    "en": "ENGTM",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "JQDKB",
+    "en": "JQDKB",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 66
+ },
+ {
+  "id": 14970,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'A' യും 'B' യും കൂടി 18 ദിവസങ്ങൾ കൊണ്ട് തീർക്കുന്ന ഒരു ജോലി 'B' യും 'C' യും കൂടി 24 ദിവസങ്ങൾ കൊണ്ടും 'A' യും 'C' യും കൂടി 36 ദിവസങ്ങൾ കൊണ്ടും തീർക്കും. എങ്കിൽ, 'C' ഒറ്റയ്ക്ക് ഈ ജോലി തീർക്കാൻ എത്ര ദിവസങ്ങൾ എടുക്കും?",
+  "question_en": "A and B finish a work in 18 days, B and C in 24 days, and A and C in 36 days. How many days will C alone take to finish the work?",
+  "explanation_ml": "1/A + 1/B = 1/18, 1/B + 1/C = 1/24, 1/A + 1/C = 1/36. രണ്ടുതവണ കൂട്ടിയാൽ 2(1/A + 1/B + 1/C) = 1/18 + 1/24 + 1/36 = 1/8 → 1/A + 1/B + 1/C = 1/16. അതിനാൽ 1/C = 1/16 − 1/18 = 1/144 → C = 144 ദിവസം.",
+  "explanation_en": "1/A + 1/B = 1/18, 1/B + 1/C = 1/24, 1/A + 1/C = 1/36. Adding these twice gives 2(1/A + 1/B + 1/C) = 1/8, so the three together do 1/16 per day. Then 1/C = 1/16 − 1/18 = 1/144, so C alone takes 144 days.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "144",
+    "en": "144",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "72",
+    "en": "72",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "36",
+    "en": "36",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "108",
+    "en": "108",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 67
+ },
+ {
+  "id": 14971,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "താഴെ തന്നിരിക്കുന്ന സംഖ്യകളിൽ ഒറ്റയാനെ കണ്ടെത്തുക. 101, 103, 105, 107, 109",
+  "question_en": "Find the odd one out: 101, 103, 105, 107, 109",
+  "explanation_ml": "101, 103, 107, 109 എന്നിവ അഭാജ്യ സംഖ്യകളാണ്. 105 അഭാജ്യമല്ല (3, 5, 7 കൊണ്ട് ഹരിക്കാം).",
+  "explanation_en": "101, 103, 107 and 109 are prime numbers. 105 is not prime (it is divisible by 3, 5 and 7).",
+  "options": [
+   {
+    "label": "A",
+    "ml": "103",
+    "en": "103",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "105",
+    "en": "105",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "107",
+    "en": "107",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "109",
+    "en": "109",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 68
+ },
+ {
+  "id": 14972,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു കാർ, യാത്രയുടെ ആദ്യ ⅓ ഭാഗം 10 കി.മീ./മണിക്കൂർ വേഗതയിലും അടുത്ത ⅓ ഭാഗം 20 കി.മീ./മണിക്കൂർ വേഗതയിലും അവസാന ⅓ ഭാഗം 60 കി.മീ./മണിക്കൂർ വേഗതയിലും സഞ്ചരിക്കുന്നു. യാത്രയുടെ ശരാശരി വേഗത എത്രയാണ്?",
+  "question_en": "A car covers the first 1/3 of a journey at 10 km/h, the next 1/3 at 20 km/h and the last 1/3 at 60 km/h. What is the average speed of the journey?",
+  "explanation_ml": "ശരാശരി വേഗത = 3 / (1/10 + 1/20 + 1/60) = 3 / (10/60) = 18 കി.മീ./മണിക്കൂർ.",
+  "explanation_en": "Average speed = 3 / (1/10 + 1/20 + 1/60) = 3 / (10/60) = 18 km/h.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "30 km/hr",
+    "en": "30 km/hr",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "45 km/hr",
+    "en": "45 km/hr",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "40 km/hr",
+    "en": "40 km/hr",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "18 km/hr",
+    "en": "18 km/hr",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 69
+ },
+ {
+  "id": 14973,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു കൂട്ടത്തിൽ മുൻനിരയിൽ നിന്ന് 'A' യുടെ സ്ഥാനം 15-ാമത്തും, പിന്നിൽ നിന്ന് 30-ാമത്തും ആണ്. ആ കൂട്ടത്തിൽ ആകെ എത്ര പേർ ഉണ്ട്?",
+  "question_en": "In a group, A is 15th from the front and 30th from the back. How many people are there in the group?",
+  "explanation_ml": "ആകെ = മുൻനിര സ്ഥാനം + പിൻനിര സ്ഥാനം − 1 = 15 + 30 − 1 = 44.",
+  "explanation_en": "Total = position from the front + position from the back − 1 = 15 + 30 − 1 = 44.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "44",
+    "en": "44",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "45",
+    "en": "45",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "46",
+    "en": "46",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "43",
+    "en": "43",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 70
+ },
+ {
+  "id": 14974,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "He has been working there ___ 1998.",
+  "question_en": "He has been working there ___ 1998.",
+  "explanation_ml": "'1998' ഒരു നിർദ്ദിഷ്ട സമയബിന്ദുവാണ്; present perfect continuous-നൊപ്പം 'since' ഉപയോഗിക്കുന്നു. 'for' ദൈർഘ്യത്തിനൊപ്പം വരുന്നു.",
+  "explanation_en": "1998 is a point in time. With the present perfect continuous tense we use 'since' for a point in time and 'for' for a duration.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "from",
+    "en": "from",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "till",
+    "en": "till",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "since",
+    "en": "since",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "before",
+    "en": "before",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 71
+ },
+ {
+  "id": 14975,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "He is married ___",
+  "question_en": "He is married ___",
+  "explanation_ml": "'Married' എന്നതിനുശേഷം 'to' ആണ് വരുന്നത്: He is married to my sister.",
+  "explanation_en": "The correct preposition after 'married' is 'to': He is married to my sister.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "my sister",
+    "en": "my sister",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "to my sister",
+    "en": "to my sister",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "with my sister",
+    "en": "with my sister",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "none of these",
+    "en": "none of these",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 72
+ },
+ {
+  "id": 14976,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "Hardly ___ see the picture.",
+  "question_en": "Hardly ___ see the picture.",
+  "explanation_ml": "'Hardly' എന്ന നിഷേധാർത്ഥ വാക്കിനുശേഷം വാക്യത്തിൽ വീണ്ടും നിഷേധം വരരുത്; സഹായകക്രിയ ആദ്യം വരുന്ന രൂപമാണ് ശരി: Hardly can I see the picture.",
+  "explanation_en": "After the negative word 'hardly' no second negative is used, and the auxiliary comes first: 'Hardly can I see the picture.'",
+  "options": [
+   {
+    "label": "A",
+    "ml": "I am",
+    "en": "I am",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "can't I",
+    "en": "can't I",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "can I",
+    "en": "can I",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "I could",
+    "en": "I could",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 73
+ },
+ {
+  "id": 14977,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "You will not pass unless ___",
+  "question_en": "You will not pass unless ___",
+  "explanation_ml": "'Unless' എന്നത് 'if not' എന്നർത്ഥം; അതിനാൽ അതിനുശേഷം നിഷേധരൂപം വരരുത്. You will not pass unless you work hard.",
+  "explanation_en": "'Unless' means 'if not', so the clause after it is positive: 'You will not pass unless you work hard.'",
+  "options": [
+   {
+    "label": "A",
+    "ml": "You do not work hard",
+    "en": "You do not work hard",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "You work hard",
+    "en": "You work hard",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "You will work hard",
+    "en": "You will work hard",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "You will not work hard",
+    "en": "You will not work hard",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 74
+ },
+ {
+  "id": 14978,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "They moved to a bigger house ___ they might live more comfortably.",
+  "question_en": "They moved to a bigger house ___ they might live more comfortably.",
+  "explanation_ml": "ഉദ്ദേശ്യം പ്രകടിപ്പിക്കാൻ 'so that' ഉപയോഗിക്കുന്നു: ... so that they might live more comfortably.",
+  "explanation_en": "'So that' expresses purpose: they moved so that they might live more comfortably.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "so that",
+    "en": "so that",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "in case",
+    "en": "in case",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "as if",
+    "en": "as if",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "as long as",
+    "en": "as long as",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 75
+ },
+ {
+  "id": 14979,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "If Rahul played well ___",
+  "question_en": "If Rahul played well ___",
+  "explanation_ml": "രണ്ടാം കണ്ടീഷണൽ (if + past tense) ആയതിനാൽ മുഖ്യവാക്യത്തിൽ 'would + verb' വരുന്നു: If Rahul played well, he would win the match.",
+  "explanation_en": "This is a second conditional (if + past tense), so the main clause takes 'would + verb': If Rahul played well, he would win the match.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "He will win the match",
+    "en": "He will win the match",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "He wins the match",
+    "en": "He wins the match",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "He would win the match",
+    "en": "He would win the match",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "He would have won the match",
+    "en": "He would have won the match",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 76
+ },
+ {
+  "id": 14980,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "You will tell me how you trained your dog, ___?",
+  "question_en": "You will tell me how you trained your dog, ___?",
+  "explanation_ml": "മുഖ്യവാക്യം 'You will...' എന്ന ധനരൂപമാണ്; അതിനാൽ ടാഗ് ചോദ്യം നിഷേധരൂപമായ 'won't you?' ആണ്.",
+  "explanation_en": "The main clause 'You will...' is positive, so the question tag is negative: 'won't you?'",
+  "options": [
+   {
+    "label": "A",
+    "ml": "Did you?",
+    "en": "Did you?",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "Will you?",
+    "en": "Will you?",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "Don't you?",
+    "en": "Don't you?",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "Won't you?",
+    "en": "Won't you?",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 78
+ },
+ {
+  "id": 14981,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'Affable' means",
+  "question_en": "'Affable' means",
+  "explanation_ml": "'Affable' എന്നാൽ സൗഹൃദപൂർണ്ണനും എളുപ്പം സംസാരിക്കാവുന്നവനുമാണ് — Friendly.",
+  "explanation_en": "'Affable' means friendly and easy to talk to.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "Friendly",
+    "en": "Friendly",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "Helpful",
+    "en": "Helpful",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "Cheerful",
+    "en": "Cheerful",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "Disgusting",
+    "en": "Disgusting",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 79
+ },
+ {
+  "id": 14982,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "The opposite of 'disseminate' is",
+  "question_en": "The opposite of 'disseminate' is",
+  "explanation_ml": "'Disseminate' എന്നാൽ വ്യാപിപ്പിക്കുക / പ്രചരിപ്പിക്കുക. അതിന്റെ വിപരീതം 'withhold' (തടഞ്ഞുവയ്ക്കുക) ആണ്.",
+  "explanation_en": "'Disseminate' means to spread or distribute. Its opposite is 'withhold'.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "Broadcast",
+    "en": "Broadcast",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "Withhold",
+    "en": "Withhold",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "Convey",
+    "en": "Convey",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "Agree",
+    "en": "Agree",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 80
+ },
+ {
+  "id": 14983,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "One who is neither intelligent nor dull is called",
+  "question_en": "One who is neither intelligent nor dull is called",
+  "explanation_ml": "അത്ര മികച്ചതല്ലാത്ത, ശരാശരി നിലവാരമുള്ള ആളിനെ 'mediocre' എന്ന് വിളിക്കുന്നു.",
+  "explanation_en": "A person of only average ability, neither very intelligent nor dull, is called 'mediocre'.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "Genius",
+    "en": "Genius",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "Veteran",
+    "en": "Veteran",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "Mediocre",
+    "en": "Mediocre",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "Meticulous",
+    "en": "Meticulous",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 81
+ },
+ {
+  "id": 14984,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "What is a 'black sheep'?",
+  "question_en": "What is a 'black sheep'?",
+  "explanation_ml": "'Black sheep' എന്ന ശൈലി കുടുംബത്തിലോ സമൂഹത്തിലോ അപകീർത്തിക്കരനായ ഒരാളെ സൂചിപ്പിക്കുന്നു.",
+  "explanation_en": "The idiom 'black sheep' means a disreputable member of a family or a group.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "A person who looks after a sheep",
+    "en": "A person who looks after a sheep",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "A goat black in colour",
+    "en": "A goat black in colour",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "An intelligent person",
+    "en": "An intelligent person",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "A disreputable member of a family or a group",
+    "en": "A disreputable member of a family or a group",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 82
+ },
+ {
+  "id": 14985,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "The pen is mightier than",
+  "question_en": "The pen is mightier than",
+  "explanation_ml": "പ്രസിദ്ധമായ പഴഞ്ചൊല്ലാണ് 'The pen is mightier than the sword' — തൂലിക വാളിനേക്കാൾ ശക്തിയുള്ളതാണ്.",
+  "explanation_en": "The famous proverb is 'The pen is mightier than the sword.'",
+  "options": [
+   {
+    "label": "A",
+    "ml": "A paper",
+    "en": "A paper",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "The sword",
+    "en": "The sword",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "Wealth",
+    "en": "Wealth",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "A speech",
+    "en": "A speech",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 83
+ },
+ {
+  "id": 14986,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "The doctor gave him an injection to ___ the temperature.",
+  "question_en": "The doctor gave him an injection to ___ the temperature.",
+  "explanation_ml": "താപനില കുറയ്ക്കുക എന്ന അർത്ഥത്തിൽ 'bring down' ആണ് ശരിയായ പ്രയോഗം.",
+  "explanation_en": "'Bring down' means to reduce; the doctor gave an injection to bring down the temperature.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "put down",
+    "en": "put down",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "get down",
+    "en": "get down",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "bring down",
+    "en": "bring down",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "pull down",
+    "en": "pull down",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 84
+ },
+ {
+  "id": 14987,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "The new manager has ___ many changes.",
+  "question_en": "The new manager has ___ many changes.",
+  "explanation_ml": "'Bring about' എന്നാൽ സംഭവിപ്പിക്കുക / വരുത്തുക. പുതിയ മാനേജർ പല മാറ്റങ്ങളും വരുത്തി.",
+  "explanation_en": "'Bring about' means to cause or produce: the new manager has brought about many changes.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "brought about",
+    "en": "brought about",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "brought round",
+    "en": "brought round",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "brought up",
+    "en": "brought up",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "brought off",
+    "en": "brought off",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 85
+ },
+ {
+  "id": 14988,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "Which of the following is grammatically correct?",
+  "question_en": "Which of the following is grammatically correct?",
+  "explanation_ml": "'Yesterday' എന്ന ഭൂതകാല സൂചകത്തോടൊപ്പം simple past tense ആണ് ശരി: I went to Delhi yesterday.",
+  "explanation_en": "With the past time marker 'yesterday', the simple past tense is correct: 'I went to Delhi yesterday.'",
+  "options": [
+   {
+    "label": "A",
+    "ml": "I have gone to Delhi yesterday",
+    "en": "I have gone to Delhi yesterday",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "I has gone to Delhi yesterday",
+    "en": "I has gone to Delhi yesterday",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "I went to Delhi yesterday",
+    "en": "I went to Delhi yesterday",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "I have went to Delhi yesterday",
+    "en": "I have went to Delhi yesterday",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 86
+ },
+ {
+  "id": 14989,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "Choose the correct word",
+  "question_en": "Choose the correct word",
+  "explanation_ml": "അർത്ഥം: പകരുന്ന (രോഗം). ശരിയായ അക്ഷരവിന്യാസം 'contagious'.",
+  "explanation_en": "'Contagious' (spreading by contact) is the correctly spelt word.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "Contagious",
+    "en": "Contagious",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "Contaieus",
+    "en": "Contaieus",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "Contegious",
+    "en": "Contegious",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "Contagiaus",
+    "en": "Contagiaus",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 87
+ },
+ {
+  "id": 14990,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "Write the passive voice of 'Brutus stabbed Caesar'",
+  "question_en": "Write the passive voice of 'Brutus stabbed Caesar'",
+  "explanation_ml": "ഭൂതകാലത്തിലെ active വാക്യത്തിന്റെ passive രൂപം: was + past participle → 'Caesar was stabbed by Brutus'.",
+  "explanation_en": "The passive form of the simple past is was/were + past participle: 'Caesar was stabbed by Brutus.'",
+  "options": [
+   {
+    "label": "A",
+    "ml": "Caesar is stabbed by Brutus",
+    "en": "Caesar is stabbed by Brutus",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "Caesar was stabbed by Brutus",
+    "en": "Caesar was stabbed by Brutus",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "Caesar has stabbed by Brutus",
+    "en": "Caesar has stabbed by Brutus",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "Caesar had stabbed by Brutus",
+    "en": "Caesar had stabbed by Brutus",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 88
+ },
+ {
+  "id": 14991,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "Which one of the following is the opposite of the word 'demolish'?",
+  "question_en": "Which one of the following is the opposite of the word 'demolish'?",
+  "explanation_ml": "'Demolish' എന്നാൽ പൊളിക്കുക. അതിന്റെ വിപരീതം 'erect' (പണിയുക) ആണ്.",
+  "explanation_en": "'Demolish' means to pull down or destroy. Its opposite is 'erect' (to build).",
+  "options": [
+   {
+    "label": "A",
+    "ml": "Devastate",
+    "en": "Devastate",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "Raze",
+    "en": "Raze",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "Erect",
+    "en": "Erect",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "Ruin",
+    "en": "Ruin",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 89
+ },
+ {
+  "id": 14992,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "I am always ___ trouble with my neighbours.",
+  "question_en": "I am always ___ trouble with my neighbours.",
+  "explanation_ml": "'am' എന്നതിനുശേഷം '-ing' രൂപമാണ് വരുന്നത്; 'in' ഇല്ലാതെയുള്ള ഈ പ്രയോഗത്തിൽ 'having' ആണ് ഔദ്യോഗിക കീ പ്രകാരം ശരി.",
+  "explanation_en": "After 'am', the -ing form follows; as per the official key, 'having' is the answer.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "has",
+    "en": "has",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "had",
+    "en": "had",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "being",
+    "en": "being",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "having",
+    "en": "having",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 90
+ },
+ {
+  "id": 14993,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'മനുഷ്യനെ' – ഇവിടെയുള്ള വിഭക്തിയേത്?",
+  "question_en": "Which case is the word 'manushyane' (മനുഷ്യനെ) in?",
+  "explanation_ml": "'മനുഷ്യൻ + എ' എന്ന രൂപത്തിൽ ചേർച്ചാ പ്രത്യയം ചേർന്ന 'മനുഷ്യനെ' പ്രതിഗ്രാഹികാ വിഭക്തിയാണ്. കർമ്മത്തെ സൂചിപ്പിക്കുന്ന വിഭക്തിയാണിത്.",
+  "explanation_en": "'Manushyane' takes the accusative ending '-e'. The accusative case marks the object of the verb.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "സംയോജിക",
+    "en": "Conjunctive case",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഉദ്ദേശിക",
+    "en": "Dative case",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "പ്രതിഗ്രാഹിക",
+    "en": "Accusative case",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ആധാരിക",
+    "en": "Locative case",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 91
+ },
+ {
+  "id": 14994,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'കണ്ണീർ' – സന്ധിയേത്?",
+  "question_en": "Which sandhi joins the words to form 'kanneer' (കണ്ണീർ)?",
+  "explanation_ml": "കൺ + നീർ → കണ്ണീർ. 'ൻ' എന്നത് 'ണ്ണ' ആയി മാറുന്നതിനാൽ ഇത് ആദേശസന്ധിയാണ്.",
+  "explanation_en": "'Kan' + 'neer' becomes 'kanneer': 'n' changes into 'nn'. Because one letter is replaced by another, it is Adesha sandhi.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ആദേശസന്ധി",
+    "en": "Adesha sandhi (substitution)",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "ലോപസന്ധി",
+    "en": "Lopa sandhi (elision)",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ദ്വിത്വസന്ധി",
+    "en": "Dvitva sandhi (doubling)",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ആഗമസന്ധി",
+    "en": "Agama sandhi (insertion)",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 92
+ },
+ {
+  "id": 14995,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ശരിയായ പദമേത്?",
+  "question_en": "Which is the correct word?",
+  "explanation_ml": "അന്തഃ + ഛിദ്രം = അന്തശ്ഛിദ്രം. വിസർഗത്തിന് പകരം ശ് വരുന്ന രൂപമാണ് ശരി. A, D എന്നീ ഓപ്ഷനുകൾ അക്ഷരരൂപത്തിൽ സമാനമായി കാണപ്പെടുന്നു; ഔദ്യോഗിക കീ പ്രകാരം ഉത്തരം C.",
+  "explanation_en": "'Anthah' + 'chidram' becomes 'Anthashchidram' (visarga changes to 'sh'). Options A and D look similar; the official key gives C.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "അന്തശ്‍ഛിദ്രം",
+    "en": "Anthashchidram (joined form)",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "അന്തച്ഛിദ്രം",
+    "en": "Anthachchidram",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "അന്തശ്ഛിദ്രം",
+    "en": "Anthashchidram",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "അന്തച്‍ഛിദ്രം",
+    "en": "Anthachchidram (joined form)",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 94
+ },
+ {
+  "id": 14996,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'കാചം' – ശരിയായ അർത്ഥമേത്?",
+  "question_en": "What is the correct meaning of 'kacham'?",
+  "explanation_ml": "'കാചം' എന്നാൽ കണ്ണാടി (ചില്ല്) എന്നാണ് അർത്ഥം.",
+  "explanation_en": "'Kacham' means glass or mirror.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഗുഹ",
+    "en": "Cave",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "കണ്ണാടി",
+    "en": "Mirror",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ഗു‍ഹ",
+    "en": "Cave (repeated option)",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "കൂട",
+    "en": "Nest",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 95
+ },
+ {
+  "id": 14997,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'മരണം രംഗബോധമില്ലാത്ത ഒരു കോമാളിയാണ്' – 'മന്ത്' എന്ന നോവലിൽ ഒരു കഥാപാത്രത്തിന്റെ വാക്കുകളാണിവ. ആരുടെ?",
+  "question_en": "'Death is a clown without stage sense' - these are the words of a character in the novel 'Manthu'. Whose words are they?",
+  "explanation_ml": "'മന്ത്' എന്ന നോവലിലെ കഥാപാത്രമായ സർദാർജിയുടെ വാക്കുകളാണിവ.",
+  "explanation_en": "These are the words of the character Sardarji in the novel 'Manthu'.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ബുദ്ധ",
+    "en": "Buddha",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "വിമല",
+    "en": "Vimala",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "സർദാർജി",
+    "en": "Sardarji",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ലീല",
+    "en": "Leela",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 96
+ },
+ {
+  "id": 14998,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'ഉറൂബ്' ആരുടെ തൂലികാനാമമാണ്?",
+  "question_en": "'Uroob' is the pen name of whom?",
+  "explanation_ml": "'ഉറൂബ്' എന്ന തൂലികാനാമത്തിൽ എഴുതിയിരുന്ന പ്രശസ്ത മലയാള സാഹിത്യകാരനാണ് പി. സി. കുട്ടികൃഷ്ണൻ. 'സുന്ദരികളും സുന്ദരന്മാരും', 'ബാല്യകാലസഖി' എന്നിവ പ്രധാന കൃതികൾ.",
+  "explanation_en": "'Uroob' was the pen name of P. C. Kuttikrishnan, the author of 'Sundarikalum Sundaranmarum' and 'Balyakalasakhi'.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "പി. സി. കുട്ടികൃഷ്ണൻ",
+    "en": "P. C. Kuttikrishnan",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "വി. മാധവൻ നായർ",
+    "en": "V. Madhavan Nair",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "എം. കെ. ഗോപിനാഥൻ നായർ",
+    "en": "M. K. Gopinathan Nair",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "എം. ആർ. നായർ",
+    "en": "M. R. Nair",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 97
+ },
+ {
+  "id": 14999,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "2015-ലെ വയലാർ അവാർഡ് നേടിയതാർ?",
+  "question_en": "Who won the Vayalar Award in 2015?",
+  "explanation_ml": "'ബ്രഹ്മപുരാണം' എന്ന നോവലിന് 2015-ലെ വയലാർ അവാർഡ് ലഭിച്ചത് സുഭാഷ്ചന്ദ്രനാണ്.",
+  "explanation_en": "Subhash Chandran won the 2015 Vayalar Award for his novel 'Brahmapuranam'.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "സുഭാഷ്ചന്ദ്രൻ",
+    "en": "Subhash Chandran",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "സുഗതകുമാരി",
+    "en": "Sugathakumari",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "വിജയലക്ഷ്മി",
+    "en": "Vijayalakshmi",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "കെ. ആർ. മീര",
+    "en": "K. R. Meera",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 98
+ },
+ {
+  "id": 15000,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "വിവർത്തനം ചെയ്യുക: നിറഞ്ഞ മടിശ്ശീലയ്ക്ക് ഒരിക്കലും സുഹൃത്തുക്കൾക്ക് പഞ്ഞമുണ്ടാകില്ല.",
+  "question_en": "Translate into English: നിറഞ്ഞ മടിശ്ശീലയ്ക്ക് ഒരിക്കലും സുഹൃത്തുക്കൾക്ക് പഞ്ഞമുണ്ടാകില്ല.",
+  "explanation_ml": "നിറഞ്ഞ മടിശ്ശീലയ്ക്ക് ഒരിക്കലും സുഹൃത്തുക്കൾക്ക് പഞ്ഞമുണ്ടാകില്ല = A full purse never lacks friends.",
+  "explanation_en": "'നിറഞ്ഞ മടിശ്ശീലയ്ക്ക് ഒരിക്കലും സുഹൃത്തുക്കൾക്ക് പഞ്ഞമുണ്ടാകില്ല' means 'A full purse never lacks friends.'",
+  "options": [
+   {
+    "label": "A",
+    "ml": "A heavy purse gives to a light heart.",
+    "en": "A heavy purse gives to a light heart.",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "A full purse never lacks friends.",
+    "en": "A full purse never lacks friends.",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "An Empty purse frightens away friends.",
+    "en": "An Empty purse frightens away friends.",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "Wealth makes many friends; poverty drives them all away.",
+    "en": "Wealth makes many friends; poverty drives them all away.",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 99
+ },
+ {
+  "id": 15001,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 50/2017 (എസ്.സി./എസ്.ടി., ഭിന്നശേഷിക്കാർ — സ്പെഷ്യൽ റിക്രൂട്ട്മെന്റ്)",
+  "paper_en": "LDC 2017 — 50/2017 (SR — SC/ST & differently abled)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "വിവർത്തനം ചെയ്യുക: നല്ല കൂട്ടുകാരൻ നീണ്ട പാതയുടെ നീളം കുറയ്ക്കും.",
+  "question_en": "Translate into English: നല്ല കൂട്ടുകാരൻ നീണ്ട പാതയുടെ നീളം കുറയ്ക്കും.",
+  "explanation_ml": "നല്ല കൂട്ടുകാരൻ നീണ്ട പാതയുടെ നീളം കുറയ്ക്കും = A good friend shortens the longest road.",
+  "explanation_en": "'നല്ല കൂട്ടുകാരൻ നീണ്ട പാതയുടെ നീളം കുറയ്ക്കും' means 'A good friend shortens the longest road.'",
+  "options": [
+   {
+    "label": "A",
+    "ml": "Friendship multiply joys and divide griefs.",
+    "en": "Friendship multiply joys and divide griefs.",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "The road to a friend's house is never long.",
+    "en": "The road to a friend's house is never long.",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "A mercy companion on the road is as good as nag.",
+    "en": "A mercy companion on the road is as good as nag.",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "A good friend shortens the longest road.",
+    "en": "A good friend shortens the longest road.",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (50/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 100
  }
 ]

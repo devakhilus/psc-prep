@@ -1,6 +1,6 @@
 # PSC Prep — Kerala PSC Exam Practice
 
-A Malayalam-first practice site for Kerala PSC aspirants. It has 14,906 questions: 37 age problems from a previous year paper (Lakshya Kerala), 97 questions from the LDC 2017 paper (79/2017, Idukki / Alappuzha / Kasaragod), plus practice sets for Kerala GK (7 sets), the Indian Constitution (7 sets), Indian Geography (7 sets), Reasoning (229 sets), Current Affairs (1 set), Science (7 sets), Indian GK (7 sets), Computer Awareness (14 sets) and Maths (952 sets). Every question has Malayalam and English text, options, an answer and a step-by-step explanation.
+A Malayalam-first practice site for Kerala PSC aspirants. It has 15,001 questions: 37 age problems from a previous year paper (Lakshya Kerala), 192 questions from two LDC 2017 papers (79/2017, Idukki / Alappuzha / Kasaragod; 50/2017, SR for SC/ST and differently abled - Various / LDC / Village Assistant - Land Revenue), plus practice sets for Kerala GK (7 sets), the Indian Constitution (7 sets), Indian Geography (7 sets), Reasoning (229 sets), Current Affairs (1 set), Science (7 sets), Indian GK (7 sets), Computer Awareness (14 sets) and Maths (952 sets). Every question has Malayalam and English text, options, an answer and a step-by-step explanation.
 
 Live site: https://psc-prep-39np2g.freebuff.site
 
@@ -8,7 +8,7 @@ Live site: https://psc-prep-39np2g.freebuff.site
 
 - `site/` — the working website (plain HTML, CSS and JavaScript; no build step).
   - `index.html`, `styles.css`, `app.js`
-  - `data/questions.json` — the question bank (14,906 questions in 11 topics)
+  - `data/questions.json` — the question bank (15,001 questions in 11 topics)
   - `data/papers.json` — previous question paper library: 282 paper links (2011–2026) from PSC Thriller, 184 with a direct PDF link. The site opens them in a new tab; it does not host the files.
   - `worker.js` — small fetch handler used for static hosting
 - `files/age-questions-part2.csv` — the 37 age questions in the 25-column CSV import format
@@ -24,7 +24,7 @@ Live site: https://psc-prep-39np2g.freebuff.site
 - Test history saved in the browser
 - Malayalam / English switch
 - Questions page with search and CSV import (checks each row before saving). It is locked for students with an owner code; the code is stored only as a hash in `site/app.js`.
-- Eleven topics: Age Problems (Part II), LDC 2017 Previous Paper (79/2017, 97 questions), Kerala GK (Sets 1–7), Indian Constitution (Sets 1–7), Indian Geography (Sets 1–7), Reasoning (Sets 1–229), Current Affairs (Set 1), Science (Sets 1–7), Indian GK (Sets 1–7), Computer Awareness (Sets 1–14), Maths (Sets 1–952)
+- Eleven topics: Age Problems (Part II), LDC 2017 Previous Papers (79/2017, 97 questions; 50/2017, 95 questions), Kerala GK (Sets 1–7), Indian Constitution (Sets 1–7), Indian Geography (Sets 1–7), Reasoning (Sets 1–229), Current Affairs (Set 1), Science (Sets 1–7), Indian GK (Sets 1–7), Computer Awareness (Sets 1–14), Maths (Sets 1–952)
 
 ## Run locally
 
@@ -42,7 +42,7 @@ Open `site/index.html` through a local web server, not as a file, so `data/quest
 - This demo has no login or shared server. Test history and imported questions stay in each student's browser.
 - The Questions page is owner-only. Open it from the Questions link after unlocking with the owner code. The lock keeps students out in normal use, but it is not a real server login: the site files are still public in this repository.
 - Questions 13 to 37 of the age paper were restated from a scanned paper to match the printed answer key. Compare them with the original paper before using them as exam material.
-- The LDC 2017 paper (79/2017) questions are typed from the scanned question paper on PSC Thriller and follow its final answer key (booklet code A). Questions 41, 82 and 83 were deleted by the Commission and are left out. The English text and explanations are added by this site.
+- The LDC 2017 paper questions (79/2017 and 50/2017) are typed from the scanned question papers on PSC Thriller and follow their final answer keys (booklet code A). Questions 41, 82 and 83 of 79/2017 and questions 4, 5, 9, 77 and 93 of 50/2017 were deleted by the Commission and are left out. The English text and explanations are added by this site.
 - The Kerala GK, Indian Constitution, Indian Geography, Reasoning, Science, Indian GK, Computer Awareness and Maths sets are practice questions on commonly asked topics, written for this site. The Current Affairs set uses news of 2026, checked in December 2026 against news reports and official sources. Check these sets with standard sources before using them as exam material.
 - The full Laravel 11 + Livewire 3 + MySQL version should be built in Code mode using the brief and database guide in `files/`.
 
