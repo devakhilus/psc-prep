@@ -1171,7 +1171,7 @@
     .then(function (r) { return r.json(); })
     .then(function (data) { BASE = Array.isArray(data) ? data : []; route(); })
     .catch(function () { BASE = []; route(); });
-  fetch("data/papers.json?v=1")
+  fetch("data/papers.json?v=2")
     .then(function (r) { return r.json(); })
     .then(function (data) {
       PAPERS = Array.isArray(data) ? data : [];
