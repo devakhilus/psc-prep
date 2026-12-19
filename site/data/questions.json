@@ -740448,5 +740448,4855 @@
   "source": "Practice set (Computer Awareness)",
   "source_year": "",
   "source_question_no": 12
+ },
+ {
+  "id": 14810,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "കേരളത്തിന്റെ ഔദ്യോഗിക മരം :",
+  "question_en": "The official tree of Kerala is:",
+  "explanation_ml": "കേരള സർക്കാർ ഔദ്യോഗിക വൃക്ഷമായി പ്രഖ്യാപിച്ചത് തേങ്ങയെയാണ്.",
+  "explanation_en": "The Kerala government declared the coconut palm as the official tree of the state.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "മാവ്",
+    "en": "Mango",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "തേങ്ങ",
+    "en": "Coconut",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "പ്ലാവ്",
+    "en": "Jackfruit",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "പേരാൽ",
+    "en": "Banyan",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 1
+ },
+ {
+  "id": 14811,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'ബ്യൂട്ടിഫുൾ സിറ്റി ഓഫ് ഇന്ത്യ' എന്നറിയപ്പെടുന്നത് :",
+  "question_en": "Which city is known as the 'City Beautiful' of India?",
+  "explanation_ml": "ലെ കോർബ്യൂസിയുടെ രൂപകൽപനയിൽ നിർമ്മിച്ച ചണ്ഡീഗഡ് നഗരത്തെ 'സിറ്റി ബ്യൂട്ടിഫുൾ' എന്ന് വിളിക്കുന്നു.",
+  "explanation_en": "Chandigarh, planned by Le Corbusier, is called the 'City Beautiful'.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ബാംഗ്ലൂർ",
+    "en": "Bengaluru",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "കാശ്മീർ",
+    "en": "Kashmir",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ചണ്ഡീഗഡ്",
+    "en": "Chandigarh",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ഡൽഹി",
+    "en": "Delhi",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 2
+ },
+ {
+  "id": 14812,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു ഗ്രാമത്തിന്റെ വികസന പദ്ധതികൾ തയ്യാറാക്കുന്നത് എവിടെ?",
+  "question_en": "Where are the development plans of a village prepared?",
+  "explanation_ml": "ഗ്രാമസഭയാണ് ഗ്രാമത്തിന്റെ വികസന പദ്ധതികളും മുൻഗണനകളും തീരുമാനിക്കുന്നത്.",
+  "explanation_en": "The Grama Sabha, the assembly of all village voters, prepares and approves the village development plans.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "പഞ്ചായത്ത്",
+    "en": "Panchayat",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഗ്രാമസഭ",
+    "en": "Grama Sabha",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "വാർഡ് കമ്മിറ്റി",
+    "en": "Ward committee",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "അയൽക്കൂട്ടം",
+    "en": "Ayalkoottam (neighbourhood group)",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 3
+ },
+ {
+  "id": 14813,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "സ്ത്രീധന നിരോധന നിയമം പാസാക്കിയ വർഷം :",
+  "question_en": "In which year was the Dowry Prohibition Act passed?",
+  "explanation_ml": "സ്ത്രീധന നിരോധന നിയമം (Dowry Prohibition Act) 1961-ലാണ് പാസാക്കിയത്.",
+  "explanation_en": "The Dowry Prohibition Act was passed in 1961.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "2000",
+    "en": "2000",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "1971",
+    "en": "1971",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "1965",
+    "en": "1965",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "1961",
+    "en": "1961",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 4
+ },
+ {
+  "id": 14814,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'ബിഹു' ഇന്ത്യയിലെ ഏത് സംസ്ഥാനത്തെ നൃത്തരൂപമാണ്?",
+  "question_en": "'Bihu' is a dance form of which Indian state?",
+  "explanation_ml": "ബിഹു അസ്സാമിലെ ഏറ്റവും പ്രധാനപ്പെട്ട നാടോടി നൃത്തവും ഉത്സവവുമാണ്.",
+  "explanation_en": "Bihu is the main folk dance and harvest festival of Assam.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "അസ്സാം",
+    "en": "Assam",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "അരുണാചൽ പ്രദേശ്",
+    "en": "Arunachal Pradesh",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "മണിപ്പൂർ",
+    "en": "Manipur",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ത്രിപുര",
+    "en": "Tripura",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 5
+ },
+ {
+  "id": 14815,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "കേരള സർക്കാരിന്റെ ഏറ്റവും വലിയ വരുമാന മാർഗ്ഗമായ നികുതി :",
+  "question_en": "Which tax is the largest source of revenue for the Kerala government?",
+  "explanation_ml": "സംസ്ഥാനത്തെ സ്വന്തം നികുതി വരുമാനത്തിൽ ഏറ്റവും വലിയ വിഹിതം വിൽപ്പന നികുതിയിൽ (ഇപ്പോൾ ജി.എസ്.ടി.) നിന്നാണ്.",
+  "explanation_en": "Sales tax (now GST) gives the largest share of Kerala's own tax revenue.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "വാഹന നികുതി",
+    "en": "Motor vehicle tax",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "തൊഴിൽ നികുതി",
+    "en": "Profession tax",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "എക്സൈസ് ഡ്യൂട്ടി",
+    "en": "Excise duty",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "വിൽപ്പന നികുതി",
+    "en": "Sales tax",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 6
+ },
+ {
+  "id": 14816,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ബംഗാൾ ഉൾക്കടലിൽ പതിക്കാത്ത നദി ഏത്?",
+  "question_en": "Which river does not flow into the Bay of Bengal?",
+  "explanation_ml": "താപ്തി പടിഞ്ഞാറോട്ട് ഒഴുകി അറബിക്കടലിൽ പതിക്കുന്നു; കാവേരി, കൃഷ്ണ, തുംഗഭദ്ര എന്നിവ ബംഗാൾ ഉൾക്കടലിൽ പതിക്കുന്നു.",
+  "explanation_en": "The Tapti flows west into the Arabian Sea. Kaveri, Krishna and Tungabhadra flow into the Bay of Bengal.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "കാവേരി",
+    "en": "Kaveri",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "കൃഷ്ണ",
+    "en": "Krishna",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "താപ്തി",
+    "en": "Tapti",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "തുംഗഭദ്ര",
+    "en": "Tungabhadra",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 7
+ },
+ {
+  "id": 14817,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'അഷ്ടപ്രധാൻ' എന്ന ഭരണസമിതി ആരുടെ കാലത്താണ്?",
+  "question_en": "The 'Ashtapradhan' council of ministers existed during the rule of:",
+  "explanation_ml": "ശിവജിയുടെ ഭരണത്തിലെ എട്ട് മന്ത്രിമാരടങ്ങിയ മന്ത്രിസഭയായിരുന്നു അഷ്ടപ്രധാൻ.",
+  "explanation_en": "Ashtapradhan was the council of eight ministers in the administration of Shivaji.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ചന്ദ്രഗുപ്തൻ",
+    "en": "Chandragupta",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ശിവജി",
+    "en": "Shivaji",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "അക്ബർ",
+    "en": "Akbar",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "അശോകൻ",
+    "en": "Ashoka",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 8
+ },
+ {
+  "id": 14818,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ദേശീയ പട്ടികവർഗ്ഗ കമ്മീഷന്റെ ആദ്യത്തെ ചെയർമാൻ :",
+  "question_en": "The first chairman of the National Commission for Scheduled Tribes was:",
+  "explanation_ml": "2004-ൽ രൂപീകരിച്ച ദേശീയ പട്ടികവർഗ്ഗ കമ്മീഷന്റെ ആദ്യ ചെയർമാൻ കൻവർ സിംഗ് ആയിരുന്നു.",
+  "explanation_en": "Kanwar Singh was the first chairman of the National Commission for Scheduled Tribes, set up in 2004.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "രാമേശ്വർ ഓറൺ",
+    "en": "Rameshwar Oraon",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "വിജയ് കേൽക്കർ",
+    "en": "Vijay Kelkar",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "കെ.സി. നിയോഗി",
+    "en": "K. C. Neogy",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "കൻവർ സിംഗ്",
+    "en": "Kanwar Singh",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 9
+ },
+ {
+  "id": 14819,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'ദേശീയ ഗ്രാമീണ തൊഴിലുറപ്പ് പദ്ധതി' പാർലമെന്റ് പാസാക്കിയ വർഷം :",
+  "question_en": "In which year did Parliament pass the National Rural Employment Guarantee Act?",
+  "explanation_ml": "തൊഴിലുറപ്പ് നിയമം (NREGA) 2005-ൽ പാസാക്കി; 2006 ഫെബ്രുവരി 2-ന് പ്രാബല്യത്തിൽ വന്നു.",
+  "explanation_en": "The National Rural Employment Guarantee Act was passed in 2005 and came into force on 2 February 2006.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "2005",
+    "en": "2005",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "2006",
+    "en": "2006",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "2004",
+    "en": "2004",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "2007",
+    "en": "2007",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 10
+ },
+ {
+  "id": 14820,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "കേരളത്തിന്റെ ആദ്യ വനിതാ ആഭ്യന്തര സെക്രട്ടറി :",
+  "question_en": "The first woman Home Secretary of Kerala was:",
+  "explanation_ml": "കേരളത്തിന്റെ ആദ്യ വനിതാ ആഭ്യന്തര സെക്രട്ടറിയായിരുന്നു ഐ.എ.എസ്. ഉദ്യോഗസ്ഥയായ നിവേദിത പി. ഹാരൻ.",
+  "explanation_en": "IAS officer Nivedita P. Haran was the first woman Home Secretary of Kerala.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "പദ്മ രാമചന്ദ്രൻ",
+    "en": "Padma Ramachandran",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "നിവേദിത പി. ഹാരൻ",
+    "en": "Nivedita P. Haran",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "നീല ഗംഗാധരൻ",
+    "en": "Neela Gangadharan",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "എം. ഫാത്തിമാബീവി",
+    "en": "M. Fathima Beevi",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 11
+ },
+ {
+  "id": 14821,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ജർമ്മനിയുടെ സഹായത്തോടെ സ്ഥാപിച്ച ഇരുമ്പുരുക്ക് വ്യവസായശാല :",
+  "question_en": "The steel plant set up with help from Germany is:",
+  "explanation_ml": "ഒഡീഷയിലെ റൂർക്കല സ്റ്റീൽ പ്ലാന്റ് ജർമ്മനിയുടെ സഹായത്തോടെ സ്ഥാപിച്ചു.",
+  "explanation_en": "The Rourkela Steel Plant in Odisha was built with German collaboration.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ബൊക്കാറോ",
+    "en": "Bokaro",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഭിലായ്",
+    "en": "Bhilai",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "റൂർക്കല",
+    "en": "Rourkela",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ജാംഷെഡ്പൂർ",
+    "en": "Jamshedpur",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 12
+ },
+ {
+  "id": 14822,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'ജോലിക്ക് കൂലി ഭക്ഷണം' എന്ന പദ്ധതി ആരംഭിച്ചത് ഏത് പഞ്ചവത്സര പദ്ധതി കാലത്താണ്?",
+  "question_en": "The 'Food for Work' programme was started during which Five-Year Plan?",
+  "explanation_ml": "ഗ്രാമീണ തൊഴിലുറപ്പിന്റെ ആദ്യരൂപമായ 'ജോലിക്ക് കൂലി ഭക്ഷണം' പദ്ധതി അഞ്ചാം പഞ്ചവത്സര പദ്ധതിക്കാലത്ത് (1977-78) ആരംഭിച്ചു.",
+  "explanation_en": "The Food for Work programme, an early form of rural employment guarantee, began in 1977-78 during the Fifth Five-Year Plan.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "II",
+    "en": "II",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "III",
+    "en": "III",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "IV",
+    "en": "IV",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "V",
+    "en": "V",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 13
+ },
+ {
+  "id": 14823,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "പശ്ചിമഘട്ട മലനിരകളുടെ സംരക്ഷണവുമായി ബന്ധപ്പെട്ട കസ്തൂരിരംഗൻ റിപ്പോർട്ട് സമർപ്പിച്ചത് ഏത് വർഷമാണ്?",
+  "question_en": "In which year was the Kasturirangan report on the protection of the Western Ghats submitted?",
+  "explanation_ml": "പശ്ചിമഘട്ട ജൈവവൈവിധ്യ സംരക്ഷണത്തിനായുള്ള കസ്തൂരിരംഗൻ സമിതിയുടെ റിപ്പോർട്ട് 2013 ഏപ്രിലിൽ സമർപ്പിച്ചു.",
+  "explanation_en": "The Kasturirangan committee submitted its report on Western Ghats conservation in April 2013.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "2013",
+    "en": "2013",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "2014",
+    "en": "2014",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "2012",
+    "en": "2012",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "2011",
+    "en": "2011",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 14
+ },
+ {
+  "id": 14824,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ത്രിതല പഞ്ചായത്തിൽ പെടാത്തത് ഏത്?",
+  "question_en": "Which one is not part of the three-tier panchayati raj system?",
+  "explanation_ml": "ഗ്രാമ, ബ്ലോക്ക്, ജില്ലാ പഞ്ചായത്തുകളാണ് ത്രിതല സംവിധാനം; താലൂക്ക് അതിൽ വരുന്നില്ല.",
+  "explanation_en": "The three tiers are grama, block and district panchayats. The taluk is not one of them.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഗ്രാമം",
+    "en": "Grama (village) panchayat",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ജില്ല",
+    "en": "District panchayat",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ബ്ലോക്ക്",
+    "en": "Block panchayat",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "താലൂക്ക്",
+    "en": "Taluk",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 15
+ },
+ {
+  "id": 14825,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "2016 - 20-20 ക്രിക്കറ്റ് വേൾഡ് കപ്പിലെ പുരുഷ ചാമ്പ്യൻമാർ :",
+  "question_en": "The men's champions of the 2016 T20 cricket World Cup were:",
+  "explanation_ml": "2016-ലെ ടി20 ലോകകപ്പ് ജയിച്ചത് വെസ്റ്റ് ഇൻഡീസ് ആണ്; ഫൈനലിൽ ഇംഗ്ലണ്ടിനെ തോൽപ്പിച്ചു.",
+  "explanation_en": "West Indies won the 2016 T20 World Cup, beating England in the final.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഇന്ത്യ",
+    "en": "India",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "വെസ്റ്റ് ഇൻഡീസ്",
+    "en": "West Indies",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ഓസ്ട്രേലിയ",
+    "en": "Australia",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഇംഗ്ലണ്ട്",
+    "en": "England",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 16
+ },
+ {
+  "id": 14826,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "വിധവകളുടെ വിദ്യാഭ്യാസത്തിനായി 'ശാരദാസദൻ' സ്ഥാപിച്ചത് ആര്?",
+  "question_en": "Who founded 'Sharada Sadan' for the education of widows?",
+  "explanation_ml": "വിധവകളുടെ വിദ്യാഭ്യാസത്തിനായി പണ്ഡിത രമാബായി 1889-ൽ പൂനെയിൽ ശാരദാസദൻ സ്ഥാപിച്ചു.",
+  "explanation_en": "Pandita Ramabai founded Sharada Sadan in Pune in 1889 for the education of widows.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ആനിബസന്റ്",
+    "en": "Annie Besant",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "വീരേശലിംഗം",
+    "en": "Veeresalingam",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "പണ്ഡിത രമാബായി",
+    "en": "Pandita Ramabai",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ചട്ടമ്പി സ്വാമികൾ",
+    "en": "Chattampi Swamikal",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 17
+ },
+ {
+  "id": 14827,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'നമ്മുടെ ജനാധിപത്യത്തിന്റെ സൂര്യോദയം' എന്നറിയപ്പെടുന്ന നിയമമേത്?",
+  "question_en": "Which law is called the 'sunrise of our democracy'?",
+  "explanation_ml": "ഭരണം സുതാര്യമാക്കുന്ന വിവരാവകാശ നിയമം (2005) ജനാധിപത്യത്തിന്റെ സൂര്യോദയം എന്നറിയപ്പെടുന്നു.",
+  "explanation_en": "The Right to Information Act, 2005 is called the sunrise of democracy because it makes government transparent.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "വിവരാവകാശ നിയമം",
+    "en": "Right to Information Act",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "സൈബർ നിയമം",
+    "en": "Cyber law",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "മനുഷ്യാവകാശ സംരക്ഷണ നിയമം",
+    "en": "Human rights protection law",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "സ്ത്രീ സംരക്ഷണ നിയമം",
+    "en": "Women's protection law",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 18
+ },
+ {
+  "id": 14828,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "കേരളത്തിലെ ആദ്യത്തെ മന്ത്രിസഭ നിലവിൽ വന്നത് എന്ന്?",
+  "question_en": "When did the first ministry of Kerala take office?",
+  "explanation_ml": "ഇ.എം.എസ്. നമ്പൂതിരിപ്പാടിന്റെ നേതൃത്വത്തിലുള്ള കേരളത്തിന്റെ ആദ്യ മന്ത്രിസഭ 1957 ഏപ്രിൽ 5-ന് അധികാരത്തിലെത്തി.",
+  "explanation_en": "The first Kerala ministry, led by E. M. S. Namboodiripad, took office on 5 April 1957.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "July 31, 1959",
+    "en": "July 31, 1959",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "April 5, 1957",
+    "en": "April 5, 1957",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "June 7, 1957",
+    "en": "June 7, 1957",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "May 7, 1956",
+    "en": "May 7, 1956",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 19
+ },
+ {
+  "id": 14829,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യയിലെ നാല് മഹാനഗരങ്ങളെ തമ്മിൽ ബന്ധിപ്പിക്കുന്ന അതിവേഗ പാതയാണ് 'സുവർണ്ണചതുഷ്കോണം'. ഏതൊക്കെയാണ് ആ നഗരങ്ങൾ?",
+  "question_en": "The Golden Quadrilateral is a highway network linking four big cities. Which cities are they?",
+  "explanation_ml": "സുവർണ്ണചതുഷ്കോണം ഡൽഹി, മുംബൈ, ചെന്നൈ, കൊൽക്കത്ത എന്നീ നാല് നഗരങ്ങളെ ബന്ധിപ്പിക്കുന്നു.",
+  "explanation_en": "The Golden Quadrilateral links Delhi, Mumbai, Chennai and Kolkata.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഡൽഹി-ബാംഗ്ലൂർ-ചെന്നൈ-എറണാകുളം",
+    "en": "Delhi-Bengaluru-Chennai-Ernakulam",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഡൽഹി-മുംബൈ-ഹൈദരാബാദ്-കൊൽക്കത്ത",
+    "en": "Delhi-Mumbai-Hyderabad-Kolkata",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "മുംബൈ-ബാംഗ്ലൂർ-തിരുവനന്തപുരം-ചെന്നൈ",
+    "en": "Mumbai-Bengaluru-Thiruvananthapuram-Chennai",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഡൽഹി-മുംബൈ-ചെന്നൈ-കൊൽക്കത്ത",
+    "en": "Delhi-Mumbai-Chennai-Kolkata",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 20
+ },
+ {
+  "id": 14830,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യയിൽ ആദ്യമായി 'കോളാപരിഷ്കരണം' നടപ്പിലാക്കിയ ഭരണാധികാരി :",
+  "question_en": "Who was the first ruler in India to bring in 'kolaparishkarana' (land and market reforms)?",
+  "explanation_ml": "കരഭാരം, വിലനിയന്ത്രണം, കാർഷിക പരിഷ്കാരങ്ങൾ എന്നിവ ഇന്ത്യയിൽ ആദ്യമായി നടപ്പാക്കിയത് അലാവുദ്ദീൻ ഖിൽജിയാണ്.",
+  "explanation_en": "Alauddin Khilji was the first ruler in India to introduce land revenue and market control reforms.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ജലാലുദ്ദീൻ ഖിൽജി",
+    "en": "Jalaluddin Khilji",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "അലാവുദ്ദീൻ ഖിൽജി",
+    "en": "Alauddin Khilji",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ഷേർഷാ",
+    "en": "Sher Shah",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഇൽത്തുമിഷ്",
+    "en": "Iltutmish",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 21
+ },
+ {
+  "id": 14831,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'ഇന്ദിര ആവാസ് യോജന' ഈ പദ്ധതി ഏതുമായി ബന്ധപ്പെട്ടതാണ്?",
+  "question_en": "The 'Indira Awaas Yojana' is a scheme connected with:",
+  "explanation_ml": "ഗ്രാമീണ ദരിദ്ര കുടുംബങ്ങൾക്ക് വീട് നൽകുന്ന ഇന്ദിര ആവാസ് യോജന ദാരിദ്ര്യനിർമ്മാർജ്ജനവുമായി ബന്ധപ്പെട്ടതാണ്.",
+  "explanation_en": "Indira Awaas Yojana gives houses to poor rural families, so it is linked to poverty removal.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ദാരിദ്ര്യം",
+    "en": "Poverty",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "തൊഴിൽ",
+    "en": "Employment",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "വിദ്യാഭ്യാസം",
+    "en": "Education",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "കൃഷി",
+    "en": "Agriculture",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 22
+ },
+ {
+  "id": 14832,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഏറ്റവും വലിയ ഗ്രഹമായ വ്യാഴത്തെക്കുറിച്ച് പരിശോധിക്കാൻ നാസ വിക്ഷേപിച്ച ഉപഗ്രഹം :",
+  "question_en": "Which spacecraft did NASA send to study Jupiter, the largest planet?",
+  "explanation_ml": "2011-ൽ നാസ വിക്ഷേപിച്ച ജ്യൂണോ ഉപഗ്രഹം വ്യാഴ ഗ്രഹത്തെ പഠിക്കാനാണ് അയച്ചത്.",
+  "explanation_en": "NASA launched the Juno spacecraft in 2011 to study Jupiter.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "മംഗൾയാൻ",
+    "en": "Mangalyaan",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "അസ്ട്രോസാറ്റ്",
+    "en": "Astrosat",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ജ്യൂണോ",
+    "en": "Juno",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "മാവൻ",
+    "en": "MAVEN",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 23
+ },
+ {
+  "id": 14833,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ദേശീയ വനിതാ കമ്മീഷന്റെ പ്രഥമ അദ്ധ്യക്ഷ :",
+  "question_en": "The first chairperson of the National Commission for Women was:",
+  "explanation_ml": "1992-ൽ രൂപീകരിച്ച ദേശീയ വനിതാ കമ്മീഷന്റെ ആദ്യ അദ്ധ്യക്ഷ ജയന്തി പട്നായിക് ആയിരുന്നു.",
+  "explanation_en": "Jayanti Patnaik was the first chairperson of the National Commission for Women, set up in 1992.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ശീല പട്നായിക്",
+    "en": "Sheela Patnaik",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "സുഷമ പട്നായിക്",
+    "en": "Sushama Patnaik",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ലളിത കുമാരമംഗലം",
+    "en": "Lalitha Kumaramangalam",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ജയന്തി പട്നായിക്",
+    "en": "Jayanti Patnaik",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 24
+ },
+ {
+  "id": 14834,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഹിത പരിശോധനയിലൂടെ യൂറോപ്യൻ യൂണിയൻ വിട്ട രാജ്യമേത്?",
+  "question_en": "Which country left the European Union through a referendum?",
+  "explanation_ml": "2016-ലെ ബ്രെക്സിറ്റ് ജനഹിതപരിശോധനയ്ക്ക് ശേഷം യു.കെ. യൂറോപ്യൻ യൂണിയനിൽ നിന്ന് പുറത്തുപോയി.",
+  "explanation_en": "After the 2016 Brexit referendum, Britain left the European Union.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഫ്രാൻസ്",
+    "en": "France",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ബ്രിട്ടൺ",
+    "en": "Britain",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ജർമ്മനി",
+    "en": "Germany",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "സ്പെയിൻ",
+    "en": "Spain",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 25
+ },
+ {
+  "id": 14835,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "സംസ്ഥാന പുനഃസംഘടന കമ്മീഷന്റെ അദ്ധ്യക്ഷൻ :",
+  "question_en": "The chairman of the States Reorganisation Commission was:",
+  "explanation_ml": "1953-ൽ നിയമിച്ച സംസ്ഥാന പുനഃസംഘടന കമ്മീഷന്റെ അദ്ധ്യക്ഷൻ ഫസൽ അലി ആയിരുന്നു; കെ.എം. പണിക്കർ, എച്ച്.എൻ. കുൺസ്രു അംഗങ്ങളും.",
+  "explanation_en": "Fazl Ali chaired the States Reorganisation Commission set up in 1953; K. M. Panikkar and H. N. Kunzru were its members.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "കെ.എം. പണിക്കർ",
+    "en": "K. M. Panikkar",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഫസൽ അലി",
+    "en": "Fazl Ali",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "എച്ച്. എൻ. കുൺസ്രു",
+    "en": "H. N. Kunzru",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "പോട്ടി ശ്രീരാമലു",
+    "en": "Potti Sriramulu",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 26
+ },
+ {
+  "id": 14836,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യയിലെ ഏത് രാജ്യമാണ് ലിംഗസമത്വ നിലപാടുകളുടെ ഭാഗമായി ദേശീയഗാനത്തിലെ 'ആണ്മക്കൾ' എന്ന വാക്ക് മാറ്റി 'നമ്മൾ' എന്നാക്കിയത്?",
+  "question_en": "Which country changed the word 'sons' to 'us all' in its national anthem as part of gender equality?",
+  "explanation_ml": "2018-ൽ കാനഡ തന്റെ ദേശീയഗാനത്തിലെ 'thy sons' എന്നത് 'us' ആയി മാറ്റി.",
+  "explanation_en": "In 2018 Canada changed 'in all thy sons command' to 'in all of us command' in its national anthem.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ബ്രിട്ടൻ",
+    "en": "Britain",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "കാനഡ",
+    "en": "Canada",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "അമേരിക്ക",
+    "en": "America",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ക്യൂബ",
+    "en": "Cuba",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 27
+ },
+ {
+  "id": 14837,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "1857 ഒന്നാം സ്വാതന്ത്ര്യസമര കാലത്ത് ലക്നൗവിൽ കലാപം നയിച്ചത് ആര്?",
+  "question_en": "Who led the revolt at Lucknow during the First War of Independence in 1857?",
+  "explanation_ml": "1857-ൽ ലക്നൗവിലെ കലാപത്തിന് നേതൃത്വം നൽകിയത് ബീഗം ഹസ്രത്ത് മഹൽ ആയിരുന്നു.",
+  "explanation_en": "Begum Hazrat Mahal led the 1857 revolt at Lucknow.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "റാണി ലക്ഷ്മീഭായ്",
+    "en": "Rani Lakshmibai",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "നാനാ സാഹേബ്",
+    "en": "Nana Saheb",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "താന്തിയാതോപ്പി",
+    "en": "Tantia Tope",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ബീഗം ഹസ്രത്ത് മഹൽ",
+    "en": "Begum Hazrat Mahal",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 28
+ },
+ {
+  "id": 14838,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യൻ സംസ്ഥാനങ്ങളിൽ ഗവർണ്ണറായി നിയമിക്കപ്പെടുന്നതിനുള്ള കുറഞ്ഞ പ്രായപരിധി എത്ര?",
+  "question_en": "What is the minimum age to be appointed Governor of an Indian state?",
+  "explanation_ml": "ഭരണഘടനയുടെ അനുച്ഛേദം 157 പ്രകാരം ഗവർണ്ണറാകാൻ കുറഞ്ഞ പ്രായം 35 വയസ്സാണ്.",
+  "explanation_en": "Under Article 157 of the Constitution, a person must be at least 35 years old to become a Governor.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "20",
+    "en": "20",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "25",
+    "en": "25",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "30",
+    "en": "30",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "35",
+    "en": "35",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 29
+ },
+ {
+  "id": 14839,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യയിൽ സ്ത്രീകൾക്ക് വോട്ടവകാശം കിട്ടിയ വർഷം :",
+  "question_en": "In which year did women get the right to vote in India?",
+  "explanation_ml": "ഔദ്യോഗിക ഉത്തരസൂചിക പ്രകാരം 1947 ആണ് ഉത്തരം; സർവ്വസാധാരണ വോട്ടവകാശം ഭരണഘടനയിൽ 1950-ൽ നിലവിൽ വന്നു.",
+  "explanation_en": "The official answer key gives 1947. Universal adult suffrage was written into the Constitution in 1950.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "1950",
+    "en": "1950",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "1973",
+    "en": "1973",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "1947",
+    "en": "1947",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "1951",
+    "en": "1951",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 30
+ },
+ {
+  "id": 14840,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "സൗരയൂഥത്തിൽ ഏറ്റവും വലുപ്പമുള്ള ഗ്രഹം ഏതാണ്?",
+  "question_en": "Which planet is the largest in our solar system?",
+  "explanation_ml": "വ്യാഴമാണ് സൗരയൂഥത്തിലെ ഏറ്റവും വലിയ ഗ്രഹം.",
+  "explanation_en": "Jupiter is the largest planet in the solar system.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ബുധൻ",
+    "en": "Mercury",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "വ്യാഴം",
+    "en": "Jupiter",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ശുക്രൻ",
+    "en": "Venus",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ശനി",
+    "en": "Saturn",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 31
+ },
+ {
+  "id": 14841,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഗുരുത്വാകർഷണ നിയമം കണ്ടെത്തിയത് ആര്?",
+  "question_en": "Who discovered the law of gravitation?",
+  "explanation_ml": "സർ ഐസക് ന്യൂട്ടണാണ് ഗുരുത്വാകർഷണ നിയമം കണ്ടെത്തിയത്.",
+  "explanation_en": "Sir Isaac Newton discovered the law of universal gravitation.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഐസക് ന്യൂട്ടൺ",
+    "en": "Isaac Newton",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "ആൽബർട്ട് ഐൻസ്റ്റീൻ",
+    "en": "Albert Einstein",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ഗലീലിയോ",
+    "en": "Galileo",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "കെപ്ലർ",
+    "en": "Kepler",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 32
+ },
+ {
+  "id": 14842,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ദൃശ്യപ്രകാശത്തിൽ ഏറ്റവും നീളമുള്ള തരംഗദൈർഘ്യം ഉള്ള നിറം ഏത്?",
+  "question_en": "In visible light, which colour has the longest wavelength?",
+  "explanation_ml": "ദൃശ്യപ്രകാശത്തിൽ ചുവപ്പിനാണ് ഏറ്റവും കൂടുതൽ തരംഗദൈർഘ്യം; വയലറ്റിനാണ് ഏറ്റവും കുറവ്.",
+  "explanation_en": "Red has the longest wavelength in visible light; violet has the shortest.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "വയലറ്റ്",
+    "en": "Violet",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "നീല",
+    "en": "Blue",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "പച്ച",
+    "en": "Green",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ചുവപ്പ്",
+    "en": "Red",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 33
+ },
+ {
+  "id": 14843,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "അലുമിനിയത്തിന്റെ അയിര് ഏത്?",
+  "question_en": "Which is the ore of aluminium?",
+  "explanation_ml": "ബോക്സൈറ്റ് ആണ് അലുമിനിയത്തിന്റെ അയിര്; ഹേമറ്റൈറ്റ് ഇരുമ്പിന്റെയും സിന്നബാർ രസത്തിന്റെയും അയിരാണ്.",
+  "explanation_en": "Bauxite is the ore of aluminium. Haematite is an iron ore and cinnabar is a mercury ore.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഹേമറ്റൈറ്റ്",
+    "en": "Haematite",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ബോക്സൈറ്റ്",
+    "en": "Bauxite",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "മാഗ്നെറ്റൈറ്റ്",
+    "en": "Magnetite",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "സിന്നബാർ",
+    "en": "Cinnabar",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 34
+ },
+ {
+  "id": 14844,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഋണചാർജ്ജുള്ള കണിക ഏത്?",
+  "question_en": "Which particle has a negative charge?",
+  "explanation_ml": "ഇലക്ട്രോണിന് ഋണചാർജ്ജും പ്രോട്ടോണിന് ധനചാർജ്ജും ന്യൂട്രോണിന് ചാർജ്ജുമില്ല.",
+  "explanation_en": "An electron has a negative charge, a proton has a positive charge and a neutron has no charge.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "പ്രോട്ടോൺ",
+    "en": "Proton",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ന്യൂട്രോൺ",
+    "en": "Neutron",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ഇലക്ട്രോൺ",
+    "en": "Electron",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "അയോൺ",
+    "en": "Ion",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 35
+ },
+ {
+  "id": 14845,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഭൂവൽക്കത്തിൽ ഏറ്റവും കൂടുതലായി കാണപ്പെടുന്ന മൂലകം ഏത്?",
+  "question_en": "Which element is most abundant in the earth's crust?",
+  "explanation_ml": "ഭൂവൽക്കത്തിൽ ഏറ്റവും കൂടുതലുള്ള മൂലകം ഓക്സിജൻ ആണ്; തൊട്ടുപിന്നിൽ സിലിക്കൺ.",
+  "explanation_en": "Oxygen is the most abundant element in the earth's crust, followed by silicon.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഓക്സിജൻ",
+    "en": "Oxygen",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "ഹൈഡ്രജൻ",
+    "en": "Hydrogen",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "സിലിക്കൺ",
+    "en": "Silicon",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഇരുമ്പ്",
+    "en": "Iron",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 36
+ },
+ {
+  "id": 14846,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ചലനം മൂലം ഒരു വസ്തുവിന് ലഭ്യമാകുന്ന ഊർജ്ജം ഏത്?",
+  "question_en": "The energy a body gets because of its motion is called:",
+  "explanation_ml": "ചലിക്കുന്ന വസ്തുവിൽ അടങ്ങിയിരിക്കുന്ന ഊർജ്ജമാണ് ഗതികോർജ്ജം.",
+  "explanation_en": "Kinetic energy is the energy a body has because of its motion.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "സ്ഥിതികോർജ്ജം",
+    "en": "Potential energy",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "വൈദ്യുതോർജ്ജം",
+    "en": "Electrical energy",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "താപോർജ്ജം",
+    "en": "Heat energy",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഗതികോർജ്ജം",
+    "en": "Kinetic energy",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 37
+ },
+ {
+  "id": 14847,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "താപത്തിന്റെ യൂണിറ്റ് ഏത്?",
+  "question_en": "Which is the unit of heat?",
+  "explanation_ml": "താപം ഒരു ഊർജ്ജരൂപമാണ്; അതിന്റെ യൂണിറ്റ് ജൂൾ ആണ്. കെൽവിൻ, ഡിഗ്രി സെൽഷ്യസ് എന്നിവ താപനിലയുടെ യൂണിറ്റുകളാണ്.",
+  "explanation_en": "Heat is a form of energy, so its unit is the joule. Kelvin and degree Celsius are units of temperature.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "കെൽവിൻ",
+    "en": "Kelvin",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഡിഗ്രി സെൽഷ്യസ്",
+    "en": "Degree Celsius",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ജൂൾ",
+    "en": "Joule",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "വാട്ട്",
+    "en": "Watt",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 38
+ },
+ {
+  "id": 14848,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ശബ്ദത്തിന്റെ ഉച്ചത അളക്കാനുള്ള ഉപകരണം ഏത്?",
+  "question_en": "Which instrument measures the loudness of sound?",
+  "explanation_ml": "ശബ്ദത്തിന്റെ ഉച്ചത ഡെസിബൽ എന്ന യൂണിറ്റിൽ അളക്കുന്നു; അതിനുള്ള ഉപകരണമാണ് ഡെസിബൽ മീറ്റർ.",
+  "explanation_en": "Loudness of sound is measured in decibels, using a decibel meter.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ബാരോമീറ്റർ",
+    "en": "Barometer",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഡെസിബൽ മീറ്റർ",
+    "en": "Decibel meter",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "തെർമോമീറ്റർ",
+    "en": "Thermometer",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ഹൈഡ്രോമീറ്റർ",
+    "en": "Hydrometer",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 39
+ },
+ {
+  "id": 14849,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ആദ്യത്തെ കൃത്രിമ പ്ലാസ്റ്റിക് ഏത്?",
+  "question_en": "Which was the first artificial plastic?",
+  "explanation_ml": "1907-ൽ ലിയോ ബേക്കലാൻഡ് കണ്ടുപിടിച്ച ബക്കലൈറ്റ് ആണ് ആദ്യത്തെ കൃത്രിമ പ്ലാസ്റ്റിക്.",
+  "explanation_en": "Bakelite, discovered by Leo Baekeland in 1907, was the first artificial plastic.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "നൈലോൺ",
+    "en": "Nylon",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "പോളിത്തീൻ",
+    "en": "Polythene",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "പി.വി.സി",
+    "en": "PVC",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ബക്കലൈറ്റ്",
+    "en": "Bakelite",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 40
+ },
+ {
+  "id": 14850,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "വിറ്റാമിൻ ഡിയുടെ അപര്യാപ്തത മൂലമുണ്ടാകുന്ന രോഗം ഏത്?",
+  "question_en": "Which disease is caused by the deficiency of vitamin D?",
+  "explanation_ml": "വിറ്റാമിൻ ഡിയുടെ കുറവ് കുട്ടികളിൽ റിക്കറ്റ്സ്, മുതിർന്നവരിൽ ഓസ്റ്റിയോമലേഷ്യ എന്നിവ ഉണ്ടാക്കുന്നു.",
+  "explanation_en": "Vitamin D deficiency causes rickets in children and osteomalacia in adults.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "സ്കർവി",
+    "en": "Scurvy",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "റിക്കറ്റ്സ്",
+    "en": "Rickets",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ബെറിബെറി",
+    "en": "Beri-beri",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "അനീമിയ",
+    "en": "Anaemia",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 42
+ },
+ {
+  "id": 14851,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "കേരള ഫോറസ്റ്റ് റിസർച്ച് ഇൻസ്റ്റിറ്റ്യൂട്ട് എവിടെ സ്ഥിതി ചെയ്യുന്നു?",
+  "question_en": "Where is the Kerala Forest Research Institute located?",
+  "explanation_ml": "തൃശ്ശൂർ ജില്ലയിലെ പീച്ചിയിലാണ് കേരള ഫോറസ്റ്റ് റിസർച്ച് ഇൻസ്റ്റിറ്റ്യൂട്ട്.",
+  "explanation_en": "The Kerala Forest Research Institute is at Peechi in Thrissur district.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "പാലോട്",
+    "en": "Palode",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "മണ്ണാർ",
+    "en": "Mannar",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "പീച്ചി",
+    "en": "Peechi",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "നിലമ്പൂർ",
+    "en": "Nilambur",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 43
+ },
+ {
+  "id": 14852,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ടൈഫോയ്ഡിനു കാരണമായ രോഗകാരി ഏത്?",
+  "question_en": "Which pathogen causes typhoid?",
+  "explanation_ml": "സാൽമൊണെല്ല ടൈഫി എന്ന ബാക്ടീരിയയാണ് ടൈഫോയ്ഡ് ഉണ്ടാക്കുന്നത്.",
+  "explanation_en": "Typhoid is caused by the bacterium Salmonella typhi.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "വൈറസ്",
+    "en": "Virus",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ഫംഗസ്",
+    "en": "Fungus",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "പ്രോട്ടോസോവ",
+    "en": "Protozoa",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ബാക്ടീരിയ",
+    "en": "Bacteria",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 44
+ },
+ {
+  "id": 14853,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "കേരള വന നിയമം പ്രാബല്യത്തിൽ വന്ന വർഷം :",
+  "question_en": "In which year did the Kerala Forest Act come into force?",
+  "explanation_ml": "കേരള വന നിയമം 1961-ലാണ് പ്രാബല്യത്തിൽ വന്നത്.",
+  "explanation_en": "The Kerala Forest Act came into force in 1961.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "1961",
+    "en": "1961",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "1973",
+    "en": "1973",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "1976",
+    "en": "1976",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "1964",
+    "en": "1964",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 45
+ },
+ {
+  "id": 14854,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "മീനമാത ദുരന്തത്തിനു കാരണമായ രാസവസ്തു ഏത്?",
+  "question_en": "Which chemical caused the Minamata disaster?",
+  "explanation_ml": "ജപ്പാനിലെ മീനമാതയിൽ വ്യവസായ മലിനജലത്തിലുള്ള മീഥൈൽ മെർക്കുറി മൂലമാണ് ദുരന്തമുണ്ടായത്.",
+  "explanation_en": "The Minamata disaster in Japan was caused by methyl mercury in industrial waste water.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "മീഥൈൽ ഐസോസയനേറ്റ്",
+    "en": "Methyl isocyanate",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "മീഥൈൽ മെർക്കുറി",
+    "en": "Methyl mercury",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "കാർബൺ ടെട്രാക്ലോറൈഡ്",
+    "en": "Carbon tetrachloride",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "ക്ലോറോ ഫ്ലൂറോ കാർബൺ",
+    "en": "Chlorofluorocarbon",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 46
+ },
+ {
+  "id": 14855,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ആൽഗകളെക്കുറിച്ചുള്ള പഠനം ഏതു പേരിലറിയപ്പെടുന്നു?",
+  "question_en": "The study of algae is known as:",
+  "explanation_ml": "ആൽഗകളെക്കുറിച്ചുള്ള പഠനമാണ് ഫൈക്കോളജി; ഫംഗസുകളെക്കുറിച്ചുള്ളത് മൈക്കോളജി.",
+  "explanation_en": "Phycology is the study of algae; mycology is the study of fungi.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ആന്തോളജി",
+    "en": "Anthology",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "മൈക്കോളജി",
+    "en": "Mycology",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ഫൈക്കോളജി",
+    "en": "Phycology",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ഡെൻഡ്രോളജി",
+    "en": "Dendrology",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 47
+ },
+ {
+  "id": 14856,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "കേരളത്തിലെ ആരോഗ്യ വകുപ്പ് മന്ത്രി :",
+  "question_en": "Who was the Health Minister of Kerala (2017)?",
+  "explanation_ml": "2016-2021 കാലത്ത് കേരളത്തിന്റെ ആരോഗ്യ വകുപ്പ് മന്ത്രി കെ.കെ. ശൈലജ ആയിരുന്നു.",
+  "explanation_en": "K. K. Shailaja was the Health Minister of Kerala from 2016 to 2021.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "രവീന്ദ്രനാഥ്",
+    "en": "Raveendranath",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ജെ. മേഴ്സി കുട്ടി അമ്മ",
+    "en": "J. Mercykutty Amma",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "എം.എം. മാണി",
+    "en": "K. M. Mani",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "കെ.കെ. ശൈലജ",
+    "en": "K. K. Shailaja",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 48
+ },
+ {
+  "id": 14857,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഇന്ത്യയിലെ ആദ്യത്തെ ഇക്കോ ടൂറിസം പ്രൊജക്റ്റ് കേരളത്തിലാണുള്ളത്. എവിടെയാണിത്?",
+  "question_en": "India's first eco-tourism project is in Kerala. Where is it?",
+  "explanation_ml": "കൊല്ലം ജില്ലയിലെ തേന്മലയിലാണ് ഇന്ത്യയിലെ ആദ്യ ഇക്കോ ടൂറിസം പ്രൊജക്റ്റ്.",
+  "explanation_en": "India's first eco-tourism project is at Thenmala in Kollam district.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "തേന്മല",
+    "en": "Thenmala",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "ഇരവികുളം",
+    "en": "Eravikulam",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "പറമ്പിക്കുളം",
+    "en": "Parambikulam",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "നെയ്യാർ",
+    "en": "Neyyar",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 49
+ },
+ {
+  "id": 14858,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "അന്താരാഷ്ട്ര പയർ വർഷമായി ആചരിച്ച വർഷം :",
+  "question_en": "Which year was observed as the International Year of Pulses?",
+  "explanation_ml": "യു.എൻ. 2016-നെ അന്താരാഷ്ട്ര പയർ വർഷമായി പ്രഖ്യാപിച്ചു.",
+  "explanation_en": "The United Nations declared 2016 as the International Year of Pulses.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "2014",
+    "en": "2014",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "2016",
+    "en": "2016",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "2015",
+    "en": "2015",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "2012",
+    "en": "2012",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 50
+ },
+ {
+  "id": 14859,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "8 ÷ 4 + 2 × 4 =",
+  "question_en": "8 ÷ 4 + 2 × 4 =",
+  "explanation_ml": "ബോഡ്മാസ് നിയമം അനുസരിച്ച് ആദ്യം ഹരണവും ഗുണനവും: 8 ÷ 4 = 2, 2 × 4 = 8, പിന്നെ 2 + 8 = 10.",
+  "explanation_en": "By BODMAS, divide and multiply first: 8 ÷ 4 = 2, 2 × 4 = 8, then 2 + 8 = 10.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "16",
+    "en": "16",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "1/3",
+    "en": "1/3",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "10",
+    "en": "10",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "1",
+    "en": "1",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 51
+ },
+ {
+  "id": 14860,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "1 + 2½ + 3⅓ =",
+  "question_en": "1 + 2½ + 3⅓ =",
+  "explanation_ml": "1 + 5/2 + 10/3 = (6 + 15 + 20)/6 = 41/6.",
+  "explanation_en": "1 + 5/2 + 10/3 = (6 + 15 + 20)/6 = 41/6.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "6/41",
+    "en": "6/41",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "41/6",
+    "en": "41/6",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "32/5",
+    "en": "32/5",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "5/32",
+    "en": "5/32",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 52
+ },
+ {
+  "id": 14861,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു സംഖ്യയുടെ 15% എന്നത് 27 ആയാൽ സംഖ്യ കാണുക :",
+  "question_en": "If 15% of a number is 27, find the number.",
+  "explanation_ml": "സംഖ്യ = 27 × 100 / 15 = 180.",
+  "explanation_en": "Number = 27 × 100 / 15 = 180.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "180",
+    "en": "180",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "27",
+    "en": "27",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "90",
+    "en": "90",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "18",
+    "en": "18",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 53
+ },
+ {
+  "id": 14862,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "400 രൂപയ്ക്ക് വാങ്ങിയ ഒരു സാധനം 440 രൂപയ്ക്ക് വിറ്റാൽ ലാഭശതമാനം എത്ര?",
+  "question_en": "An article bought for Rs 400 is sold for Rs 440. What is the profit percentage?",
+  "explanation_ml": "ലാഭം = 440 - 400 = 40. ലാഭശതമാനം = 40/400 × 100 = 10%.",
+  "explanation_en": "Profit = 440 - 400 = 40. Profit percentage = 40/400 × 100 = 10%.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "20",
+    "en": "20",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "10",
+    "en": "10",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "40",
+    "en": "40",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "5",
+    "en": "5",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 54
+ },
+ {
+  "id": 14863,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "2400 രൂപയ്ക്ക് 2 വർഷത്തേ പലിശ 384 രൂപ ആയാൽ പലിശ നിരക്ക് എത്ര ശതമാനം?",
+  "question_en": "The simple interest on Rs 2400 for 2 years is Rs 384. Find the rate of interest.",
+  "explanation_ml": "R = 100 × SI / (P × T) = 100 × 384 / (2400 × 2) = 8%.",
+  "explanation_en": "R = 100 × SI / (P × T) = 100 × 384 / (2400 × 2) = 8%.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "10",
+    "en": "10",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "24",
+    "en": "24",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "12",
+    "en": "12",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "8",
+    "en": "8",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 55
+ },
+ {
+  "id": 14864,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "A : B = 1 : 3, B : C = 4 : 5 ആയാൽ A : C എത്ര?",
+  "question_en": "If A : B = 1 : 3 and B : C = 4 : 5, then A : C =",
+  "explanation_ml": "A : B = 1 : 3 = 4 : 12, B : C = 4 : 5 = 12 : 15. അതിനാൽ A : C = 4 : 15.",
+  "explanation_en": "A : B = 1 : 3 = 4 : 12 and B : C = 4 : 5 = 12 : 15, so A : C = 4 : 15.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "15 : 4",
+    "en": "15 : 4",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "4 : 15",
+    "en": "4 : 15",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "1 : 5",
+    "en": "1 : 5",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "1 : 4",
+    "en": "1 : 4",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 56
+ },
+ {
+  "id": 14865,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "10, 12, 14, 16, 18 എന്നീ സംഖ്യകളുടെ ശരാശരി കാണുക :",
+  "question_en": "Find the average of 10, 12, 14, 16 and 18.",
+  "explanation_ml": "തുക = 70, എണ്ണം = 5, ശരാശരി = 70/5 = 14.",
+  "explanation_en": "Sum = 70, count = 5, average = 70/5 = 14.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "14",
+    "en": "14",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "16",
+    "en": "16",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "15",
+    "en": "15",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "12",
+    "en": "12",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 57
+ },
+ {
+  "id": 14866,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "(5⁴ × 5³) / 5⁷ =",
+  "question_en": "(5⁴ × 5³) / 5⁷ =",
+  "explanation_ml": "5⁴ × 5³ = 5⁷; 5⁷ / 5⁷ = 1.",
+  "explanation_en": "5⁴ × 5³ = 5⁷, and 5⁷ / 5⁷ = 1.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "1",
+    "en": "1",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "5⁸",
+    "en": "5⁸",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "5",
+    "en": "5",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "25",
+    "en": "25",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 58
+ },
+ {
+  "id": 14867,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു സമചതുരത്തിന്റെ ചുറ്റളവ് 16 സെ.മീ. ആയാൽ അതിന്റെ പരപ്പളവ് എത്ര ച.സെ.മീ. ആയിരിക്കും?",
+  "question_en": "The perimeter of a square is 16 cm. What is its area in sq cm?",
+  "explanation_ml": "വശം = 16/4 = 4 സെ.മീ. പരപ്പളവ് = 4 × 4 = 16 ച.സെ.മീ.",
+  "explanation_en": "Side = 16/4 = 4 cm. Area = 4 × 4 = 16 sq cm.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "64",
+    "en": "64",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "32",
+    "en": "32",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "8",
+    "en": "8",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "16",
+    "en": "16",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 59
+ },
+ {
+  "id": 14868,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "4, 7, 10, .... എന്ന സമാന്തര ശ്രേണിയുടെ 101-ാം പദം എത്ര?",
+  "question_en": "What is the 101st term of the arithmetic sequence 4, 7, 10, ...?",
+  "explanation_ml": "a = 4, d = 3. aₙ = a + (n-1)d = 4 + 100 × 3 = 304.",
+  "explanation_en": "a = 4, d = 3. aₙ = a + (n-1)d = 4 + 100 × 3 = 304.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "105",
+    "en": "105",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "340",
+    "en": "340",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "304",
+    "en": "304",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "101",
+    "en": "101",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 60
+ },
+ {
+  "id": 14869,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "വിട്ടുപോയ അക്കം പൂരിപ്പിക്കുക : 4, 10, 6, 13, 8, _____.",
+  "question_en": "Fill in the missing number: 4, 10, 6, 13, 8, _____.",
+  "explanation_ml": "+6, -4, +7, -5, +8 എന്ന ക്രമത്തിൽ മാറുന്നു; അതിനാൽ 8 + 8 = 16.",
+  "explanation_en": "The pattern is +6, -4, +7, -5, +8, so the next number is 8 + 8 = 16.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "16",
+    "en": "16",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "10",
+    "en": "10",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "11",
+    "en": "11",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "12",
+    "en": "12",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 61
+ },
+ {
+  "id": 14870,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "8 + 2 = 610, 9 + 5 = 414 ആയാൽ 8 + 7 =",
+  "question_en": "If 8 + 2 = 610 and 9 + 5 = 414, then 8 + 7 =",
+  "explanation_ml": "ആദ്യം തുകയും പിന്നെ വ്യത്യാസവും ചേർത്തെഴുതുന്നു: 8 + 7 = 15, 8 - 7 = 1, അതിനാൽ 115.",
+  "explanation_en": "Write the sum first and then the difference: 8 + 7 = 15 and 8 - 7 = 1, so the answer is 115.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "151",
+    "en": "151",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "115",
+    "en": "115",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "414",
+    "en": "414",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "610",
+    "en": "610",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 62
+ },
+ {
+  "id": 14871,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "125 : 25 :: 64 : ______",
+  "question_en": "125 : 25 :: 64 : ______",
+  "explanation_ml": "125 = 5³, 25 = 5². അതുപോലെ 64 = 4³, അതിനാൽ ഉത്തരം 4² = 16.",
+  "explanation_en": "125 = 5³ and 25 = 5². Likewise 64 = 4³, so the answer is 4² = 16.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "8",
+    "en": "8",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "4",
+    "en": "4",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "32",
+    "en": "32",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "16",
+    "en": "16",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 63
+ },
+ {
+  "id": 14872,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒറ്റയാൻ ഏത്?",
+  "question_en": "Find the odd one out.",
+  "explanation_ml": "വൃത്തം ഒരു സമതല രൂപമാണ്; ബാക്കിയുള്ളവ മൂന്നു മാനങ്ങളുള്ള ഘനരൂപങ്ങളാണ്.",
+  "explanation_en": "A circle is a flat (2-D) shape; the others are solid (3-D) shapes.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഗോളം",
+    "en": "Sphere",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "സിലിണ്ടർ",
+    "en": "Cylinder",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "വൃത്തം",
+    "en": "Circle",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ക്യൂബ്",
+    "en": "Cube",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 64
+ },
+ {
+  "id": 14873,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "DOG എന്നത് WLT എന്നെഴുതാമെങ്കിൽ CAT എന്നത് എങ്ങനെ എഴുതാം?",
+  "question_en": "If DOG is written as WLT, how is CAT written?",
+  "explanation_ml": "അക്ഷരമാല വിപരീത ക്രമത്തിൽ എഴുതുന്നു (A↔Z): C→X, A→Z, T→G. അതിനാൽ CAT = XZG.",
+  "explanation_en": "Each letter is replaced by its reverse-alphabet partner (A↔Z): C→X, A→Z, T→G, so CAT = XZG.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "LTW",
+    "en": "LTW",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "YFH",
+    "en": "YFH",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "XZI",
+    "en": "XZI",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "XZG",
+    "en": "XZG",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 65
+ },
+ {
+  "id": 14874,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു ക്ലോക്കിൽ സമയം 4.10 ആയാൽ കണ്ണാടിയിൽ അതിന്റെ പ്രതിബിംബം ഏത് സമയം കാണിക്കും?",
+  "question_en": "A clock shows 4.10. What time will its mirror image show?",
+  "explanation_ml": "കണ്ണാടി സമയം = 11:60 - 4:10 = 7:50.",
+  "explanation_en": "Mirror time = 11:60 - 4:10 = 7:50.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "8.50",
+    "en": "8.50",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "7.50",
+    "en": "7.50",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "4.10",
+    "en": "4.10",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "7.10",
+    "en": "7.10",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 66
+ },
+ {
+  "id": 14875,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു ക്ലോക്കിലെ സമയം 12.15 ആയാൽ അതിന്റെ മിനിറ്റ് സൂചിക്കും മണിക്കൂർ സൂചിക്കും ഇടയിലുള്ള കോൺ എത്ര ഡിഗ്രി?",
+  "question_en": "At 12.15, what is the angle between the minute hand and the hour hand of a clock?",
+  "explanation_ml": "കോൺ = |30H - 5.5M| = |30 × 12 - 5.5 × 15| = |360 - 82.5| = 82.5°.",
+  "explanation_en": "Angle = |30H - 5.5M| = |30 × 12 - 5.5 × 15| = |360 - 82.5| = 82.5°.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "90",
+    "en": "90",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "80",
+    "en": "80",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "82½",
+    "en": "82½",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "22½",
+    "en": "22½",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 67
+ },
+ {
+  "id": 14876,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "2012 ഫെബ്രുവരി 2-ാം തീയതി വ്യാഴാഴ്ച ആയാൽ മാർച്ച് 2-ാം തീയതി ______ ദിവസമാണ്.",
+  "question_en": "If 2 February 2012 is a Thursday, then 2 March is a ______.",
+  "explanation_ml": "2012 അധിവർഷമാണ്; ഫെബ്രുവരിക്ക് 29 ദിവസം. ഫെബ്രുവരി 2 മുതൽ മാർച്ച് 2 വരെ 29 ദിവസം = 4 ആഴ്ച + 1 ദിവസം. അതിനാൽ വെള്ളി.",
+  "explanation_en": "2012 is a leap year, so February has 29 days. From 2 February to 2 March is 29 days = 4 weeks + 1 day, so it is Friday.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "തിങ്കൾ",
+    "en": "Monday",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ബുധൻ",
+    "en": "Wednesday",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "വ്യാഴം",
+    "en": "Thursday",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "വെള്ളി",
+    "en": "Friday",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 68
+ },
+ {
+  "id": 14877,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരാൾ 25 മീറ്റർ കിഴക്കോട്ട് നടന്നശേഷം ഇടത്തോട്ട് തിരിഞ്ഞ് 10 മീറ്ററും പിന്നീട് വലത്തോട്ട് തിരിഞ്ഞ് 20 മീറ്ററും വീണ്ടും വലത്തോട്ട് തിരിഞ്ഞ് 10 മീറ്ററും നടന്നു. എങ്കിൽ അയാൾ പുറപ്പെട്ട സ്ഥലത്തിന് എത്ര മീറ്റർ അകലെയാണ്?",
+  "question_en": "A man walks 25 m east, turns left and walks 10 m, turns right and walks 20 m, then turns right and walks 10 m. How far is he from the starting point?",
+  "explanation_ml": "കിഴക്കോട്ട് ആകെ 25 + 20 = 45 മീറ്റർ; വടക്കോട്ട് 10 മീറ്ററും തെക്കോട്ട് 10 മീറ്ററും പരസ്പരം റദ്ദാകുന്നു. അതിനാൽ ദൂരം 45 മീറ്റർ.",
+  "explanation_en": "He goes 25 + 20 = 45 m east. The 10 m north and 10 m south cancel out, so he is 45 m from the start.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "25",
+    "en": "25",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "50",
+    "en": "50",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "45",
+    "en": "45",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "20",
+    "en": "20",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 69
+ },
+ {
+  "id": 14878,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ഒരു കൂട്ടിൽ തോമാസ് മുന്നിൽ നിന്ന് ഒൻപതാമതും പിന്നിൽ നിന്ന് എട്ടാമതും ആയാൽ കൂട്ടിൽ ആകെ എത്ര പേരുണ്ട്?",
+  "question_en": "In a group, Thomas is 9th from the front and 8th from the back. How many people are in the group?",
+  "explanation_ml": "ആകെ = 9 + 8 - 1 = 16 (തോമാസിനെ രണ്ടുതവണ എണ്ണിയതിനാൽ ഒന്ന് കുറയ്ക്കണം).",
+  "explanation_en": "Total = 9 + 8 - 1 = 16, because Thomas is counted twice.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "16",
+    "en": "16",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "17",
+    "en": "17",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "15",
+    "en": "15",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "18",
+    "en": "18",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 70
+ },
+ {
+  "id": 14879,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "The bomb ______ near the busy vegetable market.",
+  "question_en": "The bomb ______ near the busy vegetable market.",
+  "explanation_ml": "'went off' എന്നാൽ പൊട്ടിത്തെറിച്ചു എന്നാണ് അർത്ഥം.",
+  "explanation_en": "'Went off' means exploded.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "put out",
+    "en": "put out",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "went off",
+    "en": "went off",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "put across",
+    "en": "put across",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "got away",
+    "en": "got away",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 71
+ },
+ {
+  "id": 14880,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "Choose the sentence with correct order :",
+  "question_en": "Choose the sentence with correct order :",
+  "explanation_ml": "ചോദ്യവാക്യത്തിൽ സഹായക്രിയ (can't) 'why' എന്നതിന് ശേഷം കർത്താവിന് മുൻപ് വരണം: Why can't we have...",
+  "explanation_en": "In a question the helping verb comes after 'why' and before the subject: Why can't we have...?",
+  "options": [
+   {
+    "label": "A",
+    "ml": "Why can't we have a cup of soup at first?",
+    "en": "Why can't we have a cup of soup at first?",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "Why we can't have a cup of soup at first?",
+    "en": "Why we can't have a cup of soup at first?",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "Can't why we have a cup of soup at first?",
+    "en": "Can't why we have a cup of soup at first?",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "Why have we can't a cup of soup at first?",
+    "en": "Why have we can't a cup of soup at first?",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 72
+ },
+ {
+  "id": 14881,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "Let's read a new story, ______?",
+  "question_en": "Let's read a new story, ______?",
+  "explanation_ml": "'Let's' എന്നതിന് ശേഷം ടാഗ് ചോദ്യം 'shall we' ആണ്.",
+  "explanation_en": "After 'Let's', the question tag is 'shall we'.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "don't it",
+    "en": "don't it",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "didn't it",
+    "en": "didn't it",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "have we",
+    "en": "have we",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "shall we",
+    "en": "shall we",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 73
+ },
+ {
+  "id": 14882,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "The deeper she studied, ______ :",
+  "question_en": "The deeper she studied, ______ :",
+  "explanation_ml": "'The + comparative, the + comparative' എന്ന ഘടനയാണ് ശരി: the deeper ... the greater.",
+  "explanation_en": "The correct pattern is 'the + comparative, the + comparative': the deeper she studied, the greater she understood.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "the great she understood",
+    "en": "the great she understood",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "the greater she understood",
+    "en": "the greater she understood",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "the much great she understood",
+    "en": "the much great she understood",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "the greatest she understood",
+    "en": "the greatest she understood",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 74
+ },
+ {
+  "id": 14883,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "Choose the correctly spelled word :",
+  "question_en": "Choose the correctly spelled word :",
+  "explanation_ml": "ശരിയായ അക്ഷരവിന്യാസം accommodate ആണ് (double c, double m).",
+  "explanation_en": "The correct spelling is accommodate (double c and double m).",
+  "options": [
+   {
+    "label": "A",
+    "ml": "accomodate",
+    "en": "accomodate",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "acomodate",
+    "en": "acomodate",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "accommodate",
+    "en": "accommodate",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "acomodat",
+    "en": "acomodat",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 75
+ },
+ {
+  "id": 14884,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "We live in ______ big house with a white door.",
+  "question_en": "We live in ______ big house with a white door.",
+  "explanation_ml": "'with a white door' എന്ന ഭാഗം വീടിനെ വ്യക്തമാക്കുന്നതിനാൽ നിശ്ചിത ആർട്ടിക്കിൾ 'the' വരുന്നു (ഔദ്യോഗിക ഉത്തരസൂചിക പ്രകാരം).",
+  "explanation_en": "The phrase 'with a white door' identifies the house, so the definite article 'the' is used (as per the official answer key).",
+  "options": [
+   {
+    "label": "A",
+    "ml": "the",
+    "en": "the",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "a",
+    "en": "a",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "at",
+    "en": "at",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "an",
+    "en": "an",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 76
+ },
+ {
+  "id": 14885,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "If you throw the knife, ______ :",
+  "question_en": "If you throw the knife, ______ :",
+  "explanation_ml": "If + simple present എന്നതിന് ശേഷം ഫലഭാഗത്തിൽ 'will + verb' വരുന്നു: I will get down.",
+  "explanation_en": "After an 'if' clause in the simple present, the result clause takes 'will + verb': I will get down.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "I will get down",
+    "en": "I will get down",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "I get down",
+    "en": "I get down",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "I would get down",
+    "en": "I would get down",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "I would got down",
+    "en": "I would got down",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 77
+ },
+ {
+  "id": 14886,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "Synonym of kind hearted is :",
+  "question_en": "Synonym of kind hearted is :",
+  "explanation_ml": "kind hearted എന്നതിന്റെ അർത്ഥം 'ദയാലുവായ' എന്നാണ്; അതിന്റെ പര്യായം benevolent.",
+  "explanation_en": "'Kind hearted' means generous and caring; its synonym is benevolent.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "bigamy",
+    "en": "bigamy",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "benevolent",
+    "en": "benevolent",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "bifurcate",
+    "en": "bifurcate",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "bilingual",
+    "en": "bilingual",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 78
+ },
+ {
+  "id": 14887,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "Dutch courage means :",
+  "question_en": "Dutch courage means :",
+  "explanation_ml": "'Dutch courage' എന്ന ഇംഗ്ലീഷ് ശൈലിയുടെ അർത്ഥം മദ്യം കുടിച്ച് ലഭിക്കുന്ന കൃത്രിമ ധൈര്യം എന്നാണ്.",
+  "explanation_en": "The idiom 'Dutch courage' means courage that comes from drinking alcohol.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "courage of Dutch people",
+    "en": "courage of Dutch people",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "courage to travel sea",
+    "en": "courage to travel sea",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "courage induced by alcohol",
+    "en": "courage induced by alcohol",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "courage induced by friends",
+    "en": "courage induced by friends",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 79
+ },
+ {
+  "id": 14888,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "The police asked :",
+  "question_en": "The police asked :",
+  "explanation_ml": "പരോക്ഷ ചോദ്യത്തിൽ വാക്യക്രമം കർത്താവ് + ക്രിയ ആകണം: where his home was.",
+  "explanation_en": "In reported speech the word order is subject + verb: where his home was.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "where is your home",
+    "en": "where is your home",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "where his home was",
+    "en": "where his home was",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "where is his home",
+    "en": "where is his home",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "where was his home",
+    "en": "where was his home",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 80
+ },
+ {
+  "id": 14889,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "Antonym of compulsory is :",
+  "question_en": "Antonym of compulsory is :",
+  "explanation_ml": "compulsory (നിർബന്ധമായത്) എന്നതിന്റെ വിപരീതം voluntary (സ്വമേധയാ ഉള്ളത്) ആണ്.",
+  "explanation_en": "The opposite of compulsory (required) is voluntary (done by choice).",
+  "options": [
+   {
+    "label": "A",
+    "ml": "uncompulsory",
+    "en": "uncompulsory",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "incompulsory",
+    "en": "incompulsory",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "occasional",
+    "en": "occasional",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "voluntary",
+    "en": "voluntary",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 81
+ },
+ {
+  "id": 14890,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "The editor was editing an important news. The passive form of this sentence is :",
+  "question_en": "The editor was editing an important news. The passive form of this sentence is :",
+  "explanation_ml": "Past continuous-ന്റെ passive രൂപം was/were + being + past participle: An important news was being edited by the editor.",
+  "explanation_en": "The passive of the past continuous is was/were + being + past participle: An important news was being edited by the editor.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "The editor was being edited by an important news",
+    "en": "The editor was being edited by an important news",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "An important news had been edited by the editor",
+    "en": "An important news had been edited by the editor",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "An important news was edited by the editor",
+    "en": "An important news was edited by the editor",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "An important news was being edited by the editor",
+    "en": "An important news was being edited by the editor",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 84
+ },
+ {
+  "id": 14891,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "My daughter was rejoiced ______ hearing the result.",
+  "question_en": "My daughter was rejoiced ______ hearing the result.",
+  "explanation_ml": "rejoiced at something എന്നതാണ് ശരിയായ പ്രയോഗം: rejoiced at hearing the result.",
+  "explanation_en": "The correct phrase is 'rejoiced at' something: rejoiced at hearing the result.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "on",
+    "en": "on",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "at",
+    "en": "at",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "from",
+    "en": "from",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "for",
+    "en": "for",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 85
+ },
+ {
+  "id": 14892,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "Robert was inattentive ______ he had a car accident.",
+  "question_en": "Robert was inattentive ______ he had a car accident.",
+  "explanation_ml": "കാരണവും ഫലവും ബന്ധിപ്പിക്കാൻ 'so' ഉപയോഗിക്കുന്നു: inattentive, so he had an accident.",
+  "explanation_en": "'So' joins the cause and the result: he was inattentive, so he had an accident.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "because of",
+    "en": "because of",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "so",
+    "en": "so",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "due to",
+    "en": "due to",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "even though",
+    "en": "even though",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 86
+ },
+ {
+  "id": 14893,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "The white car is ______ more expensive than the green.",
+  "question_en": "The white car is ______ more expensive than the green.",
+  "explanation_ml": "comparative-ന് മുൻപ് 'slightly' വരുന്നു: slightly more expensive.",
+  "explanation_en": "'Slightly' can modify a comparative: slightly more expensive.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "very",
+    "en": "very",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "pretty",
+    "en": "pretty",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "fairly",
+    "en": "fairly",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "slightly",
+    "en": "slightly",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 87
+ },
+ {
+  "id": 14894,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "Peter ______ his home work before the teacher arrived.",
+  "question_en": "Peter ______ his home work before the teacher arrived.",
+  "explanation_ml": "രണ്ട് ഭൂതകാല പ്രവൃത്തികളിൽ നേരത്തെ നടന്നതിന് past perfect (had completed) വരുന്നു.",
+  "explanation_en": "For the earlier of two past actions we use the past perfect: had completed.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "has complete",
+    "en": "has complete",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "was complete",
+    "en": "was complete",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "had completed",
+    "en": "had completed",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "was completing",
+    "en": "was completing",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 88
+ },
+ {
+  "id": 14895,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "A ______ of monkeys entered from forest and destroyed the crops.",
+  "question_en": "A ______ of monkeys entered from forest and destroyed the crops.",
+  "explanation_ml": "കുരങ്ങുകളുടെ കൂട്ടത്തിന് 'a tribe of monkeys' എന്നാണ് പറയുന്നത്.",
+  "explanation_en": "The collective noun for monkeys is 'a tribe of monkeys'.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "herd",
+    "en": "herd",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "army",
+    "en": "army",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "tribe",
+    "en": "tribe",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "flock",
+    "en": "flock",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 89
+ },
+ {
+  "id": 14896,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "______ the weather forecasts the city was hit by huge sand storm.",
+  "question_en": "______ the weather forecasts the city was hit by huge sand storm.",
+  "explanation_ml": "വിപരീത ബന്ധം കാണിക്കാൻ 'Despite' വരുന്നു: Despite the forecasts, the city was hit...",
+  "explanation_en": "'Despite' shows contrast: Despite the weather forecasts, the city was hit by a huge sand storm.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "Therefore",
+    "en": "Therefore",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "Because",
+    "en": "Because",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "Despite",
+    "en": "Despite",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "However",
+    "en": "However",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 90
+ },
+ {
+  "id": 14897,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "മേയനാമത്തിന് ഉദാഹരണം :",
+  "question_en": "An example of a 'meyanaamam' (mass noun) is:",
+  "explanation_ml": "എണ്ണിത്തിരിക്കാനാവാത്ത ദ്രവ്യത്തെ കുറിക്കുന്ന നാമമാണ് മേയനാമം; വെള്ളം ഇതിന് ഉദാഹരണമാണ് (ഔദ്യോഗിക ഉത്തരസൂചിക പ്രകാരം).",
+  "explanation_en": "A meyanaamam names something that cannot be counted as separate units; water is given as the example (as per the official answer key).",
+  "options": [
+   {
+    "label": "A",
+    "ml": "മണ്ണ്",
+    "en": "Soil",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "വെള്ളം",
+    "en": "Water",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "നെയ്യ്",
+    "en": "Ghee",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "വെണ്ണ",
+    "en": "Butter",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 91
+ },
+ {
+  "id": 14898,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'പ്രിയജനവിരഹം' എന്ന സമസ്തപദത്തിന്റെ വിഗ്രഹാർത്ഥം :",
+  "question_en": "The vigraha (expanded meaning) of the compound word 'priyajanaviraham' is:",
+  "explanation_ml": "പ്രിയജനങ്ങളുടെ വിരഹം എന്നാണ് 'പ്രിയജനവിരഹം' എന്ന ഷഷ്ഠീ തത്പുരുഷ സമാസത്തിന്റെ വിഗ്രഹാർത്ഥം.",
+  "explanation_en": "'Priyajanaviraham' is a shashthi tatpurusha compound meaning 'the separation from dear people'.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "പ്രിയജനത്തിന്റെ വിരഹം",
+    "en": "പ്രിയജനത്തിന്റെ വിരഹം",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "പ്രിയരായ ജനങ്ങളുടെ വിരഹം",
+    "en": "പ്രിയരായ ജനങ്ങളുടെ വിരഹം",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "പ്രിയജനത്താലുള്ള വിരഹം",
+    "en": "പ്രിയജനത്താലുള്ള വിരഹം",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "പ്രിയജനങ്ങളുടെ വിരഹം",
+    "en": "പ്രിയജനങ്ങളുടെ വിരഹം",
+    "correct": true
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 92
+ },
+ {
+  "id": 14899,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ശരിയായ പദപ്രയോഗം കണ്ടെത്തുക :",
+  "question_en": "Find the correctly written word:",
+  "explanation_ml": "ശരിയായ രൂപം 'പശ്ചാത്താപം' ആണ് (പശ്ചാത് + താപം).",
+  "explanation_en": "The correct spelling is 'pashchaattaapam' (regret or repentance).",
+  "options": [
+   {
+    "label": "A",
+    "ml": "പശ്ചാത്താപം",
+    "en": "Pashchaattaapam",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "പശ്ചരാത്താപം",
+    "en": "Pashcharaattaapam",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "പശ്ച‍ാത്താപം",
+    "en": "Pashchaattaapam (with chandrakkala on ശ)",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "പശ്ചാത്ഥാപം",
+    "en": "Pashchaatthaapam",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 93
+ },
+ {
+  "id": 14900,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "ശരിയായ വാക്യപ്രയോഗം കണ്ടെത്തുക :",
+  "question_en": "Find the sentence with the correct usage:",
+  "explanation_ml": "'തൊടുകയോ രുചിക്കുകയോ ചെയ്യരുത്' എന്നതാണ് വ്യാകരണപരമായി ശരിയായ വാക്യം.",
+  "explanation_en": "'Thodukayo ruchikkukayo cheyyaruthu' (do not touch or taste) is the grammatically correct sentence.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "മദ്യം തൊട്ടാൽ രുചിക്കുക ചെയ്യരുത്",
+    "en": "മദ്യം തൊട്ടാൽ രുചിക്കുക ചെയ്യരുത്",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "മദ്യം തൊടുകയോ രുചിക്കുകയോ ചെയ്യരുത്",
+    "en": "മദ്യം തൊടുകയോ രുചിക്കുകയോ ചെയ്യരുത്",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "മദ്യം തൊട്ട് രുചിക്കുക ചെയ്യരുത്",
+    "en": "മദ്യം തൊട്ട് രുചിക്കുക ചെയ്യരുത്",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "മദ്യം തൊടുകയോ രുചിച്ചിട്ടോ ചെയ്യരുത്",
+    "en": "മദ്യം തൊടുകയോ രുചിച്ചിട്ടോ ചെയ്യരുത്",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 94
+ },
+ {
+  "id": 14901,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "അമ്മയുടെ പര്യായപദമല്ലാത്തത് :",
+  "question_en": "Which is not a synonym of 'mother'?",
+  "explanation_ml": "ജനയിതാവ് എന്നാൽ പിതാവ് എന്നാണ് അർത്ഥം; ബാക്കിയുള്ളവ അമ്മയുടെ പര്യായങ്ങളാണ്.",
+  "explanation_en": "'Janayithavu' means father. The other three words are synonyms of mother.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ജനയിത്രി",
+    "en": "Janayithri",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "ജനനി",
+    "en": "Janani",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "ജനയിതാവ്",
+    "en": "Janayithavu",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "ജനിത്രി",
+    "en": "Janithri",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 95
+ },
+ {
+  "id": 14902,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "എം.ടി. വാസുദേവൻ നായരുടെ 'രണ്ടാമൂഴം' എന്ന നോവലിലെ കേന്ദ്രകഥാപാത്രം :",
+  "question_en": "Who is the central character of M. T. Vasudevan Nair's novel 'Randamoozham'?",
+  "explanation_ml": "മഹാഭാരതത്തിലെ ഭീമന്റെ കാഴ്ചപ്പാടിൽ എഴുതിയ നോവലാണ് രണ്ടാമൂഴം.",
+  "explanation_en": "'Randamoozham' retells the Mahabharata from the point of view of Bheema.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ഭീമൻ",
+    "en": "Bheeman",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "സഹദേവൻ",
+    "en": "Sahadevan",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "അർജ്ജുനൻ",
+    "en": "Arjunan",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "നകുലൻ",
+    "en": "Nakulan",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 96
+ },
+ {
+  "id": 14903,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'കേരളപാണിനി' എന്ന തൂലികാനാമത്തിൽ അറിയപ്പെടുന്ന സാഹിത്യകാരൻ :",
+  "question_en": "Which writer is known by the pen name 'Keralapanini'?",
+  "explanation_ml": "'കേരളപാണിനീയം' എന്ന വ്യാകരണ ഗ്രന്ഥത്തിന്റെ രചയിതാവായ എ.ആർ. രാജരാജവർമ്മയാണ് കേരളപാണിനി.",
+  "explanation_en": "A. R. Rajaraja Varma, author of the grammar 'Keralapanineeyam', is known as Keralapanini.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "കേരളവർമ്മ വലിയ കോയിത്തമ്പുരാൻ",
+    "en": "Kerala Varma Valiya Koil Thampuran",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "എ.ആർ. രാജരാജവർമ്മ",
+    "en": "A. R. Rajaraja Varma",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "രാജാ രവിവർമ്മ",
+    "en": "Raja Ravi Varma",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "വെണ്ണി മഹൻ നമ്പൂതിരി",
+    "en": "Venni Mahan Namboothiri",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 97
+ },
+ {
+  "id": 14904,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "2015-ലെ വയലാർ അവാർഡ് നേടിയ കൃതി :",
+  "question_en": "Which work won the Vayalar Award in 2015?",
+  "explanation_ml": "2015-ലെ വയലാർ അവാർഡ് സുഭാഷ് ചന്ദ്രന്റെ 'മനുഷ്യൻ ഒരു ആമുഖം' എന്ന നോവലിന് ലഭിച്ചു.",
+  "explanation_en": "The 2015 Vayalar Award went to Subhash Chandran's novel 'Manushyanu Oru Aamukham'.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "ആടുജീവിതം",
+    "en": "Aadujeevitham",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "മനുഷ്യൻ ഒരു ആമുഖം",
+    "en": "Manushyanu Oru Aamukham",
+    "correct": true
+   },
+   {
+    "label": "C",
+    "ml": "ആയുസ്സിന്റെ പുസ്തകം",
+    "en": "Aayussinte Pusthakam",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "കുപ്പലിനെക്കുറിച്ചൊരു വിചിത്ര പുസ്തകം",
+    "en": "Kuppalinekkurichoru Vichitra Pusthakam",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 98
+ },
+ {
+  "id": 14905,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "'Barking dog seldom bite' :",
+  "question_en": "'Barking dog seldom bite' :",
+  "explanation_ml": "കൂടുതൽ ശബ്ദമുണ്ടാക്കുന്നവർ പലപ്പോഴും പ്രവൃത്തിയിൽ കുറവായിരിക്കും എന്നാണ് ഈ പഴഞ്ചൊല്ലിന്റെ അർത്ഥം.",
+  "explanation_en": "The proverb means that people who talk the most often do the least.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "കുരയ്ക്കും പട്ടി കടിക്കും",
+    "en": "കുരയ്ക്കും പട്ടി കടിക്കും",
+    "correct": false
+   },
+   {
+    "label": "B",
+    "ml": "കുരയ്ക്കും പട്ടി ചിലപ്പോൾ കടിക്കും",
+    "en": "കുരയ്ക്കും പട്ടി ചിലപ്പോൾ കടിക്കും",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "കുരയ്ക്കും പട്ടി കടിക്കില്ല",
+    "en": "കുരയ്ക്കും പട്ടി കടിക്കില്ല",
+    "correct": true
+   },
+   {
+    "label": "D",
+    "ml": "കുരയ്ക്കും പട്ടി ഒരു നാളും കടിക്കില്ല",
+    "en": "കുരയ്ക്കും പട്ടി ഒരു നാളും കടിക്കില്ല",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 99
+ },
+ {
+  "id": 14906,
+  "type": "single_choice",
+  "subject": "ldc-2017",
+  "subject_ml": "എൽ.ഡി.സി. 2017 മുൻവർഷ ചോദ്യപേപ്പർ",
+  "subject_en": "LDC 2017 Previous Paper",
+  "topic": "ldc-2017",
+  "paper_ml": "LDC 2017 — 79/2017 (ഇടുക്കി, ആലപ്പുഴ, കാസർകോട്)",
+  "paper_en": "LDC 2017 — 79/2017 (Idukki, Alappuzha, Kasaragod)",
+  "exam": "ldc",
+  "difficulty": "medium",
+  "question_ml": "As you sow, so shall you reap :",
+  "question_en": "As you sow, so shall you reap :",
+  "explanation_ml": "നമ്മുടെ പ്രവൃത്തികളുടെ ഫലം നാം തന്നെ അനുഭവിക്കും എന്നാണ് ഈ പഴഞ്ചൊല്ലിന്റെ അർത്ഥം.",
+  "explanation_en": "The proverb means that we will face the results of our own actions.",
+  "options": [
+   {
+    "label": "A",
+    "ml": "വിതച്ചതേ കൊയ്യൂ",
+    "en": "വിതച്ചതേ കൊയ്യൂ",
+    "correct": true
+   },
+   {
+    "label": "B",
+    "ml": "വിതച്ചാൽ മാത്രമേ കൊയ്യൂ",
+    "en": "വിതച്ചാൽ മാത്രമേ കൊയ്യൂ",
+    "correct": false
+   },
+   {
+    "label": "C",
+    "ml": "വിതച്ചതേ കൊയ്യാവൂ",
+    "en": "വിതച്ചതേ കൊയ്യാവൂ",
+    "correct": false
+   },
+   {
+    "label": "D",
+    "ml": "വിതച്ചാൽ കൊയ്യാനും കഴിയും",
+    "en": "വിതച്ചാൽ കൊയ്യാനും കഴിയും",
+    "correct": false
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "numeric_answer": null,
+  "numeric_tolerance": "0",
+  "source": "Kerala PSC LDC 2017 (79/2017) question paper with answer key — PSC Thriller",
+  "source_year": "2017",
+  "source_question_no": 100
  }
 ]
