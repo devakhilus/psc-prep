@@ -9,6 +9,7 @@ Live site: https://psc-prep-39np2g.freebuff.site
 - `site/` — the working website (plain HTML, CSS and JavaScript; no build step).
   - `index.html`, `styles.css`, `app.js`
   - `data/questions.json` — the question bank (14,809 questions in 10 topics)
+  - `data/papers.json` — previous question paper library: 282 paper links (2011–2026) from PSC Thriller, 184 with a direct PDF link. The site opens them in a new tab; it does not host the files.
   - `worker.js` — small fetch handler used for static hosting
 - `files/age-questions-part2.csv` — the 37 age questions in the 25-column CSV import format
 - `files/psc-platform-database-and-question-format.md` — database design and CSV format guide for the full Laravel + Livewire build

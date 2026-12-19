@@ -287,6 +287,13 @@ button.option:disabled { cursor: default; opacity: 1; color: inherit; }
 .search-row .input { max-width: 340px; }
 .empty { text-align: center; padding: 34px 16px; color: var(--muted); }
 
+/* Previous papers */
+.paper-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding: 14px 18px; }
+.paper-row + .paper-row { margin-top: 10px; }
+.paper-info { min-width: 0; flex: 1 1 260px; }
+.paper-info h3 { font-size: 15.5px; margin: 0 0 6px; overflow-wrap: anywhere; }
+.page-head .muted { max-width: 720px; }
+
 /* Responsive */
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; }

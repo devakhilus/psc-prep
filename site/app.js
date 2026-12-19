@@ -12,7 +12,8 @@
   const T = {
     en: {
       brand: "PSC Prep", tagline: "Kerala PSC exam practice",
-      home: "Home", practice: "Practice", mock: "Mock Test", history: "History", admin: "Questions",
+      home: "Home", practice: "Practice", mock: "Mock Test", papersNav: "Papers", history: "History", admin: "Questions",
+      papers: "Papers", papersTitle: "Previous question papers", papersText: "Previous Kerala PSC question papers with answer keys, from 2011 to 2026. Open a paper to read it on PSC Thriller. It opens in a new tab.", papersSearch: "Search by exam, QP code or year…", openPaper: "Open paper", openPdf: "PDF", papersEmpty: "No papers match your search.", papersWord: "papers", codeLabel: "QP code", papersNote: "Links open PSC Thriller (pscthriller.com) in a new tab. PSC Prep does not host these papers.", papersLoading: "Loading papers…",
       switchLang: "മലയാളം", footNote: 'Practice demo · Questions from Lakshya Kerala "Problems on Age Part II"',
       heroKicker: "Kerala PSC", heroTitle: "Practice Kerala PSC exam questions",
       heroText: "Age problems from previous year papers, with clear steps in Malayalam and English.",
@@ -56,7 +57,8 @@
     },
     ml: {
       brand: "PSC പ്രിപ്പ്", tagline: "കേരള PSC പരീക്ഷാ പരിശീലനം",
-      home: "ഹോം", practice: "പരിശീലനം", mock: "മോക്ക് ടെസ്റ്റ്", history: "ചരിത്രം", admin: "ചോദ്യങ്ങൾ",
+      home: "ഹോം", practice: "പരിശീലനം", mock: "മോക്ക് ടെസ്റ്റ്", papersNav: "പേപ്പറുകൾ", history: "ചരിത്രം", admin: "ചോദ്യങ്ങൾ",
+      papers: "പേപ്പറുകൾ", papersTitle: "മുൻവർഷ ചോദ്യപേപ്പറുകൾ", papersText: "2011 മുതൽ 2026 വരെയുള്ള കേരള PSC മുൻവർഷ ചോദ്യപേപ്പറുകളും ഉത്തരസൂചികയും. പേപ്പർ തുറക്കാൻ പേപ്പറിൽ ടാപ്പ് ചെയ്യൂ. അത് പുതിയ ടാബിൽ തുറക്കും.", papersSearch: "പരീക്ഷ, QP കോഡ്, വർഷം കൊണ്ട് തിരയൂ…", openPaper: "പേപ്പർ തുറക്കൂ", openPdf: "PDF", papersEmpty: "തിരയലിന് ഒത്ത പേപ്പറുകൾ ഇല്ല.", papersWord: "പേപ്പറുകൾ", codeLabel: "QP കോഡ്", papersNote: "ലിങ്കുകൾ PSC Thriller (pscthriller.com) സൈറ്റിൽ പുതിയ ടാബിൽ തുറക്കും. ആ പേപ്പറുകൾ ഈ സൈറ്റിൽ സൂക്ഷിക്കുന്നില്ല.", papersLoading: "പേപ്പറുകൾ ലോഡ് ചെയ്യുന്നു…",
       switchLang: "English", footNote: 'പരിശീലന ഡെമോ · ലക്ഷ്യ കേരള "Problems on Age Part II" ചോദ്യങ്ങൾ',
       heroKicker: "കേരള PSC", heroTitle: "കേരള PSC പരീക്ഷാ ചോദ്യങ്ങൾ പരിശീലിക്കൂ",
       heroText: "മുൻവർഷ ചോദ്യപേപ്പറുകളിലെ പ്രായ ചോദ്യങ്ങൾ. മലയാളത്തിലും ഇംഗ്ലീഷിലും ലളിതമായ ഘട്ടങ്ങളോടെ.",
@@ -101,12 +103,15 @@
   };
 
   let BASE = [];
+  let PAPERS = [];
+  let papersReady = false;
   let timerId = null;
   let state = {
     lang: localStorage.getItem("psc_lang") || "ml",
     adminPreview: null,
     adminMsg: "",
     adminSearch: "",
+    paperSearch: "",
     ownerError: "",
     query: new URLSearchParams("")
   };
@@ -256,6 +261,7 @@
     if (page === "practice" || page === "mock") renderSetup(page);
     else if (page === "test") renderTest();
     else if (page === "result") renderResult(parts[1]);
+    else if (page === "papers") renderPapers();
     else if (page === "history") renderHistory();
     else if (page === "admin") { if (isOwner()) renderAdmin(); else renderLocked(); }
     else renderHome();
@@ -291,6 +297,7 @@
       + '    <div class="btn-row">'
       + '      <a class="btn btn-primary" href="#/practice">' + esc(t("startPractice")) + '</a>'
       + '      <a class="btn btn-ghost" href="#/mock">' + esc(t("takeMock")) + '</a>'
+      + '      <a class="btn btn-ghost" href="#/papers">' + esc(t("papers")) + (PAPERS.length ? ' (' + PAPERS.length + ')' : '') + '</a>'
       + '    </div>'
       + '  </div>'
       + '  <div class="hero-side"><div class="stat-grid">'
@@ -304,6 +311,64 @@
       + cards
       + '<div class="note">' + esc(t("paperNote")) + '</div>';
     app.innerHTML = html;
+  }
+
+  /* ---------- previous papers ---------- */
+  function paperMatches(p, term) {
+    if (!term) return true;
+    return (p.title + " " + (p.code || "") + " " + (p.year || "")).toLowerCase().indexOf(term) !== -1;
+  }
+  function paperListHtml() {
+    const term = state.paperSearch.trim().toLowerCase();
+    const list = PAPERS.filter(function (p) { return paperMatches(p, term); });
+    if (!list.length) return '<div class="empty">' + esc(t("papersEmpty")) + '</div>';
+    let html = '';
+    const years = [];
+    list.forEach(function (p) { const y = p.year || "—"; if (years.indexOf(y) === -1) years.push(y); });
+    years.forEach(function (y) {
+      const items = list.filter(function (p) { return (p.year || "—") === y; });
+      html += '<h2 class="section-title">' + esc(y) + ' <span class="muted small">· ' + items.length + ' ' + esc(t("papersWord")) + '</span></h2>';
+      items.forEach(function (p) {
+        html += '<div class="card paper-row">'
+          + '  <div class="paper-info">'
+          + '    <h3>' + esc(p.title) + '</h3>'
+          + '    <div class="chips">'
+          + (p.code ? '<span class="chip">' + esc(p.code) + '</span>' : '')
+          + '    <span class="chip gray">' + esc(p.year || "—") + '</span>'
+          + '    </div>'
+          + '  </div>'
+          + '  <div class="btn-row">'
+          + '    <a class="btn btn-primary btn-sm" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' + esc(t("openPaper")) + '</a>'
+          + (p.pdf ? '<a class="btn btn-sm" href="' + esc(p.pdf) + '" target="_blank" rel="noopener noreferrer">' + esc(t("openPdf")) + '</a>' : '')
+          + '  </div>'
+          + '</div>';
+      });
+    });
+    return html;
+  }
+  function renderPapers() {
+    let html = ''
+      + '<div class="page-head">'
+      + '  <h1>' + esc(t("papersTitle")) + '</h1>'
+      + '  <p class="muted">' + esc(t("papersText")) + '</p>'
+      + '</div>'
+      + '<div class="card">'
+      + '  <div class="search-row">'
+      + '    <input type="search" class="input" id="paperSearch" placeholder="' + esc(t("papersSearch")) + '" value="' + esc(state.paperSearch) + '" aria-label="' + esc(t("papersSearch")) + '">'
+      + '    <span class="muted small">' + PAPERS.length + ' ' + esc(t("papersWord")) + '</span>'
+      + '  </div>'
+      + '  <div class="note">' + esc(t("papersNote")) + '</div>'
+      + '</div>'
+      + '<div id="paperList">' + (papersReady ? paperListHtml() : '<div class="empty">' + esc(t("papersLoading")) + '</div>') + '</div>';
+    app.innerHTML = html;
+    const searchEl = document.getElementById("paperSearch");
+    if (searchEl) {
+      searchEl.addEventListener("input", function () {
+        state.paperSearch = searchEl.value;
+        const box = document.getElementById("paperList");
+        if (box) box.innerHTML = paperListHtml();
+      });
+    }
   }
 
   /* ---------- setup ---------- */
@@ -1106,4 +1171,13 @@
     .then(function (r) { return r.json(); })
     .then(function (data) { BASE = Array.isArray(data) ? data : []; route(); })
     .catch(function () { BASE = []; route(); });
+  fetch("data/papers.json?v=1")
+    .then(function (r) { return r.json(); })
+    .then(function (data) {
+      PAPERS = Array.isArray(data) ? data : [];
+      papersReady = true;
+      if ((location.hash || "").indexOf("papers") !== -1) route();
+      else if (!location.hash || location.hash === "#/") route();
+    })
+    .catch(function () { PAPERS = []; papersReady = true; });
 })();
