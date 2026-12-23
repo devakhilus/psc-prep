@@ -4,11 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PSC Prep — Kerala PSC Exam Practice</title>
+  <meta name="theme-color" content="#0f6b4a">
+  <meta name="description" content="Kerala PSC exam practice in Malayalam and English. 16,108 questions, mock tests, scores and offline use.">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f6b4a'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='white' font-family='sans-serif'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
   <header class="topbar">
@@ -26,11 +32,14 @@
         <a href="#/mock" data-nav="mock">Mock Test</a>
         <a href="#/papers" data-nav="papersNav">Papers</a>
         <a href="#/history" data-nav="history">History</a>
+        <a href="#/profile" data-nav="profile">Profile</a>
         <a href="#/admin" data-nav="admin" style="display:none">Questions</a>
       </nav>
       <button id="langBtn" class="lang-btn" type="button">English</button>
+      <button id="installBtn" class="lang-btn install-btn" type="button" data-i18n="installApp" hidden>Install app</button>
     </div>
   </header>
+  <div id="netBar" class="net-bar" role="status" hidden></div>
 
   <main id="app" class="wrap"></main>
 
@@ -38,6 +47,8 @@
     <span data-i18n="footNote">Practice demo · Questions from Lakshya Kerala "Problems on Age Part II"</span>
   </footer>
 
-  <script src="app.js?v=19"></script>
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script src="app.js?v=20"></script>
 </body>
 </html>

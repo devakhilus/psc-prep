@@ -49,11 +49,21 @@
       easy: "Easy", medium: "Medium", hard: "Hard",
       typeSingle: "Single answer", typeMulti: "Multiple answers", typeTF: "True / false", typeNumeric: "Number",
       sampleDownload: "Download sample CSV", allRowsOk: "All rows are valid.", rowsWithErrors: "rows have errors",
-      notFound: "This test was not found.", attemptSaved: "Saved on this device only. There is no login in this demo version.",
+      notFound: "This test was not found.", attemptSaved: "Saved on this device only, in your profile history.",
       clearConfirm: "Clear all saved test history?", resetConfirm: "Remove all imported questions?",
       csvHeaderBad: "The CSV header row does not match the 25-column format.", csvEmpty: "The file has no rows.",
       valid: "OK", error: "Error", showsOnly: "Showing only the first 60 rows.", questionDeleted: "Question removed.",
-      noQuestions: "No questions in the bank yet."
+      noQuestions: "No questions in the bank yet.",
+      profile: "Profile", profileTitle: "Your profile", profileName: "Your name", profileNamePlaceholder: "Enter your name",
+      saveName: "Save name", nameSaved: "Name saved.", defaultName: "PSC Learner", profileSince: "Member since",
+      profileLocal: "Your profile, scores and history stay on this device only. They also work offline.",
+      statTests: "Tests taken", statAnswered: "Questions answered", statAccuracy: "Accuracy", statTime: "Time practiced",
+      statBest: "Best score", statStreak: "Day streak", daysWord: "days",
+      progressTitle: "Progress by subject", progressEmpty: "No progress yet. Take a test to start.",
+      activityTitle: "Recent activity", activityEmpty: "No activity yet. Take a test to start your progress.",
+      viewAll: "All history", clearProfile: "Clear my data", clearProfileConfirm: "Clear your profile, scores and history on this device?",
+      dataCleared: "All your data on this device was cleared.", offlineOn: "You are offline. Saved questions and your scores still work.",
+      contentUpdated: "Content updated.", updateReady: "A new version is ready.", reload: "Reload", installApp: "Install app"
     },
     ml: {
       brand: "PSC പ്രിപ്പ്", tagline: "കേരള PSC പരീക്ഷാ പരിശീലനം",
@@ -94,11 +104,21 @@
       easy: "എളുപ്പം", medium: "ഇടത്തരം", hard: "കഠിനം",
       typeSingle: "ഒരു ഉത്തരം", typeMulti: "പല ഉത്തരങ്ങൾ", typeTF: "ശരി / തെറ്റ്", typeNumeric: "സംഖ്യ",
       sampleDownload: "സാമ്പിൾ CSV ഡൗൺലോഡ്", allRowsOk: "എല്ലാ വരികളും ശരിയാണ്.", rowsWithErrors: "വരികളിൽ തെറ്റുകളുണ്ട്",
-      notFound: "ഈ ടെസ്റ്റ് കണ്ടെത്തിയില്ല.", attemptSaved: "ഈ ഉപകരണത്തിൽ മാത്രം സേവ് ചെയ്യുന്നു. ഈ ഡെമോയിൽ ലോഗിൻ ഇല്ല.",
+      notFound: "ഈ ടെസ്റ്റ് കണ്ടെത്തിയില്ല.", attemptSaved: "ഈ ഉപകരണത്തിൽ മാത്രം നിങ്ങളുടെ പ്രൊഫൈൽ ചരിത്രത്തിൽ സേവ് ചെയ്യുന്നു.",
       clearConfirm: "സേവ് ചെയ്ത എല്ലാ ടെസ്റ്റ് ചരിത്രവും മായ്ക്കണോ?", resetConfirm: "ഇംപോർട്ട് ചെയ്ത എല്ലാ ചോദ്യങ്ങളും നീക്കണോ?",
       csvHeaderBad: "CSV ഹെഡർ വരി 25 കോളം ഫോർമാറ്റുമായി ഒത്തുപോകുന്നില്ല.", csvEmpty: "ഫയലിൽ വരികൾ ഇല്ല.",
       valid: "ശരി", error: "തെറ്റ്", showsOnly: "ആദ്യത്തെ 60 വരികൾ മാത്രം കാണിക്കുന്നു.", questionDeleted: "ചോദ്യം നീക്കി.",
-      noQuestions: "ശേഖരത്തിൽ ഇപ്പോൾ ചോദ്യങ്ങൾ ഇല്ല."
+      noQuestions: "ശേഖരത്തിൽ ഇപ്പോൾ ചോദ്യങ്ങൾ ഇല്ല.",
+      profile: "പ്രൊഫൈൽ", profileTitle: "നിങ്ങളുടെ പ്രൊഫൈൽ", profileName: "നിങ്ങളുടെ പേര്", profileNamePlaceholder: "പേര് ഇവിടെ എഴുതൂ",
+      saveName: "പേര് സേവ് ചെയ്യൂ", nameSaved: "പേര് സേവ് ചെയ്തു.", defaultName: "PSC പഠിതാവ്", profileSince: "അംഗമായത്",
+      profileLocal: "പ്രൊഫൈൽ, സ്കോർ, ചരിത്രം എന്നിവ ഈ ഉപകരണത്തിൽ മാത്രം സൂക്ഷിക്കുന്നു. ഇന്റർനെറ്റ് ഇല്ലാതെയും ഇവ പ്രവർത്തിക്കും.",
+      statTests: "എഴുതിയ ടെസ്റ്റുകൾ", statAnswered: "ഉത്തരം നൽകിയ ചോദ്യങ്ങൾ", statAccuracy: "കൃത്യത", statTime: "പരിശീലന സമയം",
+      statBest: "മികച്ച സ്കോർ", statStreak: "തുടർച്ചയായ ദിവസങ്ങൾ", daysWord: "ദിവസം",
+      progressTitle: "വിഷയം തിരിച്ചുള്ള പുരോഗതി", progressEmpty: "ഇതുവരെ പുരോഗതി ഇല്ല. ഒരു ടെസ്റ്റ് എഴുതി തുടങ്ങൂ.",
+      activityTitle: "സമീപകാല പ്രവർത്തനം", activityEmpty: "ഇതുവരെ പ്രവർത്തനം ഇല്ല. ഒരു ടെസ്റ്റ് എഴുതി തുടങ്ങൂ.",
+      viewAll: "എല്ലാ ചരിത്രവും", clearProfile: "എന്റെ ഡാറ്റ മായ്ക്കൂ", clearProfileConfirm: "ഈ ഉപകരണത്തിലെ പ്രൊഫൈൽ, സ്കോർ, ചരിത്രം എന്നിവ മായ്ക്കണോ?",
+      dataCleared: "ഈ ഉപകരണത്തിലെ എല്ലാ ഡാറ്റയും മായ്ച്ചു.", offlineOn: "നിങ്ങൾ ഓഫ്‌ലൈനാണ്. സേവ് ചെയ്ത ചോദ്യങ്ങളും സ്കോറുകളും ഇപ്പോഴും പ്രവർത്തിക്കും.",
+      contentUpdated: "ഉള്ളടക്കം പുതുക്കി.", updateReady: "പുതിയ പതിപ്പ് തയ്യാറാണ്.", reload: "റീലോഡ്", installApp: "ആപ്പ് ഇൻസ്റ്റാൾ"
     }
   };
 
@@ -113,6 +133,7 @@
     adminSearch: "",
     paperSearch: "",
     ownerError: "",
+    profileMsg: "",
     query: new URLSearchParams("")
   };
 
@@ -235,6 +256,7 @@
     document.querySelectorAll('nav a[data-nav="admin"]').forEach(function (a) {
       a.style.display = isOwner() ? "" : "none";
     });
+    updateNet();
   }
 
   function setLang(lang) {
@@ -263,8 +285,10 @@
     else if (page === "result") renderResult(parts[1]);
     else if (page === "papers") renderPapers();
     else if (page === "history") renderHistory();
+    else if (page === "profile") renderProfile();
     else if (page === "admin") { if (isOwner()) renderAdmin(); else renderLocked(); }
     else renderHome();
+    if (page !== "profile" && state.profileMsg) state.profileMsg = "";
     window.scrollTo(0, 0);
   }
 
@@ -675,6 +699,7 @@
     const list = getAttempts();
     list.unshift(attempt);
     saveAttempts(list.slice(0, 50));
+    recordStats(attempt);
     setActive(null);
     if (timerId) { clearInterval(timerId); timerId = null; }
     location.hash = "#/result/" + attempt.id;
@@ -776,6 +801,295 @@
     html += '</tbody></table></div></div>'
       + '<div class="btn-row" style="margin-top:16px"><button type="button" class="btn btn-danger btn-sm" data-action="clear-history">' + esc(t("clearHistory")) + '</button></div>';
     app.innerHTML = html;
+  }
+
+  /* ---------- profile and progress ---------- */
+  function getProfile() {
+    const p = loadJSON("psc_profile_v1", null);
+    return p && typeof p === "object" ? p : { name: "", createdAt: Date.now() };
+  }
+  function saveProfile(p) { localStorage.setItem("psc_profile_v1", JSON.stringify(p)); }
+  function defaultStats() {
+    return { tests: 0, practice: 0, mock: 0, questions: 0, correct: 0, wrong: 0, skipped: 0, timeSec: 0, bestPct: 0, byTopic: {}, days: {} };
+  }
+  function getStats() {
+    const s = loadJSON("psc_stats_v1", null);
+    if (!s || typeof s !== "object") return defaultStats();
+    const d = defaultStats();
+    Object.keys(d).forEach(function (k) { if (s[k] == null) s[k] = d[k]; });
+    if (!s.byTopic || typeof s.byTopic !== "object") s.byTopic = {};
+    if (!s.days || typeof s.days !== "object") s.days = {};
+    return s;
+  }
+  function saveStats(s) { localStorage.setItem("psc_stats_v1", JSON.stringify(s)); }
+  function dayKey(ts) {
+    const d = new Date(ts);
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  }
+  function addAttemptToStats(stats, att, qmap) {
+    stats.tests++;
+    if (att.mode === "mock") stats.mock++; else stats.practice++;
+    stats.questions += att.total || 0;
+    stats.correct += att.correctCount || 0;
+    stats.wrong += att.wrongCount || 0;
+    stats.skipped += att.skippedCount || 0;
+    stats.timeSec += att.seconds || 0;
+    if ((att.pct || 0) > (stats.bestPct || 0)) stats.bestPct = att.pct || 0;
+    const dk = dayKey(att.submittedAt || Date.now());
+    if (!stats.days[dk]) stats.days[dk] = { tests: 0, questions: 0, correct: 0 };
+    stats.days[dk].tests++;
+    stats.days[dk].questions += att.total || 0;
+    stats.days[dk].correct += att.correctCount || 0;
+    if (qmap) {
+      (att.qids || []).forEach(function (qid) {
+        const q = qmap[qid];
+        if (!q) return;
+        const slug = q.topic || "general";
+        if (!stats.byTopic[slug]) stats.byTopic[slug] = { questions: 0, correct: 0, wrong: 0, skipped: 0 };
+        const cell = stats.byTopic[slug];
+        const ans = (att.answers || {})[qid] || {};
+        cell.questions++;
+        if (ans.result === "correct") cell.correct++;
+        else if (ans.result === "wrong") cell.wrong++;
+        else cell.skipped++;
+      });
+    }
+  }
+  function recordStats(att) {
+    const qmap = {};
+    bank().forEach(function (q) { qmap[q.id] = q; });
+    const s = getStats();
+    addAttemptToStats(s, att, qmap);
+    saveStats(s);
+  }
+  function backfillStats() {
+    if (localStorage.getItem("psc_stats_v1")) return;
+    const list = getAttempts();
+    if (!list.length) return;
+    const qmap = {};
+    bank().forEach(function (q) { qmap[q.id] = q; });
+    const s = defaultStats();
+    list.slice().reverse().forEach(function (att) { addAttemptToStats(s, att, qmap); });
+    saveStats(s);
+  }
+  function streakDays(stats) {
+    let count = 0;
+    const d = new Date();
+    if (!stats.days[dayKey(d.getTime())]) d.setDate(d.getDate() - 1);
+    while (stats.days[dayKey(d.getTime())] && stats.days[dayKey(d.getTime())].tests > 0) {
+      count++;
+      d.setDate(d.getDate() - 1);
+    }
+    return count;
+  }
+  function fmtMinutes(sec) {
+    const m = Math.round((sec || 0) / 60);
+    return state.lang === "en" ? m + " min" : m + " മിനിറ്റ്";
+  }
+  function renderProfile() {
+    const p = getProfile();
+    const s = getStats();
+    const name = String(p.name || "").trim();
+    const displayName = name || t("defaultName");
+    const initial = displayName.charAt(0).toUpperCase() || "P";
+    const answered = s.correct + s.wrong;
+    const acc = answered ? Math.round((s.correct / answered) * 1000) / 10 : 0;
+    const streak = streakDays(s);
+    const since = new Date(p.createdAt || Date.now()).toLocaleDateString(state.lang === "ml" ? "ml-IN" : "en-IN", { year: "numeric", month: "long", day: "numeric" });
+    const labelBySlug = {};
+    topicsList().forEach(function (tp) { labelBySlug[tp.slug] = tp.label; });
+
+    let progress = "";
+    const slugs = Object.keys(s.byTopic).filter(function (k) { return s.byTopic[k] && s.byTopic[k].questions > 0; });
+    slugs.sort(function (a, b) { return s.byTopic[b].questions - s.byTopic[a].questions; });
+    if (!slugs.length) progress = '<div class="empty">' + esc(t("progressEmpty")) + '</div>';
+    else {
+      progress = '<div class="progress-list">';
+      slugs.forEach(function (slug) {
+        const cell = s.byTopic[slug];
+        const done = cell.correct + cell.wrong;
+        const pct = done ? Math.round((cell.correct / done) * 1000) / 10 : 0;
+        progress += '<div class="progress-row">'
+          + '  <div class="p-label">' + esc(topicIcon(slug)) + ' ' + esc(labelBySlug[slug] || prettySlug(slug))
+          + '    <div class="p-detail">' + cell.correct + '/' + done + ' · ' + esc(t("statAccuracy")) + ' ' + pct + '%</div>'
+          + '  </div>'
+          + '  <div class="bar"><i style="width:' + Math.max(0, Math.min(100, pct)) + '%"></i></div>'
+          + '</div>';
+      });
+      progress += '</div>';
+    }
+
+    const attempts = getAttempts();
+    let recent = "";
+    if (!attempts.length) recent = '<div class="empty">' + esc(t("activityEmpty")) + '</div>';
+    else {
+      recent = '<div class="table-wrap"><table class="table"><thead><tr>'
+        + '<th>' + esc(t("date")) + '</th><th>' + esc(t("mode")) + '</th><th>' + esc(t("marks")) + '</th><th>' + esc(t("percentage")) + '</th><th></th>'
+        + '</tr></thead><tbody>';
+      attempts.slice(0, 5).forEach(function (a) {
+        recent += '<tr>'
+          + '<td class="num">' + esc(new Date(a.submittedAt).toLocaleDateString(state.lang === "ml" ? "ml-IN" : "en-IN") + " " + new Date(a.submittedAt).toLocaleTimeString(state.lang === "ml" ? "ml-IN" : "en-IN", { hour: "2-digit", minute: "2-digit" })) + '</td>'
+          + '<td>' + esc(a.mode === "mock" ? t("mockMode") : t("practiceMode")) + '</td>'
+          + '<td class="num">' + a.score + ' / ' + a.total + '</td>'
+          + '<td class="num">' + a.pct + '%</td>'
+          + '<td class="num"><a class="btn btn-sm" href="#/result/' + esc(a.id) + '">' + esc(t("view")) + '</a></td>'
+          + '</tr>';
+      });
+      recent += '</tbody></table></div>';
+    }
+
+    const html = ''
+      + '<div class="page-head"><h1>' + esc(t("profileTitle")) + '</h1><p class="muted" style="margin:0">' + esc(t("profileLocal")) + '</p></div>'
+      + '<div class="card">'
+      + '  <div class="profile-head">'
+      + '    <div class="avatar" aria-hidden="true">' + esc(initial) + '</div>'
+      + '    <div style="flex:1;min-width:220px">'
+      + '      <div style="font-size:17px;font-weight:700">' + esc(displayName) + '</div>'
+      + '      <div class="muted small">' + esc(t("profileSince")) + ': ' + esc(since) + '</div>'
+      + '    </div>'
+      + '  </div>'
+      + '  <div class="profile-name-form" style="margin-top:16px">'
+      + '    <div class="field" style="flex:1;min-width:220px;max-width:300px"><label for="profileName">' + esc(t("profileName")) + '</label>'
+      + '    <input class="input" id="profileName" type="text" maxlength="40" placeholder="' + esc(t("profileNamePlaceholder")) + '" value="' + esc(name) + '"></div>'
+      + '    <button type="button" class="btn btn-primary btn-sm" data-action="save-name" style="align-self:flex-end;margin-bottom:2px">' + esc(t("saveName")) + '</button>'
+      + '  </div>'
+      + (state.profileMsg ? '<div class="alert ok">' + esc(state.profileMsg) + '</div>' : '')
+      + '</div>'
+      + '<div class="card">'
+      + '  <div class="score-grid" style="margin-top:0">'
+      + '    <div class="score-cell"><strong>' + s.tests + '</strong><span>' + esc(t("statTests")) + '</span></div>'
+      + '    <div class="score-cell"><strong>' + s.questions + '</strong><span>' + esc(t("statAnswered")) + '</span></div>'
+      + '    <div class="score-cell ok"><strong>' + s.correct + '</strong><span>' + esc(t("right")) + '</span></div>'
+      + '    <div class="score-cell bad"><strong>' + s.wrong + '</strong><span>' + esc(t("wrong")) + '</span></div>'
+      + '    <div class="score-cell"><strong>' + acc + '%</strong><span>' + esc(t("statAccuracy")) + '</span></div>'
+      + '    <div class="score-cell"><strong>' + esc(fmtMinutes(s.timeSec)) + '</strong><span>' + esc(t("statTime")) + '</span></div>'
+      + '    <div class="score-cell"><strong>' + s.bestPct + '%</strong><span>' + esc(t("statBest")) + '</span></div>'
+      + '    <div class="score-cell"><strong>' + streak + '</strong><span>' + esc(t("statStreak")) + '</span></div>'
+      + '  </div>'
+      + '</div>'
+      + '<h2 class="section-title">' + esc(t("progressTitle")) + '</h2>'
+      + '<div class="card">' + progress + '</div>'
+      + '<h2 class="section-title">' + esc(t("activityTitle")) + '</h2>'
+      + '<div class="card">' + recent + '</div>'
+      + '<div class="btn-row" style="margin-top:16px">'
+      + '  <a class="btn" href="#/history">' + esc(t("viewAll")) + '</a>'
+      + '  <button type="button" class="btn btn-danger btn-sm" data-action="clear-profile">' + esc(t("clearProfile")) + '</button>'
+      + '</div>';
+    app.innerHTML = html;
+  }
+
+  /* ---------- offline, update and install (PWA) ---------- */
+  let contentVer = "";
+  let toastTimer = null;
+  let installPrompt = null;
+  const DATA_Q = "data/questions.json?v=15";
+  const DATA_P = "data/papers.json?v=3";
+  const DATA_V = "data/version.json";
+
+  function versionStamp(v) {
+    return v ? String(v.updated || "") + "|" + String(v.questions || "") + "|" + String(v.papers || "") : "";
+  }
+  function updateNet() {
+    const bar = document.getElementById("netBar");
+    const off = !navigator.onLine;
+    document.body.classList.toggle("is-offline", off);
+    if (!bar) return;
+    bar.hidden = !off;
+    bar.textContent = off ? t("offlineOn") : "";
+  }
+  function showToast(msg, withReload) {
+    const el = document.getElementById("toast");
+    if (!el) return;
+    el.innerHTML = '<span></span>' + (withReload ? ' <button type="button" class="btn btn-sm" data-action="reload-app">' + esc(t("reload")) + '</button>' : '');
+    el.querySelector("span").textContent = msg;
+    el.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.hidden = true; }, withReload ? 20000 : 4000);
+  }
+  function handDataToSW(url, resp) {
+    if (!("serviceWorker" in navigator)) return;
+    resp.arrayBuffer().then(function (buf) {
+      navigator.serviceWorker.ready.then(function (reg) {
+        const worker = reg.active || reg.waiting || reg.installing;
+        if (worker) worker.postMessage({ type: "CACHE_RESPONSE", url: url, body: buf, contentType: "application/json; charset=utf-8" }, [buf]);
+      }).catch(function () {});
+    }).catch(function () {});
+  }
+  async function refreshContent() {
+    if (!navigator.onLine) return;
+    let v = null;
+    try {
+      const r = await fetch(DATA_V, { cache: "no-store" });
+      if (r.ok) v = await r.json();
+    } catch (e) { return; }
+    if (!v) return;
+    const stamp = versionStamp(v);
+    if (contentVer && stamp === contentVer && v.questions === BASE.length) return;
+    try {
+      const qr = await fetch(DATA_Q, { cache: "reload" });
+      if (!qr.ok) return;
+      const data = await qr.json();
+      BASE = Array.isArray(data) ? data : [];
+      try {
+        const pr = await fetch(DATA_P, { cache: "reload" });
+        if (pr.ok) {
+          const pd = await pr.json();
+          PAPERS = Array.isArray(pd) ? pd : [];
+          papersReady = true;
+        }
+      } catch (e) {}
+      contentVer = stamp;
+      if (!getActive()) route();
+      showToast(t("contentUpdated"), false);
+    } catch (e) {}
+  }
+  function registerSW() {
+    if (!("serviceWorker" in navigator)) return;
+    const hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register("sw.js").then(function (reg) {
+      setInterval(function () { if (navigator.onLine) reg.update().catch(function () {}); }, 15 * 60 * 1000);
+    }).catch(function () {});
+    navigator.serviceWorker.addEventListener("message", function (e) {
+      if (e.data && e.data.type === "PSC_SW_READY") refreshContent();
+    });
+    navigator.serviceWorker.addEventListener("controllerchange", function () {
+      if (!hadController) return;
+      if (getActive() || location.hash.indexOf("#/test") === 0) showToast(t("updateReady"), true);
+      else location.reload();
+    });
+  }
+  function startPWA() {
+    registerSW();
+    updateNet();
+    window.addEventListener("online", function () { updateNet(); refreshContent(); });
+    window.addEventListener("offline", updateNet);
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "visible" && navigator.onLine) refreshContent();
+    });
+    window.addEventListener("beforeinstallprompt", function (e) {
+      e.preventDefault();
+      installPrompt = e;
+      const btn = document.getElementById("installBtn");
+      if (btn) btn.hidden = false;
+    });
+    window.addEventListener("appinstalled", function () {
+      installPrompt = null;
+      const btn = document.getElementById("installBtn");
+      if (btn) btn.hidden = true;
+    });
+    const installBtn = document.getElementById("installBtn");
+    if (installBtn) {
+      installBtn.addEventListener("click", async function () {
+        if (!installPrompt) return;
+        installPrompt.prompt();
+        try { await installPrompt.userChoice; } catch (e) {}
+        installPrompt = null;
+        installBtn.hidden = true;
+      });
+    }
+    document.addEventListener("click", function (e) {
+      if (e.target.closest('[data-action="reload-app"]')) location.reload();
+    });
   }
 
   /* ---------- CSV handling ---------- */
@@ -1128,6 +1442,26 @@
       if (window.confirm(t("clearConfirm"))) { saveAttempts([]); renderHistory(); }
       return;
     }
+    if (action === "save-name") {
+      const inp = document.getElementById("profileName");
+      const p = getProfile();
+      p.name = inp ? inp.value.trim().slice(0, 40) : "";
+      if (!p.createdAt) p.createdAt = Date.now();
+      saveProfile(p);
+      state.profileMsg = t("nameSaved");
+      renderProfile();
+      return;
+    }
+    if (action === "clear-profile") {
+      if (window.confirm(t("clearProfileConfirm"))) {
+        localStorage.removeItem("psc_profile_v1");
+        localStorage.removeItem("psc_stats_v1");
+        localStorage.removeItem("psc_attempts_v1");
+        state.profileMsg = t("dataCleared");
+        renderProfile();
+      }
+      return;
+    }
     if (action === "sample-csv") { downloadSample(); return; }
     if (action === "do-import") { doImport(); return; }
     if (action === "reset-custom") {
@@ -1167,17 +1501,30 @@
 
   /* ---------- boot ---------- */
   updateStatic();
-  fetch("data/questions.json?v=14")
-    .then(function (r) { return r.json(); })
-    .then(function (data) { BASE = Array.isArray(data) ? data : []; route(); })
-    .catch(function () { BASE = []; route(); });
-  fetch("data/papers.json?v=2")
-    .then(function (r) { return r.json(); })
-    .then(function (data) {
-      PAPERS = Array.isArray(data) ? data : [];
-      papersReady = true;
-      if ((location.hash || "").indexOf("papers") !== -1) route();
-      else if (!location.hash || location.hash === "#/") route();
-    })
-    .catch(function () { PAPERS = []; papersReady = true; });
+  startPWA();
+  (async function boot() {
+    const vp = fetch(DATA_V, { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; });
+    try {
+      const qr = await fetch(DATA_Q);
+      if (!qr.ok) throw new Error("questions");
+      handDataToSW("data/questions.json", qr.clone());
+      const data = await qr.json();
+      BASE = Array.isArray(data) ? data : [];
+    } catch (e) { BASE = []; }
+    try {
+      const pr = await fetch(DATA_P);
+      if (pr.ok) {
+        handDataToSW("data/papers.json", pr.clone());
+        const pd = await pr.json();
+        PAPERS = Array.isArray(pd) ? pd : [];
+      }
+    } catch (e) { PAPERS = []; }
+    papersReady = true;
+    const v = await vp;
+    if (v) contentVer = versionStamp(v);
+    backfillStats();
+    route();
+  })();
 })();

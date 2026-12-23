@@ -1,0 +1,19 @@
+{
+  "name": "PSC Prep — Kerala PSC Exam Practice",
+  "short_name": "PSC Prep",
+  "description": "Kerala PSC exam practice in Malayalam and English. 16,108 questions, mock tests, scores and offline use.",
+  "lang": "ml",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f7f3",
+  "theme_color": "#0f6b4a",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
